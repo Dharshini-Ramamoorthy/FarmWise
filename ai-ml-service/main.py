@@ -1055,6 +1055,6 @@ def get_suitable_crops_api(location: str = "Field Plot"):
     ]
 
 if __name__ == "__main__":
-    port_env = int(os.environ.get("PORT", 9000))
+    port_env = int(os.environ.get("PORT", 9100))
     host_env = os.environ.get("HOST", "0.0.0.0")
     uvicorn.run(app, host=host_env, port=port_env)
