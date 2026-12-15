@@ -1,0 +1,50 @@
+{
+  "features": [
+    "temperature",
+    "rainfall",
+    "humidity",
+    "ph",
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "soil_encoded",
+    "water_encoded",
+    "season_encoded",
+    "land_acres"
+  ],
+  "crops": [
+    "Chilli",
+    "Cotton",
+    "Groundnut",
+    "Maize",
+    "Onion",
+    "Paddy",
+    "Pulses",
+    "Ragi",
+    "Soybean",
+    "Sugarcane",
+    "Tomato",
+    "Wheat"
+  ],
+  "soils": [
+    "Alluvial",
+    "Black",
+    "Clay",
+    "Loamy",
+    "Red loam",
+    "Sandy"
+  ],
+  "water_levels": [
+    "High",
+    "Irrigated",
+    "Low",
+    "Moderate"
+  ],
+  "seasons": [
+    "Kharif",
+    "Rabi",
+    "Whole Year",
+    "Zaid"
+  ],
+  "accuracy": 0.8166666666666667
+}

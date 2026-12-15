@@ -1,0 +1,1801 @@
+temperature,rainfall,humidity,ph,nitrogen,phosphorus,potassium,soil_type,water_level,season,land_acres,risk_score,crop
+25.24,806.34,68.35,7.0,17.02,38.58,12.61,Red loam,Moderate,Zaid,2.52,0.201,Groundnut
+24.26,601.88,57.55,6.23,37.53,37.67,23.15,Sandy,Moderate,Kharif,9.84,0.201,Groundnut
+26.53,762.77,66.49,6.63,10.6,81.82,35.35,Sandy,Irrigated,Zaid,1.66,0.319,Groundnut
+32.73,474.21,65.85,6.28,33.4,60.07,18.32,Sandy,Moderate,Zaid,7.41,0.22,Groundnut
+24.57,623.81,60.75,7.9,48.0,71.1,34.29,Loamy,Moderate,Kharif,8.12,0.193,Groundnut
+20.08,741.42,67.45,7.32,44.71,34.07,26.13,Loamy,Moderate,Zaid,3.45,0.244,Groundnut
+24.55,700.21,64.95,7.72,31.25,36.58,42.1,Sandy,Moderate,Kharif,7.25,0.214,Groundnut
+22.82,779.97,59.11,6.91,41.3,37.66,37.2,Loamy,Moderate,Kharif,2.03,0.181,Groundnut
+33.02,737.9,64.8,7.68,46.17,40.26,50.17,Sandy,Low,Kharif,3.09,0.166,Groundnut
+22.31,606.36,59.45,7.23,22.12,43.43,17.57,Loamy,Moderate,Zaid,2.85,0.179,Groundnut
+29.75,691.89,47.33,7.99,22.01,83.71,28.5,Loamy,Moderate,Whole Year,4.75,0.306,Groundnut
+21.13,527.43,50.72,7.51,31.16,84.09,27.95,Loamy,Low,Kharif,8.65,0.269,Groundnut
+24.56,455.72,67.6,7.52,25.69,35.29,52.32,Red loam,Low,Kharif,1.58,0.253,Groundnut
+31.44,616.5,61.07,6.1,14.19,79.35,50.52,Loamy,Low,Kharif,8.64,0.171,Groundnut
+25.66,776.13,72.63,7.84,45.34,66.79,36.13,Loamy,Low,Zaid,5.71,0.262,Groundnut
+23.14,691.85,50.54,6.31,43.59,65.73,48.22,Loamy,Low,Kharif,2.88,0.273,Groundnut
+28.26,819.87,59.52,7.77,29.55,49.25,39.03,Loamy,Low,Zaid,0.73,0.177,Groundnut
+33.17,807.89,74.94,6.43,10.7,81.06,29.27,Red loam,Moderate,Kharif,2.31,0.239,Groundnut
+23.76,582.93,55.42,6.49,47.99,81.15,13.17,Red loam,Moderate,Zaid,8.84,0.255,Groundnut
+29.83,522.56,52.57,7.52,46.46,77.69,51.1,Loamy,Moderate,Zaid,4.27,0.263,Groundnut
+20.71,775.58,42.99,6.95,29.73,66.96,24.77,Sandy,Moderate,Kharif,0.85,0.201,Groundnut
+21.78,600.68,69.72,6.04,38.03,34.69,12.33,Red loam,Moderate,Kharif,9.71,0.264,Groundnut
+30.0,369.71,56.36,6.58,43.48,43.8,18.3,Loamy,Low,Kharif,4.7,0.207,Groundnut
+22.56,798.61,64.98,6.79,39.57,53.96,42.85,Clay,Low,Kharif,1.6,0.312,Groundnut
+20.64,369.55,72.8,7.26,31.34,35.38,32.12,Loamy,Low,Zaid,9.52,0.207,Groundnut
+20.21,798.05,60.04,6.85,40.78,63.87,52.48,Red loam,Moderate,Zaid,1.72,0.241,Groundnut
+31.36,743.91,64.53,7.55,39.32,41.37,22.33,Sandy,High,Kharif,1.18,0.375,Groundnut
+20.33,740.94,52.15,5.8,41.35,64.59,49.49,Loamy,Moderate,Kharif,5.9,0.201,Groundnut
+28.06,701.19,46.6,6.13,36.12,77.69,35.28,Red loam,Low,Zaid,9.07,0.272,Groundnut
+24.48,779.85,56.01,5.53,50.74,35.02,24.37,Red loam,Moderate,Kharif,6.22,0.221,Groundnut
+27.75,452.11,76.06,7.45,15.11,81.2,53.84,Sandy,Low,Kharif,1.61,0.237,Groundnut
+28.66,398.54,45.03,7.25,13.27,75.2,41.78,Red loam,Moderate,Kharif,8.86,0.197,Groundnut
+23.31,785.69,63.31,6.38,41.87,56.49,27.01,Sandy,Low,Kharif,0.61,0.193,Groundnut
+21.66,406.41,65.37,7.37,36.25,82.92,26.87,Loamy,Moderate,Kharif,9.71,0.218,Groundnut
+20.6,777.75,61.0,7.98,13.32,60.46,53.62,Loamy,Low,Kharif,7.12,0.277,Groundnut
+32.81,810.18,44.08,6.49,14.8,48.46,17.64,Sandy,Moderate,Kharif,2.97,0.192,Groundnut
+26.35,365.51,52.07,6.53,37.13,44.9,15.99,Alluvial,Moderate,Kharif,4.47,0.367,Groundnut
+33.82,422.2,63.39,6.45,53.65,76.32,47.72,Red loam,Low,Rabi,7.07,0.201,Groundnut
+27.48,709.96,74.87,6.96,42.68,71.64,27.0,Loamy,High,Zaid,2.67,0.382,Groundnut
+25.01,404.51,66.18,6.8,44.75,58.61,48.35,Loamy,High,Zaid,5.06,0.402,Groundnut
+25.89,726.64,65.02,7.51,50.64,63.95,54.12,Sandy,Low,Rabi,3.81,0.28,Groundnut
+25.55,648.6,73.05,7.87,16.62,80.96,32.15,Loamy,Low,Zaid,6.52,0.223,Groundnut
+23.36,386.41,46.64,5.82,16.84,37.64,38.84,Loamy,Low,Zaid,2.14,0.199,Groundnut
+22.48,392.58,46.34,6.65,19.29,50.03,32.65,Loamy,High,Kharif,5.36,0.308,Groundnut
+22.2,531.1,42.09,7.67,13.8,62.85,54.38,Sandy,Moderate,Zaid,7.34,0.236,Groundnut
+31.82,709.82,43.1,7.67,25.94,51.84,14.72,Sandy,Low,Zaid,5.59,0.189,Groundnut
+23.27,514.6,59.06,6.39,39.2,56.38,36.29,Red loam,Low,Zaid,3.2,0.276,Groundnut
+27.99,520.93,77.51,7.01,20.68,35.6,16.88,Sandy,Moderate,Zaid,9.02,0.168,Groundnut
+21.12,601.77,56.77,7.96,15.04,51.88,53.63,Sandy,Moderate,Kharif,8.3,0.231,Groundnut
+26.67,752.52,49.38,7.92,41.99,40.97,43.13,Loamy,Moderate,Rabi,1.97,0.291,Groundnut
+26.74,605.64,43.87,6.34,16.05,33.49,54.55,Sandy,High,Kharif,1.61,0.436,Groundnut
+31.12,401.22,72.63,7.36,28.38,81.31,54.59,Red loam,Irrigated,Zaid,8.5,0.316,Groundnut
+21.96,731.73,49.26,5.91,17.39,74.8,39.93,Loamy,Low,Zaid,4.67,0.193,Groundnut
+24.22,708.85,60.1,6.08,50.48,51.11,34.46,Red loam,Moderate,Kharif,7.44,0.131,Groundnut
+29.71,430.03,73.63,6.74,43.37,61.52,54.9,Loamy,Low,Whole Year,5.91,0.239,Groundnut
+24.79,744.2,45.98,7.62,15.74,51.85,45.88,Black,Moderate,Zaid,7.09,0.333,Groundnut
+27.6,470.86,54.45,5.95,50.88,62.09,28.04,Sandy,Moderate,Zaid,1.46,0.255,Groundnut
+28.3,399.06,75.08,7.48,11.04,65.83,44.71,Loamy,Low,Kharif,9.29,0.183,Groundnut
+26.31,404.35,77.45,7.6,15.61,80.65,49.15,Red loam,Low,Zaid,8.13,0.254,Groundnut
+32.88,516.25,54.49,7.34,30.35,42.35,30.36,Loamy,Moderate,Kharif,3.94,0.127,Groundnut
+28.13,653.49,42.47,7.16,18.01,82.86,16.69,Red loam,Low,Zaid,1.14,0.189,Groundnut
+32.57,448.47,48.86,5.59,31.24,61.07,12.96,Red loam,Moderate,Zaid,5.22,0.247,Groundnut
+30.71,399.43,54.04,5.69,43.9,44.98,50.38,Loamy,Irrigated,Kharif,6.76,0.369,Groundnut
+20.28,399.97,70.8,5.95,39.37,43.1,14.47,Sandy,Moderate,Zaid,9.47,0.175,Groundnut
+21.98,545.07,53.66,5.72,38.5,70.47,48.17,Sandy,Moderate,Kharif,8.27,0.17,Groundnut
+25.32,633.34,51.65,7.06,28.42,60.36,29.63,Sandy,Moderate,Rabi,5.13,0.187,Groundnut
+32.52,733.93,57.31,5.56,22.09,59.79,38.51,Sandy,Moderate,Zaid,9.06,0.264,Groundnut
+31.52,604.24,71.34,6.75,13.02,52.29,32.39,Loamy,Low,Kharif,8.8,0.266,Groundnut
+28.36,638.25,65.94,5.94,51.15,53.03,27.24,Sandy,Low,Kharif,6.23,0.196,Groundnut
+24.04,520.72,67.89,6.24,35.49,56.18,39.87,Loamy,Moderate,Whole Year,2.04,0.164,Groundnut
+31.78,756.28,76.39,5.89,38.05,56.08,25.5,Loamy,Low,Kharif,2.84,0.24,Groundnut
+29.73,480.63,63.25,6.4,14.12,80.45,16.16,Red loam,Moderate,Zaid,7.7,0.241,Groundnut
+28.95,714.34,68.07,7.09,54.13,79.69,39.1,Loamy,Low,Whole Year,9.29,0.231,Groundnut
+32.82,366.29,67.11,6.24,51.6,83.41,52.49,Sandy,High,Zaid,6.62,0.289,Groundnut
+29.1,525.05,62.18,6.7,49.82,59.16,29.85,Red loam,Low,Zaid,3.53,0.255,Groundnut
+28.62,461.82,42.88,7.68,10.96,78.11,33.8,Red loam,Moderate,Zaid,1.34,0.231,Groundnut
+20.53,580.3,62.91,6.18,27.92,35.04,25.14,Loamy,Low,Zaid,3.23,0.18,Groundnut
+20.59,358.58,77.56,6.57,27.29,67.38,19.82,Loamy,Moderate,Zaid,8.9,0.189,Groundnut
+28.41,783.79,77.61,7.36,12.92,52.09,47.7,Red loam,Moderate,Kharif,2.59,0.242,Groundnut
+24.9,377.76,76.89,7.71,51.75,84.72,17.83,Sandy,Low,Zaid,4.9,0.195,Groundnut
+28.72,708.98,43.26,7.74,48.71,55.16,27.6,Loamy,Low,Zaid,8.19,0.246,Groundnut
+21.22,546.06,55.42,6.15,42.55,57.27,13.65,Loamy,Low,Zaid,8.89,0.3,Groundnut
+27.23,785.13,62.57,7.16,34.47,77.55,43.03,Loamy,Moderate,Kharif,2.77,0.183,Groundnut
+32.34,811.43,58.76,7.7,10.23,75.1,20.29,Sandy,Moderate,Zaid,0.56,0.244,Groundnut
+24.02,646.12,77.32,7.08,21.69,64.87,34.3,Sandy,Low,Zaid,8.48,0.173,Groundnut
+30.55,728.63,48.26,7.43,52.63,39.15,44.69,Sandy,Moderate,Rabi,8.78,0.204,Groundnut
+33.63,815.06,68.99,5.83,44.12,31.35,11.0,Red loam,Low,Zaid,2.01,0.247,Groundnut
+21.43,760.02,60.97,7.56,23.43,76.2,44.78,Red loam,Low,Zaid,4.61,0.218,Groundnut
+33.21,551.47,64.99,6.49,22.34,84.12,28.42,Red loam,Low,Kharif,7.29,0.173,Groundnut
+27.61,426.44,49.33,5.73,16.91,54.95,33.87,Red loam,Low,Zaid,6.36,0.323,Groundnut
+31.15,581.13,46.22,5.81,40.85,53.67,19.02,Red loam,Low,Zaid,4.62,0.299,Groundnut
+25.54,817.86,67.99,7.14,44.07,82.4,50.85,Red loam,Low,Rabi,1.85,0.205,Groundnut
+26.98,646.71,67.29,6.9,10.44,47.96,33.3,Red loam,Low,Rabi,3.56,0.257,Groundnut
+20.58,671.79,76.26,5.81,50.33,62.71,37.75,Loamy,Moderate,Zaid,8.12,0.242,Groundnut
+24.75,741.12,44.88,7.74,34.64,74.95,30.35,Loamy,Moderate,Rabi,6.14,0.208,Groundnut
+28.62,507.93,58.93,7.36,49.23,53.85,11.96,Sandy,Moderate,Zaid,9.76,0.307,Groundnut
+29.1,445.78,66.49,5.68,11.38,44.17,30.82,Red loam,Moderate,Zaid,7.49,0.221,Groundnut
+27.61,596.72,63.17,5.57,27.8,63.34,36.9,Red loam,Low,Kharif,2.5,0.283,Groundnut
+28.72,653.15,68.39,5.83,42.21,80.0,18.09,Sandy,Low,Kharif,4.65,0.212,Groundnut
+28.3,628.12,65.85,5.74,39.35,47.17,27.96,Loamy,Moderate,Zaid,9.71,0.186,Groundnut
+26.35,463.3,44.65,5.92,33.39,48.54,47.3,Red loam,Low,Zaid,4.1,0.155,Groundnut
+27.47,725.26,67.39,6.62,48.89,60.7,34.3,Alluvial,High,Zaid,0.87,0.488,Groundnut
+21.71,567.06,75.62,6.29,32.83,32.29,16.68,Red loam,Moderate,Kharif,8.75,0.26,Groundnut
+26.84,670.09,47.03,5.57,23.86,68.76,19.08,Sandy,Low,Zaid,2.73,0.104,Groundnut
+33.49,472.55,65.82,7.95,26.84,30.96,20.99,Red loam,Moderate,Kharif,7.05,0.177,Groundnut
+29.22,539.05,65.44,5.77,39.6,84.97,12.17,Loamy,Low,Kharif,3.24,0.247,Groundnut
+21.53,662.25,69.55,7.81,29.72,79.58,49.51,Loamy,Moderate,Kharif,0.55,0.176,Groundnut
+25.55,683.82,55.99,6.62,20.69,50.53,20.23,Sandy,Moderate,Zaid,5.25,0.162,Groundnut
+27.59,806.71,72.5,7.79,46.62,35.99,16.7,Red loam,Low,Kharif,8.22,0.21,Groundnut
+32.98,378.93,75.64,6.38,14.56,56.72,21.55,Red loam,Moderate,Zaid,1.35,0.236,Groundnut
+30.05,541.95,77.16,7.56,33.51,36.78,48.67,Red loam,Moderate,Kharif,2.94,0.219,Groundnut
+31.28,614.11,43.56,7.08,52.81,63.09,46.86,Loamy,Low,Zaid,3.93,0.242,Groundnut
+32.68,719.57,62.04,6.14,23.59,70.26,48.3,Loamy,Irrigated,Zaid,6.07,0.361,Groundnut
+32.08,454.04,45.45,5.56,38.89,63.39,34.6,Sandy,Low,Zaid,3.11,0.191,Groundnut
+28.36,674.4,57.94,6.61,42.6,30.87,25.35,Sandy,Moderate,Zaid,3.02,0.265,Groundnut
+25.62,526.14,54.37,7.04,29.91,75.75,40.13,Red loam,Moderate,Zaid,2.69,0.289,Groundnut
+26.4,441.36,43.88,6.45,26.33,84.75,30.09,Sandy,Moderate,Kharif,7.06,0.227,Groundnut
+21.35,566.18,69.22,6.37,39.92,73.75,51.72,Red loam,Low,Zaid,5.63,0.163,Groundnut
+31.79,600.06,64.45,5.72,43.99,37.02,47.17,Sandy,Irrigated,Zaid,3.75,0.279,Groundnut
+23.35,594.67,71.71,6.2,52.41,78.03,17.28,Red loam,Low,Zaid,9.34,0.172,Groundnut
+21.63,742.38,55.7,7.69,49.06,74.33,45.55,Loamy,Low,Zaid,2.62,0.223,Groundnut
+33.06,626.08,59.26,6.28,37.29,37.66,50.42,Red loam,Moderate,Kharif,1.66,0.242,Groundnut
+26.7,592.93,50.37,5.7,44.95,36.71,36.74,Sandy,Low,Kharif,0.67,0.154,Groundnut
+25.41,620.93,48.9,6.03,31.81,71.48,37.88,Red loam,Low,Whole Year,3.38,0.27,Groundnut
+21.41,682.24,44.24,6.77,54.85,74.77,37.68,Sandy,Low,Kharif,4.77,0.2,Groundnut
+25.8,747.22,68.41,7.42,10.5,52.89,31.66,Red loam,Moderate,Kharif,2.54,0.173,Groundnut
+20.17,465.78,77.13,7.5,53.18,56.83,14.94,Red loam,Moderate,Rabi,1.71,0.204,Groundnut
+29.12,739.13,64.11,7.65,27.66,82.59,15.99,Loamy,Moderate,Kharif,3.15,0.242,Groundnut
+33.02,471.47,70.12,7.56,32.3,51.25,30.26,Loamy,Irrigated,Kharif,7.51,0.421,Groundnut
+20.58,390.7,67.79,5.68,13.21,30.67,53.04,Sandy,Moderate,Kharif,9.45,0.225,Groundnut
+30.97,520.32,56.84,6.87,47.37,33.78,29.09,Black,Moderate,Kharif,9.77,0.286,Groundnut
+20.97,810.72,59.22,7.74,24.5,36.89,31.35,Red loam,Low,Zaid,6.74,0.185,Groundnut
+21.79,512.37,75.41,6.06,26.75,53.76,29.77,Sandy,Moderate,Whole Year,5.21,0.172,Groundnut
+32.31,474.05,61.58,7.09,19.95,83.81,43.67,Red loam,Low,Zaid,9.85,0.265,Groundnut
+33.12,370.72,47.93,5.83,42.67,74.98,19.61,Loamy,Low,Zaid,6.31,0.227,Groundnut
+32.28,558.22,47.79,6.9,46.53,70.79,49.67,Red loam,Moderate,Kharif,5.77,0.186,Groundnut
+30.26,645.67,48.77,6.39,45.27,60.48,10.24,Sandy,Moderate,Zaid,7.71,0.265,Groundnut
+31.79,575.75,60.07,5.81,27.34,65.39,45.12,Sandy,Low,Zaid,0.53,0.251,Groundnut
+28.67,520.64,70.59,5.73,36.47,56.45,38.9,Clay,Moderate,Whole Year,6.93,0.295,Groundnut
+31.55,589.16,44.77,5.65,25.04,73.17,41.85,Red loam,Moderate,Kharif,4.62,0.253,Groundnut
+21.24,455.89,63.54,7.34,54.93,81.32,38.92,Red loam,Moderate,Zaid,4.15,0.295,Groundnut
+22.58,523.87,54.04,5.57,11.09,75.74,22.29,Loamy,Low,Zaid,2.64,0.282,Groundnut
+25.28,571.63,59.31,6.59,52.18,68.83,38.4,Clay,Moderate,Zaid,1.04,0.301,Groundnut
+25.58,792.86,58.99,5.53,22.72,32.45,11.63,Red loam,Moderate,Zaid,7.71,0.206,Groundnut
+26.3,722.82,44.35,6.72,11.51,33.45,50.79,Black,Low,Kharif,2.75,0.334,Groundnut
+21.79,773.43,56.16,7.57,45.45,64.34,32.25,Loamy,Moderate,Kharif,4.91,0.288,Groundnut
+33.61,642.09,54.58,5.79,16.81,42.39,21.29,Red loam,Moderate,Rabi,4.34,0.278,Groundnut
+27.68,644.19,50.14,7.62,29.29,37.75,39.89,Sandy,Moderate,Kharif,5.68,0.228,Groundnut
+20.87,596.0,71.03,6.65,12.34,73.25,19.06,Sandy,Moderate,Kharif,2.45,0.206,Groundnut
+26.32,822.8,69.79,5.57,12.93,55.52,50.91,Red loam,Irrigated,Kharif,4.11,0.36,Groundnut
+28.41,961.17,54.34,6.56,74.41,65.68,45.99,Alluvial,Moderate,Rabi,5.44,0.361,Maize
+18.66,775.14,60.07,7.45,64.35,52.82,46.92,Red loam,High,Rabi,8.09,0.307,Maize
+31.48,904.14,51.24,7.08,77.17,74.48,41.84,Alluvial,High,Rabi,4.56,0.327,Maize
+27.51,921.84,49.86,7.06,65.93,68.62,56.86,Alluvial,Moderate,Kharif,6.69,0.384,Maize
+21.02,584.79,76.49,7.41,94.66,41.0,25.08,Loamy,High,Kharif,4.78,0.311,Maize
+25.93,636.76,77.29,6.43,133.22,58.54,25.68,Black,High,Zaid,2.09,0.33,Maize
+26.48,975.62,49.62,5.48,78.93,68.99,29.7,Loamy,Low,Rabi,9.41,0.414,Maize
+28.62,802.44,56.37,7.48,107.01,55.22,24.99,Black,Moderate,Kharif,4.42,0.3,Maize
+28.84,703.91,47.65,6.31,52.31,73.48,25.74,Black,High,Rabi,0.67,0.316,Maize
+20.5,912.56,51.05,6.99,95.96,34.34,30.89,Black,Moderate,Kharif,3.35,0.259,Maize
+27.89,475.52,79.5,7.35,106.76,56.69,60.15,Alluvial,High,Rabi,4.58,0.314,Maize
+25.17,799.18,56.08,5.83,91.51,63.19,43.64,Sandy,High,Rabi,5.42,0.353,Maize
+22.89,617.98,62.65,7.16,101.16,70.16,39.95,Alluvial,Moderate,Rabi,6.93,0.265,Maize
+28.59,964.51,56.46,5.95,90.2,74.27,32.1,Black,Moderate,Rabi,0.93,0.26,Maize
+18.24,596.71,81.98,6.1,90.97,38.82,47.49,Loamy,High,Kharif,2.58,0.323,Maize
+25.15,721.71,57.57,7.54,83.75,33.92,47.77,Sandy,Moderate,Kharif,6.92,0.357,Maize
+16.72,688.82,80.46,5.7,83.14,62.84,59.7,Loamy,High,Rabi,9.57,0.261,Maize
+20.12,481.55,68.74,6.95,59.73,47.27,40.53,Alluvial,High,Kharif,4.34,0.286,Maize
+21.14,847.42,61.86,6.85,104.95,69.96,46.94,Alluvial,Moderate,Kharif,7.38,0.282,Maize
+18.27,456.2,62.19,6.01,91.31,55.97,21.97,Loamy,Moderate,Kharif,1.14,0.25,Maize
+22.2,901.48,61.54,5.49,96.12,68.78,46.56,Alluvial,High,Kharif,1.44,0.269,Maize
+22.29,728.68,65.42,5.7,104.89,32.02,54.29,Alluvial,Irrigated,Kharif,3.74,0.397,Maize
+17.15,667.1,58.2,6.93,101.49,46.41,29.81,Loamy,Low,Kharif,2.67,0.401,Maize
+18.17,502.63,54.52,7.52,85.2,47.79,34.09,Red loam,Moderate,Kharif,9.58,0.397,Maize
+21.02,920.85,68.71,7.28,133.64,42.98,63.25,Loamy,High,Kharif,5.04,0.229,Maize
+19.95,894.43,59.82,7.28,110.27,37.97,42.84,Loamy,Moderate,Kharif,6.01,0.285,Maize
+18.23,685.34,69.54,6.47,84.15,74.72,59.61,Loamy,Moderate,Kharif,1.91,0.298,Maize
+30.51,520.16,68.35,6.74,80.04,50.63,21.71,Alluvial,Low,Kharif,8.83,0.43,Maize
+31.1,528.86,63.66,7.65,91.09,68.86,46.49,Black,High,Kharif,6.25,0.271,Maize
+27.61,924.06,63.42,6.36,101.18,56.61,56.3,Alluvial,Irrigated,Kharif,8.55,0.427,Maize
+30.29,483.1,78.8,6.38,93.39,58.2,61.69,Alluvial,Moderate,Rabi,1.78,0.241,Maize
+28.87,597.74,54.59,7.6,50.75,74.9,50.46,Alluvial,High,Kharif,6.51,0.225,Maize
+17.1,453.0,80.74,7.27,118.78,69.8,51.5,Loamy,High,Rabi,0.73,0.299,Maize
+26.11,755.83,72.12,5.31,58.58,69.1,50.68,Clay,High,Rabi,1.19,0.306,Maize
+22.45,606.5,55.37,5.97,118.3,71.82,38.23,Loamy,Moderate,Kharif,2.58,0.339,Maize
+19.01,831.49,78.21,6.39,119.82,54.96,48.67,Black,High,Kharif,5.75,0.261,Maize
+24.32,525.72,74.91,5.95,92.22,42.79,26.02,Alluvial,Moderate,Kharif,2.3,0.308,Maize
+25.5,924.74,68.0,6.42,78.93,72.32,23.72,Loamy,Moderate,Rabi,3.48,0.317,Maize
+28.62,922.69,62.62,7.48,82.07,73.38,24.02,Black,High,Rabi,6.92,0.263,Maize
+30.01,546.89,57.02,5.61,107.47,72.48,32.1,Alluvial,High,Rabi,9.59,0.256,Maize
+24.01,679.35,63.48,5.8,81.34,46.64,22.36,Black,High,Rabi,4.03,0.296,Maize
+26.36,872.01,74.14,5.39,83.55,71.89,25.66,Black,Moderate,Rabi,2.39,0.305,Maize
+30.24,602.33,60.24,5.44,59.48,53.21,32.04,Black,High,Rabi,7.24,0.246,Maize
+30.5,591.34,73.09,7.41,53.54,47.89,54.3,Alluvial,High,Kharif,5.97,0.328,Maize
+17.22,652.77,60.24,5.74,87.02,44.94,35.38,Alluvial,High,Rabi,3.35,0.287,Maize
+29.55,462.51,79.35,7.18,116.33,50.61,37.91,Alluvial,Moderate,Rabi,5.0,0.282,Maize
+16.96,805.97,67.96,7.68,70.33,53.88,49.29,Black,Moderate,Kharif,1.84,0.331,Maize
+25.25,527.89,76.2,6.83,82.99,60.34,31.7,Black,High,Kharif,7.22,0.302,Maize
+17.0,528.07,47.28,6.81,88.05,36.04,63.11,Alluvial,High,Kharif,6.4,0.228,Maize
+23.34,747.26,78.1,6.46,126.3,60.35,26.16,Black,High,Kharif,2.37,0.288,Maize
+31.22,977.25,72.62,7.65,98.41,41.68,39.66,Alluvial,High,Rabi,8.38,0.247,Maize
+27.17,659.46,81.3,7.62,83.39,68.44,54.79,Black,Moderate,Rabi,5.87,0.333,Maize
+28.35,714.41,47.44,5.32,80.35,71.68,30.29,Black,High,Rabi,1.41,0.263,Maize
+23.69,801.09,51.27,5.99,83.82,71.38,64.7,Red loam,Moderate,Kharif,0.81,0.377,Maize
+16.92,685.51,56.92,6.79,134.36,47.38,45.82,Loamy,High,Rabi,1.47,0.219,Maize
+16.62,469.09,53.31,7.38,74.01,72.77,46.17,Alluvial,High,Kharif,1.87,0.281,Maize
+22.88,928.99,77.45,6.26,114.86,67.04,60.0,Loamy,Moderate,Rabi,8.62,0.176,Maize
+28.97,892.99,58.96,6.96,115.55,59.46,26.82,Alluvial,Irrigated,Kharif,4.22,0.408,Maize
+24.75,731.97,68.26,5.45,80.78,62.54,29.03,Loamy,Moderate,Rabi,7.43,0.329,Maize
+29.57,673.99,57.91,6.08,110.57,66.76,28.17,Alluvial,High,Rabi,7.74,0.313,Maize
+24.68,529.29,60.7,6.29,114.08,30.93,32.11,Loamy,High,Kharif,6.21,0.322,Maize
+28.14,504.33,65.5,6.52,81.39,71.98,57.24,Alluvial,Moderate,Rabi,7.43,0.24,Maize
+29.79,595.26,76.05,5.77,79.35,45.1,64.03,Alluvial,High,Kharif,5.72,0.273,Maize
+24.11,655.24,79.64,5.34,116.48,35.6,55.89,Black,High,Kharif,8.26,0.201,Maize
+24.74,962.53,48.86,6.51,111.07,68.82,28.07,Alluvial,High,Rabi,8.18,0.322,Maize
+21.06,882.7,65.05,5.47,76.59,72.09,58.28,Alluvial,Irrigated,Kharif,5.71,0.46,Maize
+20.6,612.59,59.71,6.79,78.39,62.97,38.2,Sandy,High,Kharif,6.94,0.387,Maize
+28.56,838.75,51.18,7.17,116.75,57.05,64.57,Alluvial,Moderate,Rabi,5.43,0.278,Maize
+18.87,964.46,51.08,6.27,112.72,61.7,39.02,Alluvial,High,Kharif,3.05,0.318,Maize
+31.5,769.93,49.77,5.48,130.87,43.38,24.14,Alluvial,High,Rabi,9.67,0.229,Maize
+20.01,808.29,72.44,6.76,76.6,42.2,46.9,Loamy,Low,Kharif,2.52,0.424,Maize
+21.98,476.76,69.59,6.23,129.58,54.39,62.28,Loamy,High,Rabi,9.78,0.332,Maize
+17.63,454.41,62.61,5.52,113.61,71.15,39.53,Loamy,Moderate,Whole Year,2.68,0.359,Maize
+27.21,558.13,70.54,7.26,54.25,71.02,21.33,Black,High,Kharif,4.86,0.302,Maize
+27.72,771.57,71.22,5.49,130.88,67.73,56.23,Alluvial,High,Rabi,5.38,0.319,Maize
+22.84,559.3,75.79,6.1,123.54,71.19,58.69,Sandy,Moderate,Kharif,7.2,0.35,Maize
+22.84,684.55,70.38,7.55,55.44,67.11,33.16,Loamy,High,Kharif,4.96,0.319,Maize
+16.18,666.65,80.26,5.57,93.9,65.39,62.41,Alluvial,High,Rabi,3.25,0.24,Maize
+20.96,582.48,65.54,6.59,80.34,45.92,57.29,Alluvial,Moderate,Rabi,6.51,0.224,Maize
+19.71,618.86,79.53,5.49,120.45,45.7,43.47,Alluvial,Moderate,Rabi,4.67,0.249,Maize
+25.77,534.99,71.25,5.73,108.99,40.33,25.29,Loamy,High,Rabi,2.03,0.252,Maize
+17.69,567.85,65.69,6.76,70.85,32.6,37.6,Alluvial,High,Kharif,4.44,0.23,Maize
+28.06,911.88,71.44,6.29,114.06,39.17,34.74,Loamy,High,Rabi,6.25,0.267,Maize
+18.29,816.8,54.43,6.24,126.13,39.19,42.85,Loamy,Moderate,Kharif,4.38,0.248,Maize
+30.17,567.61,72.73,7.42,112.16,61.38,53.87,Black,Moderate,Rabi,8.02,0.227,Maize
+29.68,917.76,63.79,5.48,82.97,66.16,60.58,Black,Moderate,Rabi,8.56,0.272,Maize
+24.73,970.3,63.22,6.53,134.08,40.42,62.41,Sandy,High,Rabi,1.15,0.356,Maize
+27.56,798.07,72.52,5.32,68.5,59.78,41.78,Black,Irrigated,Kharif,6.02,0.312,Maize
+22.82,740.46,65.76,6.14,107.59,64.13,20.66,Loamy,High,Rabi,4.21,0.26,Maize
+25.69,679.58,74.87,7.35,96.04,64.12,33.81,Alluvial,High,Kharif,2.79,0.252,Maize
+19.44,675.17,79.68,6.52,65.97,33.46,51.33,Black,High,Rabi,5.72,0.368,Maize
+27.97,569.27,66.03,7.28,89.36,42.53,49.46,Black,Moderate,Rabi,7.73,0.301,Maize
+19.0,496.84,72.16,6.18,86.75,31.4,31.68,Red loam,Moderate,Rabi,8.65,0.366,Maize
+19.22,722.53,73.5,6.35,106.68,34.24,53.66,Loamy,Irrigated,Rabi,3.6,0.457,Maize
+27.97,877.53,77.89,7.69,70.53,31.82,38.5,Black,Moderate,Kharif,0.63,0.271,Maize
+16.25,459.09,80.0,6.99,76.26,35.97,43.02,Sandy,Moderate,Kharif,6.02,0.359,Maize
+31.85,851.07,62.92,7.0,83.08,40.3,46.86,Black,High,Kharif,4.96,0.268,Maize
+29.78,694.42,80.84,6.51,130.68,67.48,36.31,Alluvial,High,Kharif,6.62,0.163,Maize
+31.59,486.99,66.97,7.09,118.87,48.62,29.19,Clay,Moderate,Rabi,0.68,0.401,Maize
+27.19,894.22,75.9,7.61,95.55,51.98,38.08,Loamy,High,Rabi,7.54,0.333,Maize
+17.52,764.86,72.3,5.46,69.62,71.21,47.73,Black,Moderate,Kharif,8.92,0.305,Maize
+20.58,875.4,82.9,5.37,126.28,58.02,63.8,Alluvial,High,Kharif,4.64,0.248,Maize
+22.34,804.73,79.11,6.03,96.91,65.52,38.73,Alluvial,High,Rabi,2.09,0.212,Maize
+28.77,622.91,57.78,5.86,61.02,41.54,35.99,Loamy,High,Whole Year,1.23,0.261,Maize
+31.79,593.82,50.55,7.29,110.07,57.77,27.02,Black,High,Rabi,3.1,0.246,Maize
+23.35,612.43,76.61,5.44,85.58,50.63,52.63,Alluvial,Moderate,Kharif,0.93,0.279,Maize
+18.02,748.15,74.55,7.56,51.34,53.52,41.19,Black,Moderate,Whole Year,4.36,0.259,Maize
+28.2,516.78,54.07,7.58,64.92,55.55,46.07,Alluvial,High,Kharif,7.55,0.201,Maize
+20.47,519.78,77.77,5.7,122.61,52.08,38.3,Loamy,Moderate,Kharif,7.96,0.268,Maize
+27.67,753.81,59.16,7.67,52.15,41.37,43.4,Alluvial,Moderate,Rabi,8.03,0.31,Maize
+26.04,847.64,52.47,6.4,79.85,34.22,41.88,Loamy,High,Rabi,7.97,0.31,Maize
+25.84,853.02,65.47,6.99,129.49,46.91,51.87,Alluvial,Low,Kharif,5.35,0.44,Maize
+25.84,932.62,65.35,6.5,54.27,31.57,44.8,Black,High,Rabi,2.55,0.263,Maize
+28.37,934.93,53.81,7.51,109.13,57.48,28.99,Sandy,Moderate,Kharif,8.64,0.298,Maize
+29.36,941.5,60.17,6.06,113.7,49.4,23.94,Alluvial,Moderate,Rabi,6.84,0.275,Maize
+25.78,809.6,58.43,7.34,130.51,69.82,53.26,Alluvial,Moderate,Whole Year,5.66,0.289,Maize
+21.55,680.89,75.6,5.97,62.09,44.09,58.23,Loamy,High,Rabi,9.32,0.293,Maize
+18.41,963.08,63.08,6.5,70.97,51.19,49.79,Black,High,Rabi,9.44,0.234,Maize
+28.55,695.07,78.14,5.9,110.96,68.53,36.05,Alluvial,High,Kharif,7.43,0.286,Maize
+29.81,885.92,53.24,6.47,59.94,60.7,62.75,Alluvial,High,Kharif,3.87,0.305,Maize
+16.72,565.49,47.55,6.7,59.0,69.29,43.54,Black,High,Zaid,2.91,0.27,Maize
+17.21,641.62,50.32,6.7,69.23,70.31,55.26,Alluvial,High,Kharif,2.14,0.287,Maize
+25.09,607.07,80.78,7.26,133.6,41.69,63.64,Alluvial,High,Whole Year,5.47,0.237,Maize
+27.02,925.8,73.83,5.48,126.15,65.73,27.12,Alluvial,Moderate,Rabi,5.08,0.289,Maize
+29.45,567.26,60.72,7.24,120.01,47.31,40.66,Alluvial,Low,Kharif,4.5,0.426,Maize
+20.99,582.38,70.55,6.79,78.23,71.76,58.02,Alluvial,Moderate,Rabi,7.09,0.286,Maize
+26.37,572.68,71.53,7.56,53.98,44.38,39.72,Black,Irrigated,Rabi,6.92,0.378,Maize
+22.32,546.34,52.65,7.29,53.56,48.86,27.57,Alluvial,Irrigated,Kharif,2.99,0.408,Maize
+21.01,893.34,48.81,6.42,82.27,44.25,32.86,Alluvial,Moderate,Kharif,7.45,0.268,Maize
+29.33,736.36,77.41,6.34,82.22,71.18,31.3,Black,Moderate,Rabi,3.59,0.291,Maize
+16.63,594.16,47.23,7.65,132.09,47.78,52.78,Black,Moderate,Rabi,4.13,0.247,Maize
+28.48,978.74,53.88,6.4,86.63,43.7,28.91,Red loam,Moderate,Kharif,4.46,0.467,Maize
+18.56,540.6,62.05,7.12,126.33,33.79,37.69,Loamy,High,Rabi,1.23,0.305,Maize
+31.17,611.44,56.52,5.97,73.61,31.62,61.71,Loamy,High,Rabi,9.49,0.26,Maize
+28.51,616.26,55.92,6.97,80.95,55.48,20.28,Sandy,Moderate,Kharif,4.06,0.355,Maize
+22.82,891.15,76.0,5.84,69.22,66.78,61.87,Black,High,Rabi,3.16,0.283,Maize
+21.31,801.28,78.34,7.12,111.84,51.8,51.22,Loamy,High,Kharif,1.96,0.262,Maize
+21.78,666.48,71.47,5.44,52.95,47.64,51.37,Black,High,Rabi,3.46,0.252,Maize
+17.95,508.9,70.33,7.4,117.19,36.35,44.55,Red loam,High,Rabi,6.88,0.365,Maize
+31.88,532.79,82.58,7.65,117.47,59.67,46.0,Alluvial,High,Rabi,4.74,0.272,Maize
+25.9,802.64,65.03,6.85,52.0,49.33,32.55,Red loam,High,Rabi,0.88,0.342,Maize
+28.25,584.1,78.16,5.55,60.71,74.06,50.32,Alluvial,Moderate,Kharif,6.98,0.253,Maize
+25.21,677.4,56.93,7.14,69.23,61.16,30.5,Loamy,Moderate,Whole Year,2.52,0.295,Maize
+17.82,978.36,53.6,6.73,84.97,35.69,21.25,Loamy,High,Rabi,4.55,0.252,Maize
+24.77,542.56,57.65,6.89,132.05,32.27,60.07,Loamy,Low,Rabi,8.48,0.411,Maize
+29.81,529.86,77.66,7.68,111.78,65.31,64.75,Loamy,High,Kharif,2.91,0.267,Maize
+28.1,493.28,80.27,6.08,60.86,49.91,21.91,Loamy,High,Rabi,1.78,0.289,Maize
+17.65,663.07,73.24,7.17,60.05,30.0,52.05,Alluvial,Moderate,Rabi,9.0,0.306,Maize
+29.18,926.36,66.91,7.25,82.64,59.98,64.5,Alluvial,High,Zaid,8.38,0.277,Maize
+17.4,484.88,79.09,6.41,77.2,51.44,34.32,Black,High,Zaid,7.52,0.293,Maize
+31.0,525.32,57.62,6.64,138.35,43.43,94.65,Sandy,Irrigated,Kharif,3.42,0.578,Cotton
+23.19,592.4,56.84,7.31,93.99,36.39,48.06,Alluvial,High,Kharif,5.0,0.538,Cotton
+20.2,480.3,47.64,8.33,114.47,34.95,55.95,Black,Moderate,Kharif,5.68,0.392,Cotton
+35.95,783.72,63.37,8.31,152.89,65.83,49.7,Alluvial,Moderate,Kharif,3.42,0.466,Cotton
+25.66,796.8,65.44,6.79,119.28,39.01,83.03,Black,Irrigated,Whole Year,9.98,0.337,Cotton
+26.21,522.54,68.8,7.04,102.92,56.28,58.73,Alluvial,Moderate,Kharif,6.66,0.393,Cotton
+36.18,545.4,54.19,7.5,119.45,42.08,51.98,Red loam,Irrigated,Kharif,2.48,0.523,Cotton
+29.71,999.31,57.77,6.86,138.26,49.72,35.15,Alluvial,Irrigated,Kharif,1.86,0.393,Cotton
+21.73,722.65,58.44,6.2,149.86,61.53,68.13,Alluvial,Irrigated,Kharif,8.37,0.392,Cotton
+35.94,528.34,68.5,8.43,85.06,59.71,32.62,Black,Irrigated,Kharif,6.89,0.456,Cotton
+27.66,960.1,71.22,6.06,153.51,24.74,82.94,Alluvial,Irrigated,Kharif,4.12,0.425,Cotton
+35.24,691.43,44.79,7.11,74.11,65.13,83.71,Black,Irrigated,Kharif,8.35,0.396,Cotton
+30.37,944.18,58.55,7.04,151.43,49.76,69.33,Black,Irrigated,Kharif,1.07,0.476,Cotton
+28.42,592.87,60.99,6.2,107.56,28.99,41.99,Black,Irrigated,Kharif,5.36,0.442,Cotton
+27.7,691.15,67.21,6.36,112.98,23.41,34.63,Black,Moderate,Kharif,9.62,0.504,Cotton
+19.82,1045.96,67.32,6.74,76.56,29.34,38.25,Alluvial,Moderate,Rabi,7.0,0.444,Cotton
+36.08,539.81,50.76,7.39,76.52,20.23,73.58,Black,Moderate,Kharif,0.73,0.38,Cotton
+20.77,1052.73,58.58,7.82,96.81,41.62,45.4,Alluvial,Irrigated,Kharif,5.7,0.399,Cotton
+27.55,1031.13,39.62,6.7,99.74,63.03,94.51,Alluvial,Moderate,Kharif,4.29,0.433,Cotton
+22.26,953.47,49.03,7.83,105.7,51.81,84.12,Black,Moderate,Kharif,1.83,0.418,Cotton
+26.48,795.61,51.5,7.3,154.7,27.44,73.9,Alluvial,High,Kharif,8.86,0.517,Cotton
+31.05,754.8,52.06,6.89,120.47,51.66,40.49,Black,Irrigated,Kharif,7.55,0.373,Cotton
+19.45,673.54,65.09,7.41,92.2,58.22,66.88,Alluvial,Moderate,Kharif,1.77,0.399,Cotton
+29.79,773.64,47.37,6.02,112.18,35.71,77.75,Alluvial,High,Kharif,4.98,0.477,Cotton
+20.65,844.18,56.82,7.02,114.32,69.31,42.76,Black,Moderate,Kharif,6.17,0.408,Cotton
+32.5,1025.22,57.6,6.45,92.85,30.93,46.05,Black,Moderate,Kharif,6.35,0.472,Cotton
+20.47,505.31,43.19,7.3,88.19,35.58,56.02,Black,Irrigated,Kharif,8.09,0.512,Cotton
+30.93,877.81,70.54,8.49,131.21,35.8,87.18,Alluvial,Moderate,Kharif,2.6,0.361,Cotton
+21.49,991.24,55.0,7.69,90.32,61.69,79.4,Alluvial,Moderate,Kharif,6.63,0.413,Cotton
+33.07,932.49,61.9,8.41,103.45,27.19,73.66,Black,Moderate,Kharif,3.47,0.436,Cotton
+26.69,856.49,63.83,6.58,104.45,34.8,42.91,Alluvial,Moderate,Kharif,9.02,0.406,Cotton
+36.21,687.31,49.21,6.16,111.32,26.0,46.16,Alluvial,Moderate,Kharif,8.66,0.435,Cotton
+34.43,931.73,42.28,7.73,150.33,57.54,51.56,Alluvial,Moderate,Rabi,1.11,0.387,Cotton
+31.29,598.44,70.97,8.18,94.6,63.08,82.21,Black,Irrigated,Kharif,6.44,0.416,Cotton
+30.49,643.5,67.95,8.4,88.51,24.85,42.64,Alluvial,Irrigated,Kharif,5.99,0.411,Cotton
+33.28,1068.18,70.57,8.33,104.19,45.78,75.87,Black,Irrigated,Rabi,4.37,0.343,Cotton
+34.95,479.73,71.61,7.7,123.67,34.88,46.17,Black,Irrigated,Kharif,1.82,0.421,Cotton
+36.56,682.56,49.86,6.86,114.25,44.24,87.19,Black,Irrigated,Kharif,2.87,0.409,Cotton
+20.32,867.78,58.43,7.04,105.89,63.18,42.72,Alluvial,Moderate,Kharif,2.94,0.423,Cotton
+24.78,825.51,72.85,7.09,148.26,38.98,33.56,Black,Irrigated,Whole Year,5.37,0.486,Cotton
+24.07,968.0,64.1,7.83,144.48,59.75,45.07,Alluvial,Irrigated,Zaid,6.4,0.397,Cotton
+19.64,1076.43,45.38,6.13,86.14,22.14,55.47,Black,Moderate,Kharif,5.33,0.433,Cotton
+34.51,995.6,37.36,7.95,109.16,74.39,61.41,Alluvial,Irrigated,Kharif,9.93,0.381,Cotton
+19.13,704.19,45.45,8.05,98.67,65.51,30.04,Black,Irrigated,Zaid,4.57,0.472,Cotton
+20.11,591.07,50.08,7.1,153.09,64.43,77.93,Black,Irrigated,Kharif,9.94,0.465,Cotton
+34.2,1026.96,62.85,6.71,97.73,21.14,79.46,Red loam,Moderate,Kharif,5.03,0.472,Cotton
+32.28,537.57,52.84,7.21,88.04,26.36,84.37,Black,Moderate,Kharif,6.26,0.462,Cotton
+36.15,925.36,53.04,7.48,129.58,30.69,59.07,Alluvial,Irrigated,Kharif,1.62,0.42,Cotton
+26.23,949.67,44.94,6.46,150.82,31.54,46.96,Black,Low,Kharif,1.6,0.541,Cotton
+33.92,770.13,59.33,7.19,110.64,62.24,70.86,Black,Moderate,Kharif,8.35,0.495,Cotton
+31.54,1032.17,66.53,7.4,127.07,70.95,70.25,Alluvial,Irrigated,Kharif,4.55,0.423,Cotton
+29.16,1037.76,58.11,7.32,134.54,59.2,42.56,Alluvial,Irrigated,Kharif,4.42,0.429,Cotton
+22.59,709.79,39.6,7.44,142.56,59.89,53.43,Loamy,Irrigated,Kharif,5.67,0.543,Cotton
+26.15,604.7,66.24,6.86,79.48,51.37,67.8,Black,Moderate,Kharif,1.27,0.403,Cotton
+34.78,909.19,47.85,7.5,87.11,68.96,37.47,Sandy,Irrigated,Kharif,1.02,0.52,Cotton
+22.9,999.75,40.14,7.22,128.77,34.4,70.58,Black,Irrigated,Kharif,3.34,0.34,Cotton
+26.76,646.68,63.1,7.99,140.8,74.22,81.43,Alluvial,Irrigated,Rabi,4.25,0.415,Cotton
+31.13,733.72,63.96,6.89,123.95,30.25,78.71,Alluvial,Moderate,Kharif,5.08,0.397,Cotton
+22.89,1059.38,62.74,8.39,106.3,46.13,88.37,Black,Irrigated,Kharif,1.67,0.45,Cotton
+34.1,796.92,42.51,7.82,121.02,60.22,80.03,Alluvial,Irrigated,Kharif,1.15,0.373,Cotton
+35.15,525.21,48.8,8.04,120.77,41.65,60.77,Alluvial,Moderate,Whole Year,3.88,0.374,Cotton
+33.9,916.12,65.4,6.3,81.95,35.76,63.68,Black,Irrigated,Kharif,7.52,0.457,Cotton
+24.51,617.0,62.06,6.48,77.88,49.27,83.41,Sandy,Moderate,Kharif,1.04,0.542,Cotton
+31.81,1015.96,57.98,6.31,80.32,59.66,41.95,Black,Moderate,Kharif,4.37,0.386,Cotton
+24.03,535.91,63.21,8.03,91.89,62.59,55.06,Alluvial,Moderate,Kharif,1.8,0.359,Cotton
+32.04,976.94,68.05,6.79,142.44,22.25,33.23,Alluvial,Irrigated,Kharif,3.7,0.388,Cotton
+22.23,627.25,53.47,7.19,136.56,61.26,59.69,Alluvial,Irrigated,Kharif,4.09,0.419,Cotton
+33.25,703.45,52.3,6.96,131.12,50.11,91.35,Black,Irrigated,Kharif,8.68,0.435,Cotton
+25.23,861.89,49.61,7.54,145.21,32.72,56.28,Alluvial,Irrigated,Kharif,3.2,0.468,Cotton
+31.33,632.73,44.25,6.66,84.43,25.26,57.24,Clay,Moderate,Kharif,1.11,0.522,Cotton
+24.71,588.8,55.55,6.26,133.9,69.84,78.32,Black,Irrigated,Zaid,9.36,0.379,Cotton
+29.47,932.8,51.63,8.2,125.14,69.46,70.53,Clay,Irrigated,Kharif,7.72,0.528,Cotton
+31.18,639.61,43.63,7.89,110.3,32.42,70.08,Red loam,Moderate,Zaid,8.55,0.536,Cotton
+24.72,455.53,50.76,6.75,73.18,47.8,56.2,Alluvial,Moderate,Kharif,2.28,0.437,Cotton
+27.01,757.51,66.27,6.25,106.43,54.57,43.99,Black,Irrigated,Zaid,7.52,0.414,Cotton
+24.09,641.83,72.39,7.61,131.0,73.71,54.52,Black,Moderate,Kharif,9.5,0.395,Cotton
+22.94,655.52,64.22,6.98,121.7,44.45,78.25,Alluvial,Irrigated,Kharif,2.1,0.374,Cotton
+20.03,817.48,68.84,6.38,120.81,56.56,57.26,Black,Moderate,Whole Year,1.75,0.353,Cotton
+33.35,770.01,64.01,6.78,113.73,67.13,60.35,Black,Moderate,Kharif,9.42,0.411,Cotton
+32.62,884.15,68.09,8.49,106.28,26.11,31.98,Alluvial,Moderate,Kharif,1.09,0.345,Cotton
+33.81,646.17,51.46,7.26,141.35,55.8,69.98,Alluvial,Irrigated,Kharif,2.41,0.466,Cotton
+19.13,737.74,48.85,6.13,108.27,34.01,52.87,Black,Irrigated,Kharif,6.54,0.402,Cotton
+32.79,499.9,38.69,6.05,86.05,42.79,90.83,Black,Moderate,Whole Year,8.99,0.471,Cotton
+27.59,695.2,68.95,8.23,98.54,53.83,90.25,Black,Moderate,Kharif,9.61,0.323,Cotton
+21.57,815.29,47.17,6.7,104.42,74.93,33.57,Black,Moderate,Kharif,5.35,0.386,Cotton
+20.57,641.03,71.8,8.36,98.46,51.4,89.12,Clay,Irrigated,Zaid,6.3,0.475,Cotton
+35.96,946.57,37.87,7.34,128.51,61.18,43.85,Alluvial,Moderate,Kharif,1.42,0.417,Cotton
+20.87,636.12,40.26,7.67,81.33,66.85,83.12,Loamy,Irrigated,Kharif,0.81,0.514,Cotton
+25.05,773.74,65.68,6.84,129.97,30.31,78.79,Black,Moderate,Kharif,5.37,0.459,Cotton
+34.71,603.81,53.2,8.31,126.1,41.38,38.54,Black,Irrigated,Zaid,9.6,0.472,Cotton
+23.46,669.27,69.24,8.42,107.69,37.65,64.2,Black,Low,Whole Year,8.31,0.557,Cotton
+19.86,1047.57,62.6,6.02,134.93,48.27,80.66,Alluvial,Irrigated,Kharif,0.53,0.396,Cotton
+34.3,689.96,54.86,6.02,111.83,74.26,48.09,Black,Moderate,Kharif,3.44,0.427,Cotton
+21.14,493.42,54.41,6.55,91.59,68.27,35.82,Alluvial,Moderate,Kharif,0.57,0.438,Cotton
+28.16,537.77,68.18,8.18,105.56,44.44,49.71,Black,Irrigated,Kharif,1.37,0.376,Cotton
+23.18,850.45,72.75,7.94,89.2,29.68,86.31,Black,Moderate,Kharif,9.85,0.44,Cotton
+35.38,986.63,38.89,6.26,118.36,49.23,59.77,Alluvial,Moderate,Whole Year,3.67,0.458,Cotton
+29.25,847.99,55.67,6.13,89.79,47.06,50.17,Alluvial,Irrigated,Kharif,4.91,0.428,Cotton
+21.4,1034.48,68.24,7.77,79.03,62.67,82.52,Black,Moderate,Kharif,5.98,0.396,Cotton
+28.52,471.66,60.0,6.2,106.98,36.1,65.45,Black,Moderate,Rabi,1.88,0.504,Cotton
+34.79,782.76,53.82,6.27,125.21,67.74,83.83,Black,Moderate,Whole Year,4.73,0.467,Cotton
+36.45,735.97,55.25,7.43,149.25,67.2,41.09,Alluvial,Irrigated,Kharif,6.72,0.404,Cotton
+36.97,497.22,45.03,7.02,99.56,21.19,35.97,Black,Moderate,Kharif,2.92,0.45,Cotton
+29.59,583.98,40.49,6.16,120.38,65.38,85.79,Alluvial,Irrigated,Kharif,4.28,0.452,Cotton
+35.77,663.09,69.9,8.45,126.25,64.93,78.72,Black,Irrigated,Kharif,6.84,0.437,Cotton
+36.51,1069.33,54.78,8.17,132.63,47.56,67.23,Loamy,Irrigated,Kharif,6.88,0.491,Cotton
+25.01,610.18,59.72,6.06,131.26,48.27,69.37,Black,Moderate,Kharif,7.65,0.446,Cotton
+22.41,702.72,71.12,6.99,80.61,48.9,37.12,Black,Moderate,Kharif,9.95,0.436,Cotton
+36.4,727.67,46.37,8.1,130.83,57.78,88.05,Black,Moderate,Kharif,7.71,0.392,Cotton
+28.23,666.28,48.83,7.51,97.4,62.73,34.6,Alluvial,Low,Kharif,9.53,0.548,Cotton
+24.4,462.08,52.55,6.08,151.08,31.55,81.28,Alluvial,Irrigated,Kharif,2.51,0.437,Cotton
+28.01,1024.42,42.28,7.61,89.79,28.62,74.42,Black,Irrigated,Kharif,4.35,0.397,Cotton
+36.71,634.12,47.61,6.89,117.99,33.88,89.49,Alluvial,Irrigated,Kharif,9.12,0.446,Cotton
+31.18,640.0,43.78,6.76,77.91,27.91,36.8,Black,High,Zaid,7.47,0.537,Cotton
+34.12,793.34,40.12,6.59,84.02,26.85,53.78,Alluvial,Moderate,Kharif,0.87,0.459,Cotton
+29.25,974.41,72.7,6.41,128.8,57.09,93.7,Black,High,Kharif,1.52,0.536,Cotton
+33.05,1023.42,50.78,7.58,106.56,44.08,50.17,Alluvial,Moderate,Kharif,8.81,0.385,Cotton
+20.21,618.84,69.84,7.58,131.29,34.14,76.76,Red loam,Irrigated,Whole Year,9.03,0.554,Cotton
+35.84,1067.28,68.27,6.43,73.93,51.88,89.32,Alluvial,Irrigated,Zaid,6.8,0.478,Cotton
+21.44,1065.79,71.72,6.41,95.45,25.51,47.66,Black,Moderate,Kharif,9.82,0.421,Cotton
+30.33,712.18,43.0,8.47,139.77,35.48,34.55,Black,Irrigated,Kharif,8.51,0.491,Cotton
+32.17,559.6,50.0,7.59,76.01,39.88,64.76,Alluvial,Irrigated,Kharif,8.07,0.402,Cotton
+29.72,1008.56,51.79,7.51,123.55,42.96,39.38,Alluvial,Moderate,Kharif,2.51,0.385,Cotton
+28.11,552.38,71.55,8.13,143.42,42.37,79.55,Sandy,Moderate,Kharif,5.49,0.566,Cotton
+22.59,922.84,63.87,6.36,144.63,34.81,93.85,Alluvial,Moderate,Kharif,1.16,0.493,Cotton
+32.3,468.38,56.48,6.13,129.6,23.07,89.26,Black,Moderate,Rabi,9.21,0.479,Cotton
+33.41,734.21,62.87,7.47,111.85,30.58,60.16,Alluvial,Irrigated,Kharif,5.56,0.448,Cotton
+21.33,686.77,40.57,7.56,107.98,62.79,44.33,Alluvial,Irrigated,Kharif,4.48,0.506,Cotton
+28.31,503.05,72.44,7.67,94.26,52.22,37.12,Alluvial,Moderate,Kharif,7.32,0.448,Cotton
+30.06,1012.26,39.83,6.83,91.1,74.34,55.31,Black,Moderate,Kharif,3.17,0.464,Cotton
+26.4,597.62,37.71,8.2,152.08,38.79,52.0,Alluvial,Irrigated,Zaid,6.68,0.432,Cotton
+35.18,842.96,41.82,6.29,141.76,27.66,63.82,Black,Moderate,Kharif,3.74,0.385,Cotton
+22.88,962.64,44.82,7.36,152.3,28.13,91.16,Black,Irrigated,Kharif,3.1,0.429,Cotton
+28.66,766.66,46.28,7.75,71.22,22.72,68.96,Alluvial,Moderate,Kharif,8.27,0.418,Cotton
+31.01,529.12,64.56,6.53,97.49,65.06,64.87,Black,Moderate,Zaid,5.42,0.428,Cotton
+23.56,956.33,66.44,8.45,112.66,45.02,78.98,Clay,Irrigated,Whole Year,3.32,0.494,Cotton
+19.01,1056.75,70.03,7.91,76.72,44.61,36.62,Clay,Moderate,Kharif,7.12,0.509,Cotton
+24.76,930.78,65.88,6.96,105.52,22.45,48.79,Alluvial,Moderate,Kharif,6.02,0.4,Cotton
+20.42,570.75,54.08,6.9,100.49,49.11,67.99,Alluvial,Moderate,Kharif,1.03,0.506,Cotton
+35.82,907.42,70.04,8.27,121.39,49.03,66.23,Alluvial,Moderate,Kharif,2.12,0.473,Cotton
+27.05,582.59,61.82,8.19,94.68,24.51,49.4,Black,Moderate,Kharif,5.23,0.458,Cotton
+20.38,868.34,45.55,7.22,94.32,59.75,91.44,Black,Moderate,Kharif,6.99,0.383,Cotton
+22.3,967.18,52.44,6.47,93.95,34.71,63.75,Alluvial,Moderate,Kharif,7.48,0.416,Cotton
+21.29,1026.26,54.77,7.13,73.23,60.08,64.32,Alluvial,High,Kharif,8.72,0.538,Cotton
+29.85,908.35,41.15,7.47,126.69,31.04,87.21,Alluvial,High,Kharif,7.14,0.458,Cotton
+36.66,916.44,41.25,7.89,78.1,21.51,56.24,Black,Irrigated,Kharif,7.39,0.514,Cotton
+28.1,878.38,44.3,7.86,154.63,56.61,62.08,Alluvial,Moderate,Kharif,1.09,0.364,Cotton
+29.2,859.21,47.89,7.15,93.74,40.32,40.37,Alluvial,Irrigated,Kharif,3.65,0.41,Cotton
+32.02,769.88,54.97,6.28,103.11,33.26,31.02,Alluvial,Moderate,Whole Year,6.61,0.386,Cotton
+23.38,980.58,44.54,6.18,129.78,42.14,89.8,Black,Irrigated,Kharif,3.7,0.439,Cotton
+21.63,377.15,69.87,5.75,124.08,62.8,100.23,Red loam,Moderate,Kharif,7.92,0.433,Tomato
+27.33,551.02,53.7,5.85,171.25,44.58,73.07,Red loam,Moderate,Zaid,4.1,0.411,Tomato
+27.8,691.43,75.43,7.23,165.99,99.79,56.17,Red loam,Moderate,Kharif,8.08,0.462,Tomato
+22.49,442.21,64.15,5.54,124.03,75.74,90.27,Loamy,Irrigated,Rabi,5.44,0.49,Tomato
+18.67,594.88,84.51,5.6,163.4,62.16,108.47,Red loam,Irrigated,Rabi,6.11,0.43,Tomato
+21.1,797.15,59.02,7.15,137.83,89.54,96.38,Red loam,Low,Kharif,1.31,0.631,Tomato
+20.24,744.64,86.72,6.94,174.37,85.39,69.1,Red loam,Irrigated,Whole Year,4.71,0.541,Tomato
+21.35,584.86,65.54,6.23,134.71,92.57,73.51,Red loam,Moderate,Kharif,7.37,0.477,Tomato
+24.08,693.29,53.05,6.74,133.31,75.47,73.36,Clay,Moderate,Rabi,1.0,0.608,Tomato
+19.4,744.72,58.06,5.88,129.16,58.61,66.09,Loamy,Moderate,Zaid,3.1,0.605,Tomato
+29.72,666.02,77.55,5.51,134.05,42.44,87.0,Red loam,Moderate,Kharif,3.46,0.499,Tomato
+28.68,637.05,74.66,6.01,158.07,81.09,82.73,Clay,Moderate,Rabi,2.49,0.564,Tomato
+16.55,742.89,81.79,7.44,165.64,79.03,84.45,Sandy,Moderate,Zaid,9.92,0.61,Tomato
+21.98,693.83,78.18,6.77,101.94,68.79,86.49,Red loam,Irrigated,Zaid,8.06,0.459,Tomato
+24.16,858.92,75.77,6.55,92.01,66.89,69.45,Loamy,Irrigated,Zaid,2.39,0.404,Tomato
+28.82,753.83,70.18,7.48,129.55,43.79,67.05,Red loam,Irrigated,Rabi,6.11,0.43,Tomato
+26.1,848.88,83.74,6.53,155.85,76.54,85.93,Sandy,Irrigated,Zaid,6.74,0.564,Tomato
+29.99,679.86,67.52,6.08,141.33,43.22,56.15,Alluvial,Irrigated,Zaid,2.69,0.566,Tomato
+25.59,870.41,76.88,7.27,170.6,71.64,95.65,Loamy,High,Zaid,6.75,0.619,Tomato
+29.57,728.4,85.29,6.53,99.95,74.33,58.25,Red loam,Irrigated,Rabi,1.57,0.522,Tomato
+19.76,610.97,82.12,5.83,113.54,44.28,95.89,Loamy,Moderate,Zaid,0.75,0.508,Tomato
+18.82,392.43,69.08,5.52,97.21,92.5,100.15,Loamy,Moderate,Whole Year,8.8,0.453,Tomato
+16.43,398.16,82.77,6.76,153.52,53.61,84.91,Red loam,Irrigated,Zaid,1.13,0.463,Tomato
+27.78,643.95,84.46,7.35,90.77,44.9,66.27,Loamy,Moderate,Rabi,9.72,0.522,Tomato
+23.83,528.29,70.68,7.46,149.19,83.68,65.64,Loamy,Moderate,Kharif,0.58,0.512,Tomato
+21.13,378.06,79.18,7.41,110.41,61.03,61.95,Loamy,Irrigated,Kharif,6.73,0.519,Tomato
+20.78,746.18,71.79,6.4,104.4,81.39,113.36,Red loam,Irrigated,Zaid,8.88,0.49,Tomato
+21.74,599.47,53.77,5.88,157.19,69.51,69.61,Loamy,Moderate,Rabi,0.78,0.455,Tomato
+26.77,828.01,68.07,6.6,170.28,53.8,83.81,Red loam,Moderate,Zaid,2.36,0.488,Tomato
+16.8,706.6,71.1,6.83,140.16,67.48,63.06,Red loam,Irrigated,Kharif,8.27,0.449,Tomato
+18.4,778.15,76.94,6.61,149.46,66.78,59.0,Red loam,Irrigated,Zaid,6.08,0.476,Tomato
+26.59,770.89,69.81,7.29,112.75,66.69,108.41,Loamy,Irrigated,Rabi,4.66,0.446,Tomato
+21.72,577.33,73.08,6.54,102.73,44.26,97.41,Red loam,Irrigated,Kharif,8.99,0.449,Tomato
+26.42,430.55,56.69,6.19,158.65,56.01,54.11,Red loam,Moderate,Rabi,0.91,0.527,Tomato
+19.65,814.15,79.08,5.54,133.95,74.42,76.06,Loamy,Irrigated,Rabi,2.57,0.521,Tomato
+23.87,742.67,75.83,6.21,158.75,59.16,87.13,Red loam,Irrigated,Kharif,8.09,0.504,Tomato
+19.74,479.61,60.18,6.18,132.35,68.51,64.19,Loamy,Irrigated,Zaid,4.95,0.517,Tomato
+28.44,745.24,53.27,6.65,156.86,41.12,85.73,Loamy,Irrigated,Rabi,3.77,0.489,Tomato
+18.25,648.48,85.98,5.51,110.24,101.0,61.12,Black,Moderate,Kharif,8.88,0.643,Tomato
+30.0,734.21,56.11,6.54,139.92,51.32,112.59,Red loam,Moderate,Kharif,3.16,0.463,Tomato
+18.24,436.95,62.27,7.09,166.99,103.38,65.1,Red loam,Moderate,Rabi,0.97,0.53,Tomato
+18.2,357.96,63.26,6.68,101.75,67.7,85.9,Red loam,Irrigated,Rabi,8.15,0.497,Tomato
+27.91,641.79,81.73,6.11,123.87,60.6,80.38,Loamy,Moderate,Kharif,1.44,0.554,Tomato
+21.11,633.77,80.38,7.14,171.42,93.58,86.71,Red loam,Low,Kharif,5.33,0.646,Tomato
+16.77,633.8,85.69,6.7,158.8,92.01,110.59,Red loam,Irrigated,Whole Year,2.53,0.444,Tomato
+29.04,397.18,70.41,7.34,166.85,50.17,73.83,Loamy,Irrigated,Kharif,7.33,0.547,Tomato
+26.43,622.66,63.92,7.17,116.34,72.99,76.08,Loamy,Moderate,Zaid,0.68,0.524,Tomato
+19.85,832.08,74.82,5.64,167.27,102.25,55.05,Loamy,Moderate,Kharif,9.6,0.421,Tomato
+23.04,393.94,74.32,6.18,162.75,68.25,62.53,Red loam,Moderate,Kharif,1.21,0.526,Tomato
+16.07,846.43,55.83,7.18,131.04,82.86,83.19,Red loam,Irrigated,Zaid,8.16,0.485,Tomato
+16.05,519.63,67.18,5.96,106.96,42.46,91.82,Loamy,Irrigated,Zaid,4.08,0.431,Tomato
+26.57,706.33,71.12,5.7,159.04,96.29,61.19,Red loam,Moderate,Kharif,7.13,0.541,Tomato
+24.93,519.9,55.37,6.35,100.94,101.6,80.89,Loamy,Irrigated,Rabi,6.13,0.474,Tomato
+17.01,503.9,83.76,5.79,150.43,103.27,101.39,Loamy,Moderate,Rabi,5.64,0.48,Tomato
+25.48,722.39,86.42,6.56,123.98,101.99,91.74,Red loam,Irrigated,Rabi,4.44,0.555,Tomato
+27.9,505.03,58.03,6.26,120.05,48.61,93.7,Loamy,Irrigated,Kharif,3.38,0.52,Tomato
+22.01,599.47,57.67,5.56,170.49,55.65,65.6,Alluvial,Moderate,Zaid,7.2,0.558,Tomato
+25.26,557.76,65.27,6.88,122.91,62.5,104.33,Alluvial,Moderate,Kharif,3.16,0.607,Tomato
+18.68,617.26,83.16,5.98,96.68,63.17,98.6,Loamy,Moderate,Zaid,5.19,0.438,Tomato
+25.33,500.67,73.09,6.67,127.89,94.35,67.22,Loamy,Moderate,Kharif,5.3,0.466,Tomato
+16.25,844.37,54.82,6.88,156.73,91.69,58.81,Loamy,Moderate,Kharif,5.16,0.488,Tomato
+19.46,826.79,84.79,7.39,134.22,84.01,100.6,Sandy,Irrigated,Zaid,5.46,0.569,Tomato
+16.19,360.31,87.03,5.94,158.48,43.79,109.88,Red loam,Moderate,Zaid,4.87,0.507,Tomato
+19.96,370.13,87.81,6.46,154.26,69.4,52.81,Loamy,Irrigated,Zaid,8.95,0.58,Tomato
+16.13,456.74,86.52,6.73,112.24,44.35,51.83,Red loam,Irrigated,Zaid,1.5,0.445,Tomato
+27.03,514.85,63.77,5.52,149.59,47.36,100.24,Red loam,Irrigated,Kharif,1.17,0.499,Tomato
+19.89,521.99,86.02,6.07,129.17,83.63,60.54,Red loam,Moderate,Zaid,7.49,0.507,Tomato
+22.6,652.96,53.67,6.75,143.22,97.93,82.87,Black,Irrigated,Rabi,8.29,0.627,Tomato
+24.18,619.52,63.46,6.96,114.46,87.91,54.56,Loamy,Moderate,Kharif,8.67,0.413,Tomato
+19.38,606.0,83.93,6.26,153.73,46.29,80.94,Red loam,Irrigated,Kharif,9.82,0.468,Tomato
+17.89,516.85,69.48,6.46,130.07,51.43,59.42,Red loam,Moderate,Kharif,2.18,0.487,Tomato
+17.84,756.06,85.57,7.39,121.37,48.81,83.7,Loamy,Moderate,Zaid,7.72,0.534,Tomato
+21.88,850.08,84.49,7.24,96.06,95.53,100.81,Red loam,Irrigated,Zaid,9.49,0.458,Tomato
+20.23,824.4,86.99,7.22,99.35,101.58,77.52,Red loam,Irrigated,Zaid,3.99,0.465,Tomato
+18.0,718.82,57.92,7.01,172.29,90.67,51.46,Red loam,Irrigated,Zaid,8.7,0.496,Tomato
+27.95,834.6,61.55,7.31,117.26,75.9,53.28,Red loam,Moderate,Kharif,6.86,0.463,Tomato
+16.01,777.12,54.85,5.88,122.83,71.52,73.07,Red loam,Irrigated,Whole Year,1.18,0.448,Tomato
+26.69,876.08,75.73,5.6,98.89,97.27,84.29,Loamy,Irrigated,Kharif,3.74,0.556,Tomato
+29.47,640.13,54.31,6.79,139.95,98.23,92.46,Red loam,Irrigated,Rabi,3.11,0.519,Tomato
+16.44,862.44,70.96,6.11,120.82,44.32,114.31,Alluvial,Irrigated,Rabi,2.71,0.553,Tomato
+24.51,563.42,59.48,7.13,153.14,83.0,65.36,Loamy,Moderate,Rabi,9.93,0.481,Tomato
+27.62,535.4,67.29,5.76,100.45,80.27,93.91,Loamy,Moderate,Whole Year,5.67,0.434,Tomato
+18.36,753.05,87.46,7.39,106.75,96.9,95.79,Red loam,Irrigated,Rabi,1.96,0.482,Tomato
+17.48,717.86,70.69,6.1,125.92,59.39,67.1,Red loam,Moderate,Zaid,4.59,0.527,Tomato
+18.45,873.16,72.2,6.87,117.66,46.16,113.43,Red loam,Moderate,Rabi,6.1,0.545,Tomato
+27.38,418.15,52.66,6.88,115.62,80.69,59.79,Red loam,Irrigated,Zaid,9.72,0.496,Tomato
+18.46,666.47,67.27,6.39,111.6,93.63,81.54,Red loam,Moderate,Rabi,6.35,0.427,Tomato
+25.14,428.7,71.95,6.55,152.41,43.58,107.71,Loamy,Moderate,Zaid,0.72,0.47,Tomato
+28.55,461.67,60.19,6.06,100.83,81.55,54.88,Sandy,Irrigated,Kharif,7.73,0.594,Tomato
+18.73,823.08,68.51,6.85,132.27,46.11,68.9,Red loam,Moderate,Rabi,3.99,0.466,Tomato
+28.79,545.2,65.44,6.27,161.11,82.3,89.92,Loamy,Moderate,Kharif,6.03,0.512,Tomato
+17.96,638.42,52.29,5.69,94.61,87.16,55.27,Loamy,Moderate,Zaid,8.9,0.498,Tomato
+29.07,805.13,76.96,5.84,113.1,53.83,89.23,Loamy,Irrigated,Rabi,9.73,0.515,Tomato
+19.15,711.17,61.13,7.27,137.73,52.09,64.58,Red loam,High,Zaid,3.21,0.573,Tomato
+19.35,767.1,54.03,6.24,132.99,76.42,97.36,Loamy,Irrigated,Kharif,4.56,0.45,Tomato
+27.7,428.78,68.42,6.48,93.11,52.72,103.74,Loamy,Irrigated,Rabi,7.61,0.422,Tomato
+29.46,593.25,60.58,7.38,141.32,46.84,87.22,Red loam,Moderate,Kharif,2.29,0.61,Tomato
+27.35,739.83,75.9,5.73,151.25,72.52,108.12,Red loam,Irrigated,Zaid,9.54,0.516,Tomato
+24.71,724.56,62.73,6.32,109.02,100.61,81.73,Loamy,Moderate,Kharif,1.64,0.56,Tomato
+21.84,737.26,70.79,5.65,106.32,94.6,97.12,Red loam,Irrigated,Zaid,2.7,0.496,Tomato
+26.29,511.42,58.34,7.07,116.57,99.44,104.64,Loamy,Irrigated,Rabi,3.48,0.423,Tomato
+22.28,519.88,78.8,7.44,127.23,95.97,86.78,Loamy,Irrigated,Kharif,4.68,0.457,Tomato
+28.62,747.85,69.59,6.71,117.67,103.93,93.38,Alluvial,Low,Rabi,8.99,0.652,Tomato
+26.58,689.3,56.32,6.47,148.26,90.64,51.3,Loamy,Moderate,Kharif,6.86,0.456,Tomato
+22.68,690.41,53.38,6.74,156.12,72.52,73.24,Red loam,Irrigated,Zaid,7.77,0.459,Tomato
+29.64,872.75,70.45,7.37,134.43,58.95,67.35,Loamy,Moderate,Zaid,1.39,0.442,Tomato
+26.75,746.03,63.22,6.11,161.22,44.7,107.27,Red loam,Moderate,Zaid,8.53,0.469,Tomato
+25.96,402.99,53.21,6.62,149.06,91.73,72.11,Alluvial,Moderate,Kharif,3.98,0.599,Tomato
+19.32,587.05,54.61,7.41,108.98,99.95,77.68,Red loam,Moderate,Rabi,5.89,0.547,Tomato
+22.48,777.44,58.47,7.42,122.74,62.2,106.85,Red loam,Irrigated,Kharif,1.77,0.455,Tomato
+27.28,874.56,65.59,6.39,93.95,40.89,109.89,Black,Moderate,Rabi,2.85,0.546,Tomato
+28.34,822.66,59.07,6.73,97.46,65.45,96.37,Loamy,Irrigated,Kharif,6.66,0.515,Tomato
+20.74,599.09,82.89,6.1,168.52,54.94,98.72,Red loam,Moderate,Rabi,0.79,0.479,Tomato
+20.79,839.84,52.88,6.66,136.66,54.26,77.88,Red loam,Irrigated,Zaid,6.97,0.507,Tomato
+18.61,492.76,80.82,6.41,147.0,60.69,74.78,Red loam,Irrigated,Rabi,2.62,0.421,Tomato
+23.22,484.35,85.86,7.31,138.18,63.04,74.77,Red loam,Moderate,Zaid,2.25,0.465,Tomato
+22.12,557.96,66.59,5.75,159.16,42.32,84.33,Loamy,Irrigated,Rabi,8.76,0.411,Tomato
+16.94,596.29,81.55,6.73,160.73,72.11,57.7,Alluvial,Moderate,Zaid,5.21,0.658,Tomato
+21.9,567.58,60.33,5.77,106.72,43.6,62.88,Black,Irrigated,Rabi,4.59,0.635,Tomato
+26.49,524.25,73.99,7.24,91.31,68.32,64.58,Red loam,High,Whole Year,8.93,0.62,Tomato
+17.47,786.0,59.56,6.29,116.91,66.01,59.78,Loamy,Low,Zaid,7.21,0.532,Tomato
+28.39,655.82,59.96,6.04,158.27,42.87,114.49,Loamy,Irrigated,Zaid,6.86,0.477,Tomato
+26.25,579.07,76.47,6.72,155.36,69.04,80.73,Red loam,Irrigated,Rabi,1.26,0.456,Tomato
+27.51,757.7,73.48,6.17,112.31,47.92,83.13,Red loam,Irrigated,Rabi,6.65,0.5,Tomato
+18.93,426.91,84.56,7.44,174.31,91.33,93.13,Loamy,High,Rabi,8.99,0.681,Tomato
+27.64,429.66,53.39,7.26,116.77,48.38,80.45,Loamy,Moderate,Rabi,9.39,0.494,Tomato
+19.28,394.73,61.33,5.54,93.05,99.47,72.88,Loamy,Moderate,Kharif,2.5,0.438,Tomato
+22.14,764.46,80.22,6.41,157.34,94.51,92.56,Red loam,Irrigated,Rabi,6.46,0.508,Tomato
+19.63,504.97,77.39,6.97,115.8,62.45,114.42,Black,Moderate,Zaid,0.88,0.573,Tomato
+24.91,467.26,76.37,7.04,130.22,80.15,79.66,Red loam,Irrigated,Kharif,4.82,0.528,Tomato
+26.43,463.19,52.38,7.05,159.84,43.87,89.71,Loamy,High,Zaid,3.08,0.584,Tomato
+29.62,869.26,61.66,5.58,149.93,69.31,56.55,Loamy,Irrigated,Kharif,1.57,0.517,Tomato
+25.88,833.17,75.49,7.05,120.46,51.91,91.78,Loamy,Irrigated,Zaid,2.11,0.397,Tomato
+22.29,652.45,67.68,6.33,152.28,84.58,104.16,Red loam,Irrigated,Kharif,9.54,0.471,Tomato
+21.06,762.17,78.6,7.29,128.08,74.48,77.03,Red loam,Irrigated,Rabi,5.83,0.464,Tomato
+28.79,566.89,78.94,5.73,111.04,92.48,99.59,Loamy,Moderate,Kharif,5.2,0.448,Tomato
+26.39,758.32,69.99,6.11,172.77,83.12,76.54,Loamy,Moderate,Kharif,8.04,0.45,Tomato
+19.67,794.61,53.16,6.54,138.21,76.47,80.89,Red loam,Irrigated,Kharif,5.62,0.468,Tomato
+20.03,413.74,77.33,6.79,121.78,101.81,51.44,Red loam,Moderate,Zaid,6.89,0.483,Tomato
+17.48,724.47,69.98,7.24,100.73,84.06,87.18,Loamy,Moderate,Rabi,3.95,0.477,Tomato
+16.73,713.34,67.7,5.89,159.36,92.17,81.62,Red loam,Moderate,Zaid,1.77,0.453,Tomato
+29.87,627.48,59.37,6.17,118.08,41.28,58.79,Red loam,Moderate,Kharif,3.25,0.434,Tomato
+24.08,384.92,58.89,6.31,169.64,64.52,93.16,Red loam,Moderate,Rabi,8.2,0.492,Tomato
+21.14,406.25,76.79,7.46,151.76,100.37,102.28,Loamy,Moderate,Kharif,3.92,0.5,Tomato
+17.76,662.35,70.91,5.91,128.41,91.8,88.38,Red loam,Moderate,Rabi,1.95,0.52,Tomato
+16.34,568.23,63.99,6.84,108.37,78.41,109.36,Red loam,Irrigated,Whole Year,2.85,0.527,Tomato
+29.95,404.79,58.5,5.76,117.85,53.66,82.35,Red loam,Irrigated,Rabi,6.74,0.532,Tomato
+25.74,531.51,55.89,5.64,140.06,73.84,98.24,Loamy,Low,Kharif,2.64,0.537,Tomato
+16.35,733.15,81.17,7.09,100.84,98.71,93.7,Loamy,Irrigated,Kharif,5.45,0.494,Tomato
+29.39,720.08,59.48,5.54,130.75,73.39,65.62,Loamy,Irrigated,Zaid,8.04,0.494,Tomato
+31.56,2557.05,85.04,7.15,159.85,71.14,54.79,Clay,High,Kharif,7.11,0.239,Paddy
+19.43,2295.25,66.53,7.26,152.1,45.55,78.38,Alluvial,Moderate,Kharif,3.2,0.314,Paddy
+21.74,1496.6,83.89,6.44,85.54,26.87,31.73,Loamy,High,Whole Year,4.94,0.292,Paddy
+19.08,2339.48,81.74,5.49,100.14,35.51,64.51,Loamy,Irrigated,Whole Year,0.6,0.269,Paddy
+31.78,2097.38,85.43,7.42,151.98,44.69,34.09,Loamy,High,Whole Year,4.19,0.23,Paddy
+30.66,1640.21,80.54,5.43,132.98,66.89,46.77,Clay,High,Kharif,1.35,0.226,Paddy
+39.1,2116.53,90.37,6.76,126.02,44.75,85.79,Clay,High,Whole Year,3.89,0.261,Paddy
+27.33,1058.35,62.06,6.31,102.69,74.84,80.21,Alluvial,Irrigated,Kharif,7.73,0.26,Paddy
+21.3,1882.08,71.13,5.57,71.09,27.17,50.1,Red loam,Irrigated,Zaid,7.27,0.242,Paddy
+22.22,1494.12,88.2,6.67,76.82,61.1,33.45,Alluvial,Irrigated,Whole Year,8.66,0.246,Paddy
+20.58,2230.64,86.25,5.29,136.01,44.29,91.42,Loamy,Irrigated,Whole Year,7.56,0.294,Paddy
+29.72,1991.12,96.32,5.25,99.34,53.62,92.66,Black,Irrigated,Whole Year,8.8,0.381,Paddy
+33.51,1088.88,85.4,6.63,160.84,20.17,46.12,Loamy,High,Kharif,7.76,0.234,Paddy
+25.33,1645.27,67.01,5.06,152.57,50.48,69.57,Alluvial,High,Kharif,6.16,0.278,Paddy
+38.15,1419.33,68.68,6.63,137.7,57.84,50.76,Clay,High,Kharif,2.05,0.308,Paddy
+32.55,1125.7,79.55,6.74,120.34,41.54,70.42,Loamy,Low,Kharif,5.64,0.368,Paddy
+25.13,1172.09,93.95,6.18,153.42,52.22,73.82,Loamy,Irrigated,Whole Year,8.12,0.227,Paddy
+21.68,2568.31,82.27,5.89,97.38,34.13,73.17,Clay,Irrigated,Kharif,5.65,0.243,Paddy
+38.22,2416.85,78.13,5.69,107.35,41.33,48.65,Loamy,Irrigated,Whole Year,6.76,0.211,Paddy
+21.49,1459.67,65.81,5.05,146.44,27.58,80.44,Loamy,High,Rabi,4.33,0.222,Paddy
+37.96,2156.71,81.54,6.32,103.04,48.63,72.6,Loamy,Irrigated,Whole Year,5.13,0.223,Paddy
+28.74,1202.35,75.31,5.82,110.24,51.44,88.69,Alluvial,High,Whole Year,2.03,0.258,Paddy
+39.91,1243.4,80.09,7.12,71.94,53.25,48.01,Loamy,Irrigated,Whole Year,9.0,0.266,Paddy
+35.82,1855.8,96.09,6.26,154.28,39.7,54.61,Clay,High,Kharif,9.31,0.251,Paddy
+30.95,1614.61,85.44,6.92,161.27,47.48,37.29,Loamy,Irrigated,Kharif,9.75,0.246,Paddy
+19.4,1310.36,80.45,6.36,73.25,29.37,62.48,Clay,High,Kharif,8.18,0.251,Paddy
+21.88,1938.13,74.13,6.46,99.99,24.78,44.49,Alluvial,Irrigated,Whole Year,5.43,0.268,Paddy
+30.97,1718.01,82.64,7.32,148.7,37.76,45.42,Clay,Irrigated,Whole Year,2.54,0.254,Paddy
+32.03,1774.92,87.82,7.08,140.56,66.56,34.15,Black,High,Whole Year,7.66,0.329,Paddy
+37.05,2130.81,76.54,5.54,103.82,35.63,41.45,Clay,Irrigated,Kharif,1.35,0.197,Paddy
+31.0,1926.96,77.08,6.08,75.12,48.41,62.81,Sandy,High,Rabi,7.61,0.374,Paddy
+36.31,1538.86,69.68,5.96,140.26,42.97,77.88,Alluvial,High,Kharif,8.14,0.224,Paddy
+35.42,1157.31,76.35,5.43,94.2,34.48,66.16,Loamy,Irrigated,Kharif,3.15,0.223,Paddy
+35.86,1470.82,67.89,6.09,112.97,20.89,37.61,Loamy,High,Whole Year,1.84,0.299,Paddy
+33.77,1662.77,76.53,5.34,118.14,26.96,60.98,Alluvial,Irrigated,Whole Year,8.49,0.308,Paddy
+18.89,1150.35,69.31,6.0,150.35,39.04,72.55,Clay,High,Kharif,2.75,0.232,Paddy
+31.8,1441.43,96.85,6.76,82.99,42.92,55.05,Clay,High,Kharif,0.58,0.277,Paddy
+24.79,1426.68,90.74,6.96,103.47,36.44,66.39,Clay,Moderate,Whole Year,6.74,0.415,Paddy
+27.66,1023.16,95.12,6.18,72.75,57.94,61.32,Red loam,Irrigated,Rabi,5.3,0.362,Paddy
+31.54,970.79,87.03,6.04,123.73,55.7,52.77,Clay,Irrigated,Zaid,5.82,0.261,Paddy
+21.38,2243.3,94.94,5.42,147.65,71.33,90.99,Loamy,Irrigated,Rabi,7.13,0.225,Paddy
+23.99,2305.81,97.3,6.23,70.92,27.7,50.94,Loamy,Irrigated,Kharif,3.72,0.238,Paddy
+18.45,1542.6,81.13,7.18,135.3,26.14,39.6,Loamy,Irrigated,Whole Year,1.3,0.34,Paddy
+36.24,1673.37,82.55,6.32,73.63,53.84,83.82,Clay,Moderate,Kharif,3.89,0.261,Paddy
+20.38,1636.03,88.18,5.27,89.57,28.12,81.8,Loamy,High,Kharif,8.7,0.242,Paddy
+37.01,2223.88,95.51,5.61,124.81,35.1,83.57,Alluvial,Irrigated,Rabi,8.59,0.267,Paddy
+31.4,2340.67,71.53,6.3,112.8,20.64,66.19,Clay,Irrigated,Kharif,5.72,0.289,Paddy
+26.67,1382.46,68.06,6.73,131.31,57.81,54.21,Clay,Irrigated,Kharif,0.61,0.314,Paddy
+33.32,1562.95,95.93,7.04,125.83,33.87,43.24,Loamy,High,Kharif,8.01,0.29,Paddy
+19.04,1017.2,71.03,6.72,150.95,50.76,64.59,Clay,High,Whole Year,3.99,0.169,Paddy
+19.85,1035.21,71.12,5.19,79.86,64.71,32.53,Loamy,Irrigated,Whole Year,1.46,0.251,Paddy
+35.78,1549.98,66.5,5.1,96.74,33.43,66.42,Clay,Irrigated,Whole Year,7.49,0.293,Paddy
+22.66,1186.82,73.39,7.44,94.4,45.09,31.95,Alluvial,Irrigated,Whole Year,3.42,0.271,Paddy
+33.64,1431.89,82.92,7.36,147.12,60.8,77.9,Alluvial,High,Kharif,1.75,0.243,Paddy
+37.5,2175.24,77.22,6.29,105.15,60.74,80.97,Loamy,High,Whole Year,8.05,0.235,Paddy
+34.14,1968.79,92.74,7.01,73.93,40.84,32.26,Clay,High,Whole Year,3.24,0.314,Paddy
+19.9,2476.6,75.62,6.44,145.24,37.84,76.55,Clay,High,Kharif,5.18,0.286,Paddy
+35.66,1339.41,63.51,6.56,123.44,42.12,71.85,Loamy,Irrigated,Kharif,9.0,0.208,Paddy
+26.64,2517.67,76.97,6.5,137.43,72.28,45.9,Loamy,Irrigated,Kharif,8.06,0.308,Paddy
+25.92,2480.18,81.22,6.49,72.98,29.36,71.14,Alluvial,High,Kharif,5.66,0.245,Paddy
+28.94,1169.7,79.86,5.42,81.98,71.3,69.32,Clay,Irrigated,Kharif,3.67,0.249,Paddy
+24.09,1821.89,74.55,5.33,95.26,44.11,31.97,Clay,High,Kharif,8.08,0.189,Paddy
+30.39,959.41,77.46,6.02,80.82,57.19,75.64,Loamy,High,Kharif,8.4,0.351,Paddy
+36.55,1734.0,69.42,7.07,121.09,28.42,62.86,Loamy,Irrigated,Whole Year,9.36,0.194,Paddy
+19.67,1766.83,86.73,6.98,125.39,69.99,91.23,Sandy,High,Whole Year,4.79,0.381,Paddy
+31.96,1818.32,76.13,5.73,148.16,44.83,62.59,Loamy,Irrigated,Whole Year,9.32,0.223,Paddy
+27.99,2147.21,75.22,5.05,79.55,47.29,74.85,Clay,High,Kharif,2.75,0.196,Paddy
+23.91,1821.05,91.97,6.0,138.11,68.22,44.06,Alluvial,High,Whole Year,1.73,0.241,Paddy
+27.98,1776.3,86.75,6.58,147.02,22.46,49.27,Alluvial,Irrigated,Kharif,6.81,0.309,Paddy
+25.4,1423.16,81.48,5.06,77.58,42.99,91.29,Clay,High,Whole Year,6.29,0.218,Paddy
+28.28,1971.17,90.63,7.42,114.39,51.55,58.91,Clay,Irrigated,Whole Year,1.44,0.249,Paddy
+36.62,1773.42,88.93,5.35,93.98,60.25,40.71,Clay,High,Whole Year,5.78,0.18,Paddy
+20.2,2262.18,75.32,6.62,138.91,31.53,87.5,Alluvial,Irrigated,Whole Year,8.51,0.203,Paddy
+37.94,1814.09,66.96,5.92,138.6,29.58,68.37,Loamy,High,Kharif,7.74,0.19,Paddy
+19.28,2577.43,89.09,7.16,131.86,67.1,37.3,Loamy,Irrigated,Rabi,5.38,0.201,Paddy
+34.17,1257.45,66.09,6.37,137.38,22.75,34.51,Alluvial,Irrigated,Whole Year,7.92,0.263,Paddy
+22.22,1031.61,93.45,5.19,93.44,58.24,56.61,Loamy,High,Kharif,4.07,0.292,Paddy
+38.07,1383.54,78.64,6.37,160.17,74.92,45.3,Alluvial,Irrigated,Kharif,1.73,0.254,Paddy
+29.58,1595.05,68.49,7.1,71.05,37.17,30.82,Loamy,High,Whole Year,2.0,0.296,Paddy
+20.43,1712.52,64.55,6.5,95.12,49.02,63.63,Loamy,Irrigated,Whole Year,0.79,0.281,Paddy
+39.97,1966.51,82.11,5.15,95.97,70.86,53.03,Alluvial,High,Whole Year,2.68,0.225,Paddy
+28.47,1022.65,96.94,6.79,100.7,37.53,59.16,Alluvial,Irrigated,Whole Year,6.9,0.196,Paddy
+36.15,1446.95,97.65,5.19,132.87,44.65,59.03,Clay,High,Kharif,5.37,0.228,Paddy
+33.18,2390.92,69.45,7.3,147.44,73.84,87.22,Clay,High,Whole Year,0.57,0.163,Paddy
+34.57,1123.38,64.96,5.01,111.1,47.68,71.45,Loamy,Irrigated,Whole Year,4.91,0.139,Paddy
+39.03,1300.02,80.6,6.84,122.9,71.1,54.57,Loamy,Low,Kharif,1.09,0.363,Paddy
+39.09,1181.35,72.97,7.06,90.78,33.36,71.75,Alluvial,Irrigated,Kharif,9.42,0.228,Paddy
+28.14,2402.04,65.4,7.47,160.16,24.31,90.67,Loamy,High,Kharif,6.87,0.259,Paddy
+31.26,1066.26,64.49,5.53,97.58,63.26,40.36,Red loam,Moderate,Whole Year,9.57,0.502,Paddy
+32.2,2297.57,65.85,6.26,136.22,52.28,84.13,Black,Irrigated,Whole Year,6.4,0.404,Paddy
+37.6,1758.77,91.69,6.01,79.73,23.38,33.34,Alluvial,High,Whole Year,1.99,0.245,Paddy
+25.42,973.15,67.52,6.05,76.51,48.09,59.58,Clay,Irrigated,Whole Year,4.27,0.272,Paddy
+23.78,1562.06,79.92,5.86,92.98,41.92,31.25,Clay,High,Kharif,8.36,0.251,Paddy
+28.29,1608.88,78.18,7.43,150.78,58.85,48.88,Loamy,Irrigated,Whole Year,9.22,0.249,Paddy
+26.52,1867.1,90.91,6.07,92.19,74.7,92.18,Alluvial,High,Whole Year,2.39,0.235,Paddy
+28.64,1766.71,73.58,5.33,105.76,56.97,80.86,Loamy,High,Whole Year,9.57,0.248,Paddy
+28.53,2089.54,95.18,5.93,155.7,70.46,90.49,Clay,High,Whole Year,3.4,0.278,Paddy
+35.22,1692.17,87.13,5.97,85.19,41.9,67.7,Alluvial,Irrigated,Kharif,7.36,0.211,Paddy
+19.64,2440.54,62.74,7.41,113.92,42.7,46.67,Loamy,High,Whole Year,7.79,0.256,Paddy
+29.51,1136.65,76.43,5.52,88.97,47.85,73.67,Alluvial,Irrigated,Whole Year,3.85,0.246,Paddy
+30.21,1256.51,92.95,5.64,91.51,46.44,62.43,Loamy,High,Kharif,4.89,0.29,Paddy
+21.04,2524.87,91.56,5.51,87.69,26.91,38.99,Alluvial,High,Kharif,5.35,0.286,Paddy
+31.68,1594.43,89.66,6.06,113.46,48.47,84.07,Alluvial,High,Zaid,8.49,0.196,Paddy
+35.15,1887.59,97.47,5.62,77.57,23.84,71.6,Loamy,Irrigated,Kharif,8.9,0.3,Paddy
+22.72,1983.51,89.39,7.47,87.14,62.13,52.02,Loamy,High,Whole Year,2.94,0.246,Paddy
+20.34,2426.76,63.49,6.08,74.96,25.25,72.83,Clay,Low,Whole Year,0.64,0.352,Paddy
+23.82,1787.87,82.63,7.31,131.31,42.81,90.47,Alluvial,Irrigated,Whole Year,4.58,0.207,Paddy
+31.06,975.65,71.34,6.65,73.05,24.58,49.07,Loamy,High,Whole Year,3.85,0.216,Paddy
+32.0,2174.58,86.43,5.5,116.93,63.54,60.92,Clay,Irrigated,Whole Year,2.04,0.283,Paddy
+35.84,2350.15,97.7,5.74,137.47,26.35,56.44,Loamy,Irrigated,Kharif,9.74,0.214,Paddy
+19.23,1885.56,93.07,6.2,77.46,50.83,51.58,Clay,Irrigated,Whole Year,9.79,0.283,Paddy
+25.37,1006.24,72.37,6.92,89.5,59.17,67.69,Clay,Irrigated,Kharif,7.48,0.303,Paddy
+30.64,2290.31,82.26,7.41,90.64,59.28,54.05,Loamy,High,Whole Year,1.3,0.274,Paddy
+34.05,1113.39,87.84,6.7,148.94,22.29,31.5,Loamy,Irrigated,Whole Year,9.65,0.284,Paddy
+38.03,1977.75,82.87,5.93,71.74,27.02,79.03,Alluvial,Irrigated,Whole Year,0.78,0.183,Paddy
+37.14,1936.05,84.11,6.33,78.73,44.48,94.97,Loamy,High,Whole Year,9.03,0.23,Paddy
+38.96,1579.4,90.33,6.55,77.86,65.32,74.01,Clay,High,Whole Year,3.06,0.136,Paddy
+29.27,2046.52,75.94,5.63,85.79,39.22,78.22,Clay,High,Kharif,7.81,0.272,Paddy
+36.86,950.3,75.05,6.84,126.97,29.77,49.74,Alluvial,Irrigated,Kharif,4.71,0.247,Paddy
+36.26,2499.5,84.83,5.88,127.32,37.16,89.14,Loamy,Irrigated,Whole Year,8.25,0.196,Paddy
+27.91,1479.97,78.96,7.05,81.84,67.17,88.34,Clay,High,Whole Year,2.21,0.257,Paddy
+38.53,1466.83,95.82,5.92,75.13,61.96,75.73,Alluvial,High,Whole Year,0.57,0.262,Paddy
+23.28,1114.32,71.37,5.44,72.71,70.01,30.53,Loamy,High,Kharif,2.42,0.251,Paddy
+39.46,1954.52,95.7,7.4,89.77,37.12,80.05,Alluvial,Irrigated,Rabi,5.8,0.179,Paddy
+34.81,1959.54,70.36,5.0,141.93,74.19,82.64,Clay,Irrigated,Whole Year,3.74,0.269,Paddy
+38.12,1825.18,88.2,5.3,127.81,58.65,59.43,Clay,High,Kharif,9.91,0.232,Paddy
+22.23,1091.4,74.13,5.32,119.7,54.82,67.59,Alluvial,High,Whole Year,5.22,0.254,Paddy
+33.76,1629.3,89.26,5.57,91.02,28.88,54.18,Alluvial,High,Kharif,3.37,0.235,Paddy
+23.91,1817.56,83.85,6.22,108.76,31.62,61.36,Loamy,High,Whole Year,3.0,0.213,Paddy
+21.78,1117.13,84.05,5.24,141.66,21.13,46.21,Loamy,Low,Rabi,8.54,0.369,Paddy
+31.22,2061.39,97.77,5.58,129.27,45.32,32.56,Alluvial,Irrigated,Whole Year,3.42,0.269,Paddy
+37.09,1553.34,64.56,7.24,154.38,67.01,84.93,Loamy,Irrigated,Whole Year,8.06,0.24,Paddy
+27.18,1323.46,70.34,7.25,149.22,50.44,70.05,Alluvial,High,Kharif,3.77,0.124,Paddy
+29.42,1178.07,80.47,5.61,87.51,23.57,79.57,Alluvial,High,Whole Year,4.19,0.245,Paddy
+26.27,1993.28,79.81,7.12,153.1,29.38,38.86,Clay,Irrigated,Kharif,9.33,0.288,Paddy
+22.43,1331.74,80.77,5.43,99.02,37.68,40.38,Loamy,High,Kharif,5.3,0.282,Paddy
+36.73,2059.91,94.3,7.23,162.77,58.51,62.65,Clay,High,Kharif,9.67,0.322,Paddy
+35.39,1265.79,71.42,6.28,101.41,67.33,60.79,Clay,Low,Kharif,0.66,0.386,Paddy
+26.03,1396.15,80.22,5.84,138.99,48.05,38.43,Loamy,Irrigated,Kharif,2.9,0.246,Paddy
+38.57,969.18,83.16,6.25,152.97,24.62,74.3,Clay,High,Kharif,9.57,0.23,Paddy
+38.27,1038.02,74.97,7.03,128.1,62.85,76.74,Alluvial,High,Kharif,8.1,0.315,Paddy
+32.68,2566.03,87.68,5.41,160.77,56.73,33.86,Loamy,Irrigated,Kharif,9.79,0.238,Paddy
+37.23,1535.29,63.64,7.11,156.57,65.13,38.32,Alluvial,High,Whole Year,0.54,0.209,Paddy
+24.55,2437.7,68.94,5.97,159.33,43.49,66.06,Loamy,Irrigated,Whole Year,9.58,0.323,Paddy
+18.63,1275.56,70.72,6.04,92.11,47.02,86.71,Alluvial,Irrigated,Kharif,1.9,0.221,Paddy
+26.85,2155.39,96.87,6.14,148.8,73.63,86.78,Alluvial,Irrigated,Kharif,3.2,0.288,Paddy
+34.83,1716.67,73.42,6.56,132.01,62.32,40.19,Alluvial,High,Kharif,0.52,0.296,Paddy
+26.06,1930.52,83.83,5.91,155.93,47.68,60.21,Loamy,Irrigated,Whole Year,8.06,0.233,Paddy
+19.09,2343.79,85.69,6.09,102.91,21.06,83.64,Red loam,Irrigated,Kharif,5.65,0.376,Paddy
+19.13,2165.17,80.19,6.62,117.75,47.05,41.17,Loamy,Irrigated,Whole Year,3.06,0.333,Paddy
+25.4,592.89,38.31,7.28,63.19,20.68,21.55,Red loam,Moderate,Rabi,5.81,0.171,Ragi
+25.62,457.14,64.02,7.44,37.8,47.74,14.14,Sandy,Low,Kharif,9.12,0.127,Ragi
+20.63,437.83,52.53,6.1,38.94,41.22,40.38,Loamy,Moderate,Kharif,6.33,0.205,Ragi
+19.87,439.07,43.05,5.01,51.98,17.57,26.99,Red loam,Low,Kharif,4.0,0.166,Ragi
+21.9,473.06,64.74,6.33,51.47,48.39,42.24,Sandy,Moderate,Rabi,5.24,0.146,Ragi
+21.71,339.52,56.87,4.86,65.98,46.65,31.34,Sandy,Irrigated,Kharif,6.32,0.334,Ragi
+16.5,553.74,56.19,5.54,21.93,11.68,11.05,Sandy,Low,Kharif,8.88,0.157,Ragi
+18.32,687.81,38.85,6.94,62.91,24.86,22.89,Loamy,Moderate,Kharif,6.95,0.188,Ragi
+31.34,507.49,48.92,7.17,52.04,13.2,45.68,Red loam,Moderate,Rabi,3.37,0.156,Ragi
+13.07,760.59,56.28,7.37,65.39,12.99,16.83,Loamy,Low,Kharif,3.32,0.224,Ragi
+16.34,508.99,48.48,6.52,52.09,43.75,30.4,Clay,High,Rabi,0.58,0.405,Ragi
+24.02,561.09,48.07,5.59,33.84,25.45,28.39,Red loam,Low,Rabi,8.63,0.18,Ragi
+19.03,388.19,47.53,7.63,20.54,40.5,29.09,Red loam,Moderate,Rabi,7.88,0.129,Ragi
+18.33,712.67,60.71,6.42,53.53,14.1,28.96,Loamy,Low,Kharif,9.27,0.25,Ragi
+21.76,762.17,32.99,5.57,56.64,50.09,20.26,Red loam,Moderate,Rabi,8.81,0.173,Ragi
+20.51,439.56,57.21,7.66,72.93,39.41,43.53,Loamy,Low,Kharif,3.39,0.172,Ragi
+27.33,706.83,60.44,7.76,59.45,44.41,16.72,Red loam,Moderate,Rabi,1.2,0.189,Ragi
+21.03,748.59,49.72,6.39,44.54,35.42,28.82,Red loam,Moderate,Kharif,6.69,0.227,Ragi
+18.44,333.48,48.95,6.12,34.1,42.75,12.94,Sandy,Low,Kharif,9.53,0.172,Ragi
+20.41,368.67,69.91,4.86,41.32,20.17,43.87,Loamy,Moderate,Rabi,8.21,0.182,Ragi
+31.45,334.3,33.33,7.11,27.33,15.98,10.89,Loamy,Moderate,Kharif,6.45,0.262,Ragi
+15.44,566.41,43.78,7.79,61.91,53.76,11.5,Sandy,Moderate,Kharif,1.4,0.199,Ragi
+33.93,428.57,66.9,5.08,60.22,33.6,49.24,Red loam,Low,Kharif,8.64,0.24,Ragi
+16.05,536.2,48.15,6.64,22.45,43.85,13.17,Loamy,Low,Kharif,0.65,0.176,Ragi
+21.96,590.97,54.87,6.78,28.47,39.09,17.31,Red loam,Moderate,Kharif,9.78,0.145,Ragi
+18.47,609.98,36.82,7.82,32.36,54.98,29.83,Sandy,Moderate,Kharif,3.36,0.214,Ragi
+28.73,681.2,40.3,7.86,47.63,51.26,38.27,Loamy,Low,Kharif,8.7,0.068,Ragi
+20.91,639.49,59.54,5.19,56.93,21.36,10.74,Loamy,Moderate,Kharif,9.45,0.195,Ragi
+33.71,342.51,43.94,5.8,62.7,36.82,35.77,Sandy,Low,Kharif,6.54,0.199,Ragi
+28.16,619.91,37.52,5.93,25.87,46.75,36.21,Red loam,Low,Zaid,2.67,0.15,Ragi
+15.55,474.43,42.47,6.27,73.15,35.87,45.6,Loamy,Moderate,Kharif,5.73,0.227,Ragi
+33.56,641.74,52.22,7.5,25.75,30.22,21.48,Alluvial,High,Rabi,9.52,0.448,Ragi
+20.13,351.91,52.77,4.8,73.32,11.74,40.14,Loamy,Irrigated,Kharif,3.17,0.289,Ragi
+22.44,561.01,36.11,7.76,40.6,13.64,25.49,Sandy,Low,Kharif,8.28,0.202,Ragi
+14.68,710.63,35.77,7.42,39.84,37.55,16.12,Clay,Low,Kharif,6.09,0.305,Ragi
+25.78,497.66,51.43,5.95,66.32,20.35,10.23,Red loam,Moderate,Rabi,1.51,0.226,Ragi
+23.4,592.43,43.27,7.01,52.72,24.62,11.01,Red loam,High,Rabi,2.69,0.328,Ragi
+21.84,765.24,34.3,6.57,67.21,31.63,10.12,Red loam,Moderate,Rabi,6.96,0.113,Ragi
+14.22,745.98,41.12,8.0,29.43,44.72,18.94,Sandy,Low,Rabi,4.37,0.199,Ragi
+21.29,657.2,68.78,7.74,40.84,17.81,46.51,Black,Low,Kharif,2.84,0.32,Ragi
+27.04,655.27,50.37,7.78,60.52,30.61,32.77,Red loam,Moderate,Rabi,7.05,0.117,Ragi
+29.83,333.71,60.25,5.11,52.8,47.61,40.2,Red loam,Moderate,Kharif,1.81,0.198,Ragi
+25.42,451.1,34.15,7.82,55.28,49.46,37.04,Loamy,Moderate,Kharif,8.81,0.189,Ragi
+32.56,490.98,71.07,6.96,22.31,50.81,29.38,Loamy,Low,Rabi,7.21,0.202,Ragi
+23.28,391.66,32.64,5.96,24.71,14.24,20.69,Sandy,Moderate,Kharif,1.66,0.178,Ragi
+19.53,535.37,63.68,5.09,62.21,43.73,31.57,Sandy,Moderate,Kharif,2.9,0.207,Ragi
+20.82,351.91,42.32,5.45,59.64,12.18,36.05,Red loam,Moderate,Kharif,3.04,0.171,Ragi
+13.96,444.11,53.78,5.93,35.06,15.91,42.77,Red loam,Moderate,Kharif,4.68,0.209,Ragi
+22.87,669.33,36.31,7.19,57.87,43.37,39.38,Sandy,Low,Rabi,8.35,0.205,Ragi
+29.1,473.85,62.1,4.86,63.41,33.95,21.69,Sandy,Moderate,Rabi,5.91,0.165,Ragi
+31.41,745.54,53.68,7.14,44.16,43.57,18.19,Sandy,Moderate,Kharif,4.29,0.226,Ragi
+29.29,438.31,45.28,6.88,50.98,17.3,22.4,Loamy,Moderate,Kharif,2.44,0.173,Ragi
+14.77,597.62,38.04,5.06,20.78,45.19,42.49,Sandy,Moderate,Rabi,3.44,0.23,Ragi
+18.3,455.88,66.23,7.17,38.1,34.03,12.47,Sandy,High,Kharif,9.46,0.348,Ragi
+27.56,751.39,54.74,6.6,73.73,38.9,11.23,Red loam,Low,Rabi,3.6,0.189,Ragi
+32.3,629.14,62.52,7.42,39.34,12.83,34.9,Sandy,Low,Rabi,9.44,0.117,Ragi
+17.77,487.02,56.86,7.14,69.59,51.2,41.07,Sandy,Moderate,Whole Year,0.87,0.211,Ragi
+19.17,327.31,34.15,6.0,71.25,22.87,27.09,Alluvial,Low,Kharif,8.5,0.259,Ragi
+13.22,605.51,48.15,5.54,56.17,47.56,32.34,Red loam,Low,Rabi,3.15,0.199,Ragi
+16.59,504.42,39.67,7.21,46.09,25.8,24.44,Red loam,Low,Rabi,0.51,0.167,Ragi
+31.91,573.71,47.01,7.4,41.99,11.53,42.84,Sandy,Low,Rabi,6.9,0.153,Ragi
+14.89,570.42,36.66,4.99,36.5,22.67,34.17,Loamy,Moderate,Rabi,8.98,0.162,Ragi
+26.31,406.7,34.19,6.65,22.61,37.57,19.02,Loamy,Low,Kharif,0.61,0.136,Ragi
+26.95,402.75,49.75,5.19,50.17,15.22,10.92,Clay,Moderate,Kharif,8.12,0.275,Ragi
+28.47,442.71,34.4,5.0,66.11,42.9,36.57,Sandy,Moderate,Kharif,2.7,0.157,Ragi
+15.41,701.72,33.13,7.42,27.72,49.9,39.19,Loamy,Moderate,Kharif,7.56,0.106,Ragi
+32.25,708.39,52.91,7.02,64.04,32.21,14.62,Red loam,Moderate,Rabi,0.54,0.207,Ragi
+29.78,364.03,36.53,7.73,61.31,36.54,40.77,Sandy,Low,Kharif,1.33,0.118,Ragi
+24.72,421.86,37.7,5.27,51.78,12.93,27.37,Black,Moderate,Rabi,2.66,0.267,Ragi
+28.87,590.43,60.23,5.49,46.48,12.0,42.7,Sandy,Low,Kharif,9.91,0.126,Ragi
+22.35,604.38,37.2,7.07,34.81,30.19,45.33,Loamy,Low,Kharif,6.48,0.22,Ragi
+30.75,442.53,64.45,4.85,65.25,40.4,13.51,Red loam,Moderate,Kharif,7.19,0.179,Ragi
+18.46,752.11,53.73,7.41,40.08,14.51,36.95,Red loam,Moderate,Kharif,1.74,0.184,Ragi
+31.63,504.59,45.62,7.65,25.44,15.27,21.97,Red loam,Moderate,Kharif,4.44,0.195,Ragi
+13.37,713.65,39.15,6.68,21.37,27.98,49.44,Black,Moderate,Kharif,1.85,0.205,Ragi
+21.24,434.07,70.19,6.89,34.44,39.03,43.94,Sandy,Low,Kharif,2.62,0.204,Ragi
+21.55,774.24,64.13,6.51,26.33,28.8,20.52,Black,Moderate,Rabi,7.73,0.308,Ragi
+19.17,499.54,64.27,6.41,50.09,12.4,25.94,Red loam,Low,Kharif,3.74,0.179,Ragi
+24.41,703.46,68.22,5.06,38.68,25.09,11.68,Loamy,Low,Rabi,4.09,0.202,Ragi
+32.65,493.55,61.06,6.28,64.22,42.06,24.72,Sandy,Low,Kharif,9.73,0.203,Ragi
+14.76,732.59,37.17,5.88,66.83,50.78,30.25,Sandy,Moderate,Rabi,5.07,0.092,Ragi
+23.69,753.62,54.48,7.84,29.92,42.59,42.49,Sandy,Low,Kharif,5.16,0.123,Ragi
+19.65,461.05,45.83,4.93,24.66,12.09,14.44,Red loam,Low,Rabi,3.12,0.146,Ragi
+19.02,675.12,38.22,6.77,70.46,40.59,42.44,Alluvial,High,Kharif,5.35,0.395,Ragi
+18.13,460.85,67.39,6.34,49.06,53.27,22.84,Red loam,Moderate,Rabi,1.74,0.205,Ragi
+21.09,701.51,70.95,7.32,40.76,45.49,24.06,Sandy,High,Rabi,8.39,0.254,Ragi
+29.78,473.87,40.92,7.75,36.89,27.93,37.98,Red loam,Moderate,Rabi,1.6,0.094,Ragi
+21.79,745.89,69.34,7.0,68.66,24.38,25.24,Loamy,Moderate,Rabi,8.31,0.172,Ragi
+23.6,725.05,68.35,4.58,41.06,33.69,37.13,Red loam,Moderate,Rabi,2.16,0.19,Ragi
+32.96,779.4,47.25,5.55,67.21,54.94,35.19,Red loam,Moderate,Rabi,9.54,0.215,Ragi
+14.62,313.67,68.25,7.12,74.57,27.86,26.64,Sandy,Moderate,Kharif,2.06,0.181,Ragi
+18.69,754.85,51.02,4.71,60.11,24.8,36.14,Red loam,Moderate,Kharif,3.68,0.116,Ragi
+22.75,745.04,68.96,4.81,27.26,32.3,14.26,Sandy,Low,Rabi,1.16,0.149,Ragi
+13.33,557.71,55.0,5.84,34.78,39.34,15.39,Red loam,Moderate,Rabi,5.19,0.155,Ragi
+25.02,573.33,48.83,5.17,60.98,15.72,14.15,Sandy,Low,Kharif,7.23,0.24,Ragi
+28.0,440.45,45.22,6.03,36.91,54.32,42.56,Loamy,Low,Rabi,7.29,0.231,Ragi
+13.77,506.07,62.93,6.54,71.47,49.04,23.31,Clay,Low,Zaid,5.87,0.263,Ragi
+26.32,423.35,34.14,4.54,21.22,10.38,14.41,Sandy,Moderate,Rabi,5.68,0.118,Ragi
+31.02,625.47,44.14,6.47,59.32,42.76,36.66,Red loam,Moderate,Rabi,4.52,0.198,Ragi
+28.39,581.94,50.43,7.16,23.74,40.29,49.89,Loamy,Moderate,Rabi,5.99,0.217,Ragi
+24.08,376.98,61.33,6.96,73.18,23.51,40.26,Sandy,Moderate,Kharif,7.69,0.2,Ragi
+26.79,509.45,64.39,7.36,35.98,25.29,47.44,Sandy,Moderate,Rabi,9.99,0.171,Ragi
+30.62,655.06,67.7,6.72,66.4,21.75,13.91,Red loam,Low,Kharif,1.1,0.204,Ragi
+31.5,663.68,55.1,4.92,49.26,26.06,41.69,Red loam,Moderate,Kharif,6.05,0.167,Ragi
+33.76,588.95,64.21,7.04,58.58,42.24,28.18,Loamy,Low,Kharif,8.13,0.256,Ragi
+30.98,535.49,40.88,5.09,20.01,42.32,14.44,Red loam,Moderate,Rabi,1.03,0.138,Ragi
+15.6,539.62,45.82,5.54,23.69,50.31,37.67,Sandy,Low,Rabi,7.17,0.211,Ragi
+23.04,506.34,32.45,7.74,53.18,19.14,46.78,Sandy,Moderate,Kharif,8.5,0.208,Ragi
+30.28,410.85,36.04,7.93,36.28,49.19,10.17,Clay,Low,Rabi,2.04,0.232,Ragi
+29.64,499.71,35.83,6.2,25.0,15.8,19.58,Sandy,Low,Rabi,1.79,0.163,Ragi
+16.28,628.26,32.81,4.91,66.44,48.02,23.17,Red loam,Moderate,Kharif,8.55,0.141,Ragi
+24.51,517.45,67.99,4.85,34.18,43.83,13.8,Sandy,Low,Rabi,4.31,0.156,Ragi
+13.59,633.73,65.11,6.82,28.32,14.65,32.91,Red loam,Moderate,Kharif,7.86,0.195,Ragi
+19.66,614.07,35.28,5.35,62.55,33.79,47.12,Loamy,Low,Kharif,9.31,0.173,Ragi
+30.24,407.89,67.84,5.42,31.29,21.89,46.4,Loamy,Moderate,Kharif,9.76,0.153,Ragi
+28.73,571.28,50.36,5.58,47.63,25.24,40.28,Sandy,High,Kharif,7.65,0.296,Ragi
+17.39,394.46,58.35,6.1,63.58,11.09,34.42,Red loam,Low,Kharif,3.14,0.227,Ragi
+28.9,659.77,52.9,7.34,44.04,15.57,32.58,Red loam,Low,Kharif,0.8,0.127,Ragi
+27.16,492.67,55.02,6.73,73.49,13.07,26.72,Red loam,Moderate,Rabi,5.7,0.254,Ragi
+14.09,401.3,35.05,5.51,54.51,35.48,34.49,Red loam,Low,Zaid,7.53,0.228,Ragi
+31.11,465.73,45.94,7.65,22.74,25.76,14.75,Alluvial,Low,Rabi,7.71,0.255,Ragi
+16.91,353.31,61.63,5.44,65.1,54.8,13.06,Sandy,Moderate,Rabi,3.35,0.111,Ragi
+30.29,374.05,45.7,6.31,32.45,36.07,33.15,Loamy,Moderate,Rabi,1.58,0.167,Ragi
+29.02,591.83,36.21,7.48,53.08,53.24,36.81,Red loam,Low,Kharif,7.9,0.148,Ragi
+28.47,631.3,49.36,7.73,24.01,46.15,18.61,Loamy,Moderate,Rabi,4.08,0.212,Ragi
+17.85,465.03,57.18,7.51,61.43,34.9,24.49,Sandy,Irrigated,Kharif,6.97,0.386,Ragi
+13.8,590.65,51.88,4.87,35.29,50.06,32.0,Red loam,Low,Kharif,8.3,0.156,Ragi
+14.12,763.39,66.93,7.7,66.6,31.58,46.96,Red loam,Low,Rabi,8.79,0.149,Ragi
+31.1,748.23,68.65,7.22,59.51,21.91,34.85,Red loam,Moderate,Kharif,6.94,0.102,Ragi
+16.55,524.02,36.11,5.68,40.86,30.95,28.66,Red loam,Moderate,Kharif,1.56,0.203,Ragi
+17.45,527.09,71.71,7.2,69.4,25.02,49.68,Black,Irrigated,Rabi,8.86,0.366,Ragi
+25.95,304.37,63.82,6.78,31.69,26.86,10.31,Loamy,Moderate,Kharif,8.32,0.181,Ragi
+33.62,497.3,63.3,4.85,62.73,26.71,11.58,Loamy,Moderate,Rabi,8.46,0.198,Ragi
+32.84,610.29,40.86,7.05,55.51,54.36,18.56,Loamy,Moderate,Kharif,4.56,0.227,Ragi
+21.62,774.43,51.26,5.4,69.02,32.1,33.97,Red loam,Moderate,Kharif,6.44,0.17,Ragi
+23.61,760.17,39.07,7.02,53.8,40.59,24.05,Red loam,Low,Kharif,4.87,0.198,Ragi
+32.05,729.11,71.61,7.6,20.45,38.87,12.73,Sandy,Moderate,Kharif,6.32,0.175,Ragi
+15.22,390.41,52.52,7.28,28.26,39.69,22.94,Red loam,Moderate,Rabi,1.64,0.194,Ragi
+13.12,324.86,69.56,7.68,32.42,34.62,48.2,Loamy,Moderate,Rabi,4.91,0.153,Ragi
+26.3,324.1,56.96,5.03,65.68,26.0,21.26,Red loam,Low,Kharif,2.07,0.226,Ragi
+32.64,716.88,67.44,6.93,54.37,10.66,39.92,Alluvial,Moderate,Kharif,8.33,0.294,Ragi
+24.36,761.15,36.92,7.08,27.06,27.18,33.42,Red loam,Moderate,Kharif,5.52,0.21,Ragi
+21.64,429.02,72.95,4.75,22.4,19.78,48.84,Sandy,Moderate,Rabi,1.86,0.237,Ragi
+20.7,769.39,49.81,5.03,45.63,40.56,43.29,Red loam,Moderate,Rabi,2.29,0.195,Ragi
+14.32,503.69,32.64,5.61,40.24,26.9,49.17,Red loam,Moderate,Kharif,2.7,0.185,Ragi
+27.59,448.03,67.95,7.24,20.85,46.76,22.02,Alluvial,Moderate,Kharif,9.72,0.28,Ragi
+32.46,682.76,58.38,7.24,43.76,36.76,23.95,Sandy,Low,Kharif,3.64,0.136,Ragi
+17.47,479.68,43.16,4.81,65.66,48.39,18.79,Sandy,Low,Rabi,2.65,0.233,Ragi
+29.65,686.11,40.49,5.68,27.38,13.34,49.69,Red loam,Low,Kharif,3.45,0.223,Ragi
+27.81,749.76,41.22,6.14,33.78,13.6,26.13,Red loam,Low,Kharif,4.61,0.131,Ragi
+26.89,2067.31,72.31,7.19,146.82,104.74,131.58,Alluvial,Irrigated,Rabi,3.58,0.291,Sugarcane
+36.14,1459.76,77.35,6.63,189.53,62.57,121.02,Black,Low,Whole Year,6.45,0.394,Sugarcane
+23.63,1536.08,85.77,6.36,198.75,51.28,139.69,Black,High,Whole Year,3.37,0.364,Sugarcane
+32.92,1423.27,84.21,6.57,191.4,93.73,144.51,Loamy,High,Whole Year,1.74,0.394,Sugarcane
+30.53,1659.3,74.81,6.37,202.97,60.52,105.09,Sandy,High,Whole Year,9.19,0.448,Sugarcane
+22.11,1395.12,64.51,7.64,258.49,96.59,153.74,Black,Moderate,Kharif,3.11,0.462,Sugarcane
+27.0,1871.03,85.86,7.32,198.47,87.42,106.58,Loamy,High,Whole Year,9.39,0.299,Sugarcane
+21.31,1243.46,83.57,7.48,263.3,83.93,148.51,Black,Irrigated,Whole Year,9.44,0.337,Sugarcane
+21.83,1438.09,65.65,6.5,254.33,87.38,140.13,Alluvial,Irrigated,Whole Year,7.33,0.348,Sugarcane
+33.4,1533.06,83.87,6.63,224.79,99.66,164.23,Alluvial,Irrigated,Whole Year,7.09,0.284,Sugarcane
+35.42,1516.98,63.47,6.3,196.88,68.89,92.19,Black,High,Whole Year,3.03,0.386,Sugarcane
+30.45,1564.64,69.48,7.84,234.81,70.88,79.79,Alluvial,Irrigated,Whole Year,7.66,0.36,Sugarcane
+23.59,1859.88,83.84,6.19,231.1,98.61,107.76,Alluvial,Irrigated,Whole Year,2.14,0.291,Sugarcane
+29.24,1832.68,75.54,7.78,230.27,89.98,84.33,Loamy,High,Whole Year,2.96,0.392,Sugarcane
+32.34,1821.12,62.07,7.96,162.62,101.82,113.41,Loamy,High,Whole Year,5.73,0.325,Sugarcane
+31.53,1204.34,77.17,5.74,252.97,108.96,136.33,Alluvial,Low,Whole Year,3.41,0.431,Sugarcane
+22.14,1454.3,79.63,5.98,172.33,80.42,92.14,Alluvial,High,Whole Year,6.04,0.265,Sugarcane
+35.0,1381.14,60.29,7.6,161.95,74.17,72.69,Black,High,Whole Year,8.45,0.318,Sugarcane
+25.09,1963.36,64.68,6.41,158.84,90.34,109.89,Alluvial,High,Whole Year,2.04,0.333,Sugarcane
+29.65,1913.12,69.35,6.04,164.8,97.62,128.34,Loamy,Low,Whole Year,0.67,0.489,Sugarcane
+25.4,1792.96,82.02,6.7,226.38,83.87,162.81,Loamy,High,Whole Year,7.62,0.289,Sugarcane
+25.12,1377.11,72.51,6.83,233.03,99.73,85.06,Black,Irrigated,Whole Year,7.63,0.262,Sugarcane
+29.62,1243.54,71.28,6.92,264.48,61.61,163.33,Loamy,Irrigated,Whole Year,2.53,0.35,Sugarcane
+36.98,1445.9,62.36,7.72,215.06,56.53,159.94,Red loam,Irrigated,Whole Year,2.53,0.402,Sugarcane
+31.07,2042.54,73.5,6.96,169.98,107.97,162.26,Black,High,Whole Year,1.3,0.258,Sugarcane
+25.8,1965.47,75.99,6.44,165.99,102.02,129.33,Alluvial,High,Whole Year,5.44,0.324,Sugarcane
+25.61,1634.92,85.04,6.45,162.34,88.02,133.19,Black,High,Whole Year,5.51,0.355,Sugarcane
+29.87,1431.54,67.66,6.9,248.33,101.66,161.46,Clay,Moderate,Whole Year,7.94,0.545,Sugarcane
+30.54,1631.41,63.03,8.24,186.88,56.95,116.91,Alluvial,High,Whole Year,3.08,0.331,Sugarcane
+28.91,1906.2,85.31,7.99,209.09,112.9,164.63,Alluvial,High,Whole Year,6.32,0.361,Sugarcane
+19.06,1621.01,88.35,6.1,193.3,111.07,110.71,Alluvial,High,Whole Year,8.11,0.373,Sugarcane
+28.14,1464.79,80.69,7.51,209.76,53.68,86.14,Black,High,Whole Year,2.46,0.312,Sugarcane
+20.1,1921.43,82.04,7.11,163.66,89.22,72.98,Black,High,Zaid,9.75,0.308,Sugarcane
+36.97,1153.26,57.99,7.81,164.93,53.95,92.53,Alluvial,High,Whole Year,5.28,0.35,Sugarcane
+35.6,1907.96,68.63,8.25,228.58,54.06,73.34,Loamy,High,Whole Year,1.39,0.311,Sugarcane
+35.25,2028.73,57.22,6.8,143.08,109.07,119.25,Sandy,High,Whole Year,7.08,0.445,Sugarcane
+34.48,1490.8,58.56,8.23,142.15,111.6,105.02,Clay,High,Whole Year,2.03,0.431,Sugarcane
+30.11,1837.66,63.52,8.19,219.84,105.06,121.31,Black,Irrigated,Whole Year,5.82,0.269,Sugarcane
+30.0,1375.15,72.57,6.22,250.55,57.32,134.58,Loamy,High,Kharif,7.65,0.375,Sugarcane
+26.67,1658.94,76.56,8.23,185.88,63.5,156.62,Black,Irrigated,Whole Year,1.93,0.287,Sugarcane
+35.54,1675.46,68.85,5.89,186.4,95.83,106.57,Black,Irrigated,Whole Year,1.96,0.35,Sugarcane
+19.66,1504.87,75.24,6.25,206.2,107.37,159.72,Red loam,Irrigated,Whole Year,7.08,0.391,Sugarcane
+22.82,1481.42,63.89,7.9,250.33,69.3,148.24,Loamy,Irrigated,Whole Year,3.11,0.331,Sugarcane
+20.43,1852.32,64.72,8.24,146.51,72.89,110.72,Black,Irrigated,Whole Year,8.44,0.333,Sugarcane
+18.35,1896.03,91.09,5.59,145.7,72.39,78.34,Loamy,High,Whole Year,6.72,0.338,Sugarcane
+20.79,1793.87,89.81,6.9,185.22,61.1,152.34,Alluvial,Irrigated,Whole Year,6.33,0.328,Sugarcane
+25.83,1758.03,92.82,8.13,140.54,107.55,76.32,Black,Irrigated,Zaid,5.62,0.271,Sugarcane
+25.07,1775.68,90.28,7.79,177.55,78.21,77.88,Sandy,Irrigated,Whole Year,6.61,0.422,Sugarcane
+31.36,1428.18,84.3,6.08,208.03,102.28,121.02,Loamy,High,Whole Year,6.77,0.341,Sugarcane
+33.02,1418.6,70.95,7.25,209.18,112.47,87.75,Black,Moderate,Whole Year,3.69,0.471,Sugarcane
+19.28,1542.11,71.2,8.26,193.88,69.87,104.71,Black,High,Whole Year,9.68,0.339,Sugarcane
+24.77,1691.06,60.58,6.36,202.61,65.06,121.48,Alluvial,Low,Zaid,2.12,0.413,Sugarcane
+21.61,2011.65,58.16,6.8,179.18,93.23,149.76,Black,Irrigated,Whole Year,0.56,0.26,Sugarcane
+28.84,1382.97,68.2,7.88,215.4,59.47,139.01,Loamy,High,Whole Year,4.15,0.29,Sugarcane
+31.95,2022.26,76.05,5.53,182.31,75.91,102.22,Black,High,Whole Year,5.32,0.362,Sugarcane
+35.03,1927.49,58.69,8.15,156.09,52.24,109.37,Loamy,High,Whole Year,7.01,0.312,Sugarcane
+21.55,1655.1,92.51,6.71,220.23,113.01,83.08,Alluvial,Irrigated,Whole Year,1.86,0.27,Sugarcane
+26.5,1884.85,85.88,7.52,142.77,86.71,141.01,Alluvial,Irrigated,Whole Year,1.09,0.26,Sugarcane
+30.39,1997.77,70.66,7.85,179.15,87.06,131.6,Black,High,Whole Year,7.19,0.314,Sugarcane
+18.38,1281.11,81.44,7.59,154.41,64.8,79.4,Black,High,Whole Year,6.99,0.268,Sugarcane
+23.33,1776.6,90.4,6.47,181.14,87.14,93.32,Loamy,High,Whole Year,5.34,0.31,Sugarcane
+32.13,1946.43,68.16,6.6,184.57,104.14,74.21,Loamy,High,Whole Year,2.38,0.362,Sugarcane
+26.18,1616.58,89.44,6.23,248.48,91.88,71.93,Black,Irrigated,Whole Year,2.68,0.22,Sugarcane
+34.59,1179.91,89.25,7.33,232.19,50.17,129.68,Loamy,High,Whole Year,8.64,0.297,Sugarcane
+22.42,1899.56,63.46,7.78,257.56,71.82,120.34,Loamy,Irrigated,Whole Year,8.79,0.335,Sugarcane
+30.46,1832.33,70.18,6.63,209.21,110.97,138.78,Black,High,Whole Year,4.4,0.348,Sugarcane
+23.31,1717.04,81.73,6.79,210.69,95.11,142.93,Alluvial,High,Whole Year,7.98,0.281,Sugarcane
+19.36,1825.45,75.4,7.47,199.61,70.3,97.08,Alluvial,High,Whole Year,7.82,0.346,Sugarcane
+20.71,1340.63,81.69,7.07,165.48,108.68,96.21,Loamy,High,Whole Year,3.3,0.298,Sugarcane
+31.86,1342.58,70.57,5.52,234.83,90.68,147.69,Loamy,Irrigated,Whole Year,8.99,0.375,Sugarcane
+21.27,1541.23,86.98,5.55,154.03,114.39,96.64,Black,High,Whole Year,6.75,0.357,Sugarcane
+34.03,1368.5,72.93,5.94,214.49,66.29,101.71,Black,Irrigated,Whole Year,4.58,0.419,Sugarcane
+34.43,1796.04,57.29,7.23,151.72,100.76,164.19,Loamy,Irrigated,Whole Year,8.63,0.299,Sugarcane
+26.46,1812.39,70.53,8.1,151.81,74.1,137.35,Alluvial,High,Rabi,5.77,0.29,Sugarcane
+30.67,2015.03,81.74,6.4,164.84,105.55,88.46,Alluvial,High,Whole Year,9.31,0.285,Sugarcane
+25.82,1376.33,61.65,7.9,209.78,105.99,148.96,Alluvial,Low,Whole Year,1.75,0.403,Sugarcane
+36.42,2065.25,63.73,7.92,188.8,74.79,94.96,Alluvial,Irrigated,Whole Year,6.79,0.334,Sugarcane
+20.49,2024.74,89.4,6.47,153.94,95.77,139.19,Alluvial,Irrigated,Whole Year,6.38,0.344,Sugarcane
+18.64,1519.15,78.03,7.57,179.52,81.45,147.34,Alluvial,Irrigated,Whole Year,4.26,0.351,Sugarcane
+23.43,1757.81,80.6,7.16,152.46,114.69,108.04,Black,Moderate,Whole Year,9.73,0.5,Sugarcane
+24.82,1526.9,89.6,5.95,143.57,109.08,148.05,Alluvial,High,Rabi,5.77,0.315,Sugarcane
+27.34,1167.14,62.33,6.56,225.47,64.85,110.19,Black,Irrigated,Whole Year,5.57,0.264,Sugarcane
+33.7,2070.93,70.49,6.21,154.28,59.16,151.09,Loamy,Irrigated,Whole Year,6.29,0.379,Sugarcane
+18.42,2020.55,89.5,7.02,212.16,95.83,95.15,Alluvial,High,Whole Year,5.18,0.238,Sugarcane
+25.25,1322.3,69.79,6.45,202.41,93.85,161.98,Red loam,Low,Whole Year,5.69,0.608,Sugarcane
+25.25,1446.76,87.7,6.12,162.53,51.01,90.0,Loamy,High,Whole Year,8.68,0.337,Sugarcane
+21.12,1174.14,60.24,6.3,261.53,86.3,105.46,Black,Irrigated,Whole Year,8.57,0.322,Sugarcane
+33.0,1316.8,77.64,8.25,176.37,101.63,116.6,Alluvial,Irrigated,Whole Year,1.31,0.369,Sugarcane
+35.99,1421.3,65.15,5.86,258.25,96.27,140.46,Alluvial,Irrigated,Whole Year,2.85,0.275,Sugarcane
+32.92,1263.51,63.82,6.09,209.61,101.16,99.86,Clay,Low,Whole Year,2.59,0.529,Sugarcane
+36.0,2037.36,92.66,7.76,163.52,63.78,102.32,Alluvial,High,Whole Year,2.27,0.305,Sugarcane
+30.48,1758.04,60.42,6.39,264.1,94.1,139.36,Loamy,Irrigated,Whole Year,2.73,0.312,Sugarcane
+21.66,1684.52,68.81,7.8,162.99,80.2,71.3,Black,Low,Whole Year,5.16,0.447,Sugarcane
+32.42,1327.37,77.46,7.78,236.03,102.19,153.54,Black,Irrigated,Whole Year,7.12,0.288,Sugarcane
+36.91,1162.72,69.78,6.29,172.79,64.46,137.37,Loamy,High,Whole Year,2.9,0.373,Sugarcane
+34.65,1942.49,91.74,7.13,253.58,102.55,154.99,Alluvial,Irrigated,Whole Year,1.71,0.346,Sugarcane
+25.52,1402.46,67.5,5.85,240.72,50.6,99.69,Alluvial,Irrigated,Zaid,6.7,0.317,Sugarcane
+22.7,2055.59,71.3,7.18,170.19,81.88,77.04,Black,High,Whole Year,5.81,0.317,Sugarcane
+30.76,1551.24,61.16,5.79,234.3,64.37,72.67,Alluvial,Irrigated,Zaid,1.74,0.304,Sugarcane
+28.09,1286.13,62.03,7.13,263.13,56.26,97.14,Black,Irrigated,Whole Year,4.38,0.394,Sugarcane
+23.88,1426.32,68.01,7.98,230.47,93.53,145.88,Alluvial,Irrigated,Whole Year,6.61,0.31,Sugarcane
+19.27,1629.93,69.46,7.38,258.88,81.56,114.29,Alluvial,Irrigated,Whole Year,6.86,0.358,Sugarcane
+18.26,1340.3,81.58,7.64,244.98,68.99,158.45,Black,High,Whole Year,4.17,0.392,Sugarcane
+31.34,1569.38,75.8,6.95,226.45,53.12,137.44,Black,Irrigated,Kharif,7.59,0.327,Sugarcane
+33.29,1834.94,90.31,6.75,161.64,53.11,93.41,Clay,High,Kharif,1.09,0.374,Sugarcane
+31.23,1438.09,88.43,6.44,217.46,68.59,157.14,Black,High,Whole Year,6.69,0.344,Sugarcane
+32.11,1171.3,91.52,6.46,163.72,105.3,136.78,Loamy,High,Rabi,1.26,0.388,Sugarcane
+24.66,1404.25,77.79,8.11,144.37,100.0,138.66,Alluvial,High,Whole Year,2.44,0.275,Sugarcane
+28.36,1861.78,89.24,7.71,164.41,88.98,101.56,Clay,High,Whole Year,3.2,0.415,Sugarcane
+18.18,1413.98,61.29,5.79,149.69,88.56,87.99,Alluvial,Irrigated,Whole Year,5.23,0.337,Sugarcane
+25.58,1847.86,59.63,5.75,221.5,81.65,145.09,Loamy,High,Whole Year,9.83,0.353,Sugarcane
+23.04,1344.13,90.99,5.55,260.67,59.7,147.85,Black,Irrigated,Whole Year,3.81,0.29,Sugarcane
+30.49,1164.55,59.32,5.78,192.37,102.96,154.38,Black,Irrigated,Whole Year,2.01,0.319,Sugarcane
+26.21,1663.27,87.0,7.75,152.51,110.71,80.49,Black,Irrigated,Whole Year,3.64,0.307,Sugarcane
+28.42,1335.62,57.73,7.07,198.16,92.69,83.94,Loamy,High,Whole Year,5.72,0.308,Sugarcane
+21.45,1564.55,65.8,6.98,174.41,106.19,127.7,Loamy,Irrigated,Whole Year,4.14,0.345,Sugarcane
+29.97,1561.12,79.63,5.91,261.27,97.42,93.77,Black,High,Whole Year,0.89,0.329,Sugarcane
+24.02,1267.5,74.43,6.97,227.74,113.05,111.32,Black,Irrigated,Whole Year,3.77,0.374,Sugarcane
+31.77,1164.6,67.42,7.3,163.24,69.68,116.17,Loamy,Irrigated,Whole Year,3.84,0.322,Sugarcane
+25.05,1750.79,69.82,7.39,231.15,94.89,80.83,Loamy,Low,Whole Year,2.86,0.433,Sugarcane
+32.42,1259.96,70.32,5.92,172.25,59.92,154.24,Loamy,High,Whole Year,5.45,0.294,Sugarcane
+36.49,1582.86,90.36,5.53,170.94,56.76,143.11,Black,High,Whole Year,6.82,0.325,Sugarcane
+31.3,1776.6,70.93,7.41,252.18,71.62,159.76,Red loam,High,Whole Year,0.79,0.46,Sugarcane
+35.71,1964.96,68.5,7.14,149.66,66.76,78.95,Loamy,Irrigated,Whole Year,4.62,0.342,Sugarcane
+26.72,2051.7,67.66,7.26,192.51,53.97,116.49,Alluvial,Irrigated,Whole Year,7.76,0.339,Sugarcane
+26.9,1976.14,84.6,7.77,241.66,91.78,113.51,Black,Irrigated,Zaid,0.94,0.387,Sugarcane
+34.74,1981.77,75.88,5.88,210.64,90.86,151.49,Black,High,Whole Year,6.63,0.33,Sugarcane
+31.11,1790.0,82.37,6.4,211.96,88.62,99.93,Black,Irrigated,Zaid,5.34,0.359,Sugarcane
+21.33,1899.77,88.98,7.88,194.17,99.31,79.27,Sandy,Irrigated,Whole Year,1.42,0.417,Sugarcane
+33.72,1909.93,89.98,6.33,258.72,59.86,77.79,Alluvial,Irrigated,Whole Year,7.43,0.367,Sugarcane
+21.98,2032.46,59.19,8.02,178.06,82.51,110.12,Alluvial,Irrigated,Whole Year,2.28,0.377,Sugarcane
+28.81,1980.68,79.92,7.43,223.45,79.21,135.49,Loamy,High,Whole Year,7.8,0.318,Sugarcane
+18.24,1352.04,59.34,7.68,234.48,102.89,70.43,Loamy,High,Whole Year,1.3,0.316,Sugarcane
+30.42,1285.66,63.67,6.07,169.84,64.73,107.54,Loamy,High,Whole Year,1.7,0.267,Sugarcane
+18.93,1966.49,59.87,5.92,142.77,90.84,125.33,Loamy,Low,Whole Year,3.32,0.408,Sugarcane
+36.27,1687.98,92.55,6.54,197.2,71.1,87.37,Sandy,Irrigated,Whole Year,7.35,0.378,Sugarcane
+26.02,1936.12,82.07,7.66,239.06,55.98,75.29,Alluvial,Irrigated,Whole Year,0.71,0.341,Sugarcane
+35.94,1311.0,66.29,7.62,236.9,76.32,160.34,Alluvial,High,Whole Year,3.68,0.416,Sugarcane
+19.81,1880.05,73.37,6.88,163.3,92.96,122.37,Loamy,High,Whole Year,9.24,0.36,Sugarcane
+32.73,1902.21,77.55,5.53,235.21,56.93,81.1,Alluvial,Irrigated,Whole Year,9.04,0.284,Sugarcane
+29.28,1342.95,66.44,6.71,155.26,55.12,134.61,Alluvial,Irrigated,Whole Year,4.71,0.323,Sugarcane
+19.57,1919.78,79.75,7.06,156.68,68.68,116.82,Alluvial,Irrigated,Whole Year,5.09,0.293,Sugarcane
+21.5,1607.71,69.19,6.77,183.43,90.85,74.08,Alluvial,Irrigated,Whole Year,8.14,0.308,Sugarcane
+33.89,1576.67,66.86,8.26,243.1,114.63,85.98,Loamy,Irrigated,Whole Year,8.67,0.339,Sugarcane
+28.11,1532.18,78.67,7.28,145.35,114.99,104.57,Alluvial,High,Whole Year,8.59,0.347,Sugarcane
+18.68,1863.05,81.15,5.64,208.0,83.48,135.7,Clay,High,Whole Year,8.87,0.428,Sugarcane
+28.65,1503.02,58.74,7.38,263.32,109.27,138.14,Red loam,Irrigated,Whole Year,2.74,0.445,Sugarcane
+24.06,1779.76,91.12,7.29,233.96,98.85,101.42,Loamy,High,Whole Year,9.11,0.265,Sugarcane
+36.22,1174.04,92.64,6.4,245.37,61.72,75.98,Loamy,High,Whole Year,9.58,0.377,Sugarcane
+35.9,1965.6,64.51,6.89,183.47,75.99,104.28,Alluvial,High,Whole Year,1.07,0.307,Sugarcane
+18.3,582.85,42.44,7.03,90.35,77.71,37.99,Alluvial,Irrigated,Rabi,4.46,0.255,Wheat
+20.19,493.67,60.55,6.27,80.75,71.84,66.79,Alluvial,Irrigated,Rabi,6.77,0.153,Wheat
+10.71,560.24,39.23,6.67,140.35,54.82,28.2,Clay,Moderate,Rabi,2.25,0.242,Wheat
+24.49,397.1,49.07,7.96,114.36,37.74,32.08,Alluvial,High,Rabi,7.9,0.388,Wheat
+16.03,672.5,43.51,6.98,77.62,70.36,74.71,Clay,Irrigated,Rabi,1.61,0.189,Wheat
+11.74,380.0,67.98,5.54,94.87,53.32,48.08,Alluvial,Irrigated,Rabi,0.58,0.226,Wheat
+18.26,610.2,44.91,6.38,71.75,83.73,23.67,Loamy,Irrigated,Rabi,1.84,0.164,Wheat
+10.96,608.27,38.63,7.13,96.7,40.57,56.69,Loamy,Irrigated,Rabi,8.71,0.215,Wheat
+15.33,355.42,64.07,5.54,92.78,50.65,68.52,Loamy,Irrigated,Rabi,4.43,0.248,Wheat
+11.96,398.95,69.37,7.31,72.47,31.27,48.41,Alluvial,Moderate,Rabi,5.59,0.236,Wheat
+12.33,481.54,42.25,6.88,125.14,51.46,47.42,Loamy,Irrigated,Rabi,0.99,0.299,Wheat
+11.99,423.93,38.51,7.21,96.13,60.77,71.3,Alluvial,Moderate,Rabi,9.6,0.252,Wheat
+12.68,418.62,67.39,7.52,123.11,44.82,35.62,Alluvial,Irrigated,Rabi,6.05,0.182,Wheat
+21.37,416.97,46.18,6.5,138.65,83.16,54.98,Loamy,Irrigated,Whole Year,1.13,0.189,Wheat
+26.27,591.02,51.34,7.96,99.37,50.47,53.54,Alluvial,Moderate,Rabi,9.36,0.259,Wheat
+19.2,257.94,39.23,7.72,143.85,49.65,69.01,Loamy,Irrigated,Whole Year,9.24,0.203,Wheat
+25.33,659.39,67.32,6.98,104.84,57.04,67.99,Alluvial,Low,Rabi,7.38,0.362,Wheat
+25.03,257.48,51.59,7.82,100.02,55.23,73.98,Alluvial,Moderate,Rabi,4.98,0.224,Wheat
+18.74,609.4,63.59,6.16,71.44,56.38,67.24,Clay,Moderate,Rabi,4.72,0.27,Wheat
+19.15,287.55,70.34,6.64,100.88,64.63,57.06,Loamy,Moderate,Rabi,9.14,0.274,Wheat
+13.83,331.36,59.21,7.45,118.17,42.64,22.08,Loamy,Irrigated,Rabi,5.11,0.175,Wheat
+20.03,440.61,53.08,6.41,71.44,58.72,38.44,Red loam,Irrigated,Rabi,5.08,0.34,Wheat
+18.24,632.92,47.69,7.83,108.32,66.84,34.79,Alluvial,Moderate,Rabi,2.16,0.194,Wheat
+16.1,349.06,57.86,7.5,136.86,50.05,74.38,Clay,Low,Rabi,7.62,0.333,Wheat
+13.33,451.38,68.03,6.76,128.09,62.34,66.33,Alluvial,Moderate,Rabi,7.45,0.244,Wheat
+17.05,303.36,52.12,5.99,105.32,51.14,60.61,Clay,Irrigated,Rabi,7.02,0.229,Wheat
+10.58,602.1,44.21,6.95,109.66,53.09,68.93,Clay,Irrigated,Rabi,4.94,0.191,Wheat
+10.13,431.94,41.94,5.9,76.54,41.28,59.35,Loamy,Irrigated,Rabi,1.59,0.245,Wheat
+26.03,375.09,70.23,6.31,136.46,43.54,56.84,Loamy,Irrigated,Rabi,5.97,0.227,Wheat
+14.26,348.55,45.99,6.84,119.47,79.99,41.23,Clay,Irrigated,Rabi,7.03,0.242,Wheat
+16.05,353.68,45.01,7.88,151.48,69.87,68.61,Loamy,Irrigated,Rabi,4.48,0.237,Wheat
+21.45,431.45,68.41,6.33,81.28,74.64,57.07,Clay,Irrigated,Rabi,7.87,0.219,Wheat
+17.34,392.86,51.81,7.01,154.98,57.11,31.47,Alluvial,Irrigated,Rabi,2.45,0.283,Wheat
+14.4,397.96,72.66,6.44,134.67,54.9,63.63,Clay,Moderate,Rabi,6.01,0.275,Wheat
+14.04,421.41,64.3,7.13,85.11,32.82,57.56,Alluvial,Moderate,Rabi,4.7,0.253,Wheat
+14.36,538.57,71.48,7.42,121.34,84.48,34.59,Loamy,Moderate,Rabi,2.33,0.306,Wheat
+21.7,367.13,66.95,5.71,135.72,35.5,68.47,Alluvial,Irrigated,Rabi,6.63,0.248,Wheat
+23.72,415.07,53.99,7.67,105.26,59.41,21.11,Loamy,Moderate,Rabi,1.86,0.269,Wheat
+17.57,402.69,54.84,7.68,135.95,34.62,68.97,Alluvial,Irrigated,Rabi,2.75,0.227,Wheat
+12.58,289.59,45.63,5.75,128.81,31.6,53.98,Loamy,Irrigated,Rabi,6.34,0.238,Wheat
+10.48,650.67,55.83,5.61,99.11,34.23,41.61,Alluvial,Irrigated,Whole Year,2.51,0.198,Wheat
+17.6,495.06,58.8,6.41,76.49,66.04,46.86,Sandy,Irrigated,Rabi,8.52,0.346,Wheat
+11.68,677.17,51.41,5.91,139.03,42.42,48.94,Black,Moderate,Rabi,7.57,0.363,Wheat
+21.4,634.59,39.06,6.99,118.37,31.96,48.24,Clay,Irrigated,Rabi,2.47,0.22,Wheat
+22.1,569.22,54.93,7.74,152.14,49.92,55.81,Clay,Irrigated,Rabi,8.0,0.198,Wheat
+10.6,275.64,50.45,5.69,120.71,65.6,40.54,Loamy,Moderate,Rabi,4.6,0.269,Wheat
+26.45,543.01,48.35,7.33,98.07,36.91,46.14,Clay,Irrigated,Rabi,3.82,0.24,Wheat
+23.69,596.14,70.35,5.71,93.05,72.23,50.94,Loamy,Moderate,Rabi,3.13,0.244,Wheat
+13.57,287.74,42.61,7.42,131.1,32.52,31.18,Clay,Moderate,Rabi,8.97,0.162,Wheat
+20.3,288.33,37.35,5.54,104.64,42.54,28.65,Clay,Moderate,Rabi,1.64,0.273,Wheat
+25.88,375.45,68.62,6.21,138.51,41.52,36.1,Alluvial,Moderate,Rabi,4.36,0.239,Wheat
+26.49,334.53,69.57,5.53,116.35,53.27,48.88,Clay,Irrigated,Rabi,4.07,0.259,Wheat
+19.82,438.62,37.62,7.98,116.2,56.05,72.5,Clay,Low,Rabi,8.09,0.304,Wheat
+22.88,525.72,70.25,7.46,85.37,74.01,55.3,Alluvial,Moderate,Rabi,6.55,0.243,Wheat
+15.07,328.52,59.2,6.08,76.79,30.03,53.46,Alluvial,Irrigated,Rabi,4.37,0.188,Wheat
+26.38,652.54,67.53,7.8,108.18,59.5,60.82,Alluvial,Moderate,Rabi,3.81,0.294,Wheat
+24.16,549.98,61.89,6.31,136.78,79.52,32.02,Clay,Irrigated,Rabi,2.67,0.302,Wheat
+11.29,509.55,70.52,7.63,75.75,84.64,58.43,Clay,Irrigated,Rabi,0.71,0.193,Wheat
+13.96,575.64,58.1,7.46,133.42,32.78,69.09,Alluvial,Moderate,Rabi,9.77,0.212,Wheat
+25.93,502.1,62.17,6.81,140.95,31.82,34.76,Clay,Irrigated,Whole Year,0.53,0.239,Wheat
+22.24,608.54,51.22,6.91,89.35,64.22,20.67,Loamy,Irrigated,Rabi,7.77,0.268,Wheat
+16.77,387.21,68.94,5.62,81.59,34.53,66.37,Clay,Moderate,Kharif,1.9,0.246,Wheat
+18.05,589.96,47.08,7.59,124.75,51.86,43.29,Clay,Irrigated,Rabi,7.28,0.275,Wheat
+24.1,558.21,38.17,6.43,123.71,58.72,37.56,Clay,Moderate,Rabi,4.29,0.247,Wheat
+23.35,459.78,44.79,5.79,112.41,73.69,55.9,Alluvial,Irrigated,Rabi,5.55,0.205,Wheat
+10.85,489.02,37.75,5.76,99.54,32.39,42.02,Clay,Moderate,Rabi,7.24,0.227,Wheat
+25.9,493.03,59.01,5.67,143.48,45.7,53.83,Clay,Low,Rabi,1.07,0.357,Wheat
+18.74,506.77,53.47,6.35,109.76,47.13,44.1,Alluvial,Irrigated,Rabi,2.34,0.243,Wheat
+18.11,622.56,37.79,7.2,116.58,39.33,64.96,Clay,Moderate,Rabi,9.03,0.295,Wheat
+24.22,273.54,64.94,7.03,75.91,57.97,24.54,Clay,Irrigated,Rabi,2.51,0.269,Wheat
+20.44,560.74,63.0,7.54,142.55,34.25,38.88,Loamy,Moderate,Rabi,4.37,0.289,Wheat
+16.93,261.38,39.09,7.64,151.65,67.86,40.04,Alluvial,Irrigated,Rabi,4.1,0.223,Wheat
+18.14,330.04,47.51,7.45,145.99,69.85,45.58,Clay,Irrigated,Rabi,9.92,0.263,Wheat
+11.04,638.85,65.44,6.07,103.34,44.77,74.14,Clay,Moderate,Rabi,2.45,0.275,Wheat
+13.54,315.22,56.68,7.8,154.3,45.8,58.35,Clay,Moderate,Rabi,7.2,0.208,Wheat
+12.87,419.57,64.6,7.85,106.32,72.58,45.87,Loamy,Irrigated,Rabi,3.4,0.272,Wheat
+18.41,330.2,70.44,6.98,80.3,40.12,72.49,Alluvial,Moderate,Rabi,4.72,0.252,Wheat
+11.7,457.38,38.79,6.75,91.44,80.11,41.92,Loamy,Irrigated,Rabi,4.83,0.244,Wheat
+11.29,255.48,58.92,5.66,102.33,30.2,53.84,Clay,Low,Rabi,6.74,0.416,Wheat
+11.91,286.35,38.59,6.84,130.03,37.18,55.14,Loamy,Moderate,Rabi,3.85,0.233,Wheat
+24.82,382.81,56.67,7.26,154.99,53.94,43.55,Alluvial,Moderate,Rabi,3.58,0.278,Wheat
+25.02,296.65,52.42,6.66,153.1,67.29,42.4,Black,Moderate,Rabi,7.65,0.351,Wheat
+17.83,434.56,69.3,6.22,91.17,81.66,64.51,Clay,Moderate,Kharif,7.8,0.223,Wheat
+13.42,268.08,71.93,7.52,100.66,56.5,36.06,Alluvial,Irrigated,Rabi,5.67,0.259,Wheat
+10.55,516.14,38.99,7.04,128.23,40.88,65.06,Clay,Moderate,Rabi,8.71,0.194,Wheat
+26.76,449.6,58.51,5.9,94.6,63.8,50.23,Alluvial,Irrigated,Rabi,6.07,0.252,Wheat
+20.29,302.39,56.75,5.53,112.6,68.36,24.01,Alluvial,Irrigated,Rabi,0.92,0.289,Wheat
+11.33,655.56,40.58,7.64,70.03,78.53,21.08,Alluvial,Irrigated,Rabi,2.71,0.328,Wheat
+24.97,481.23,67.86,6.18,134.21,61.6,22.66,Alluvial,Irrigated,Rabi,5.01,0.295,Wheat
+10.66,572.8,71.17,6.37,85.28,59.7,58.77,Clay,Moderate,Rabi,4.54,0.317,Wheat
+13.76,287.09,52.0,7.04,126.56,82.95,28.42,Clay,Irrigated,Rabi,3.81,0.253,Wheat
+21.88,635.45,53.14,7.14,133.3,54.97,24.59,Alluvial,Moderate,Rabi,3.8,0.271,Wheat
+11.74,350.13,57.24,7.86,113.54,36.2,54.53,Clay,Irrigated,Rabi,8.0,0.191,Wheat
+24.95,485.84,47.27,7.84,128.72,42.14,53.81,Alluvial,Low,Rabi,6.38,0.328,Wheat
+23.95,326.6,62.19,5.57,129.17,82.82,29.59,Loamy,High,Rabi,9.04,0.398,Wheat
+16.49,641.91,46.98,6.01,100.96,65.76,67.39,Black,Irrigated,Rabi,7.73,0.381,Wheat
+13.09,322.92,68.06,6.75,90.9,67.88,69.05,Loamy,Moderate,Rabi,1.14,0.232,Wheat
+20.27,395.84,47.74,5.6,72.77,45.33,49.18,Loamy,Moderate,Rabi,4.31,0.181,Wheat
+12.36,299.56,47.8,7.99,97.75,81.51,41.57,Loamy,Irrigated,Rabi,5.31,0.191,Wheat
+24.11,389.58,52.09,7.21,100.04,64.58,68.69,Clay,Moderate,Rabi,3.81,0.234,Wheat
+18.39,429.14,41.79,5.91,99.15,60.91,52.6,Loamy,Irrigated,Rabi,1.68,0.148,Wheat
+12.34,672.18,50.31,7.06,111.66,37.86,23.05,Clay,Moderate,Rabi,4.89,0.263,Wheat
+10.5,396.13,58.04,6.32,72.28,54.44,25.82,Alluvial,Moderate,Rabi,4.43,0.168,Wheat
+14.89,672.7,38.51,7.97,74.06,45.86,47.15,Loamy,Moderate,Rabi,4.11,0.258,Wheat
+19.62,552.85,63.72,7.22,98.64,36.15,35.49,Alluvial,Irrigated,Rabi,9.25,0.223,Wheat
+13.47,656.72,40.03,6.03,76.86,83.92,70.51,Alluvial,Irrigated,Rabi,4.71,0.212,Wheat
+23.06,363.83,48.19,7.0,90.21,62.13,41.29,Black,Moderate,Rabi,3.57,0.347,Wheat
+24.44,401.76,45.65,7.89,133.33,61.19,36.8,Loamy,Irrigated,Rabi,1.2,0.215,Wheat
+18.71,603.78,71.08,5.77,123.65,61.26,68.97,Loamy,Irrigated,Rabi,0.78,0.211,Wheat
+18.87,413.38,38.61,6.34,103.27,84.45,31.43,Loamy,Irrigated,Rabi,9.7,0.238,Wheat
+18.32,549.44,40.98,6.6,138.77,57.79,58.65,Clay,Irrigated,Rabi,2.5,0.231,Wheat
+22.76,485.65,50.75,7.52,119.68,51.48,26.03,Clay,Moderate,Rabi,6.57,0.282,Wheat
+25.68,315.23,57.41,7.41,134.39,58.91,54.36,Loamy,Moderate,Rabi,9.97,0.224,Wheat
+16.16,304.95,41.37,6.2,74.54,67.87,24.07,Clay,Moderate,Rabi,5.93,0.238,Wheat
+26.4,626.49,68.53,5.94,92.52,34.2,62.82,Loamy,High,Rabi,9.91,0.386,Wheat
+19.72,624.54,60.24,7.87,93.91,62.74,57.96,Clay,Moderate,Rabi,1.95,0.26,Wheat
+18.97,505.53,57.48,5.79,118.45,39.26,56.5,Alluvial,Moderate,Rabi,7.16,0.212,Wheat
+21.14,450.78,53.9,6.45,148.97,43.72,37.41,Loamy,Irrigated,Rabi,2.65,0.244,Wheat
+22.0,487.82,56.33,7.29,87.61,38.75,55.86,Loamy,Moderate,Zaid,4.6,0.26,Wheat
+11.91,444.3,43.93,7.74,151.99,56.33,25.72,Loamy,Moderate,Rabi,9.77,0.246,Wheat
+19.48,493.26,47.71,6.96,107.37,46.62,23.7,Loamy,Irrigated,Rabi,2.03,0.189,Wheat
+17.11,594.62,56.39,6.25,92.71,41.97,65.31,Clay,Irrigated,Rabi,2.87,0.265,Wheat
+13.08,448.66,38.26,7.48,145.12,67.73,34.74,Clay,Irrigated,Rabi,0.83,0.267,Wheat
+23.17,482.07,42.35,6.37,119.62,77.88,34.78,Black,Irrigated,Rabi,3.0,0.352,Wheat
+13.93,421.65,58.35,6.86,90.8,79.01,26.04,Black,Moderate,Rabi,8.14,0.325,Wheat
+15.52,472.33,38.65,7.86,82.22,79.67,24.6,Alluvial,Irrigated,Rabi,3.16,0.278,Wheat
+22.15,488.69,40.92,7.83,108.45,70.39,47.56,Loamy,Moderate,Rabi,4.68,0.304,Wheat
+21.74,269.75,49.19,6.53,78.24,42.97,22.84,Loamy,Irrigated,Zaid,3.49,0.199,Wheat
+20.77,546.07,60.7,7.01,105.16,50.53,51.05,Red loam,Irrigated,Rabi,5.88,0.334,Wheat
+22.62,285.57,55.84,7.71,116.9,63.89,69.92,Clay,Irrigated,Rabi,8.14,0.251,Wheat
+26.65,591.99,62.47,5.84,139.45,70.48,62.37,Loamy,Low,Rabi,5.28,0.321,Wheat
+20.73,415.92,49.23,7.09,120.24,46.14,28.21,Loamy,Moderate,Rabi,0.84,0.312,Wheat
+14.14,333.3,55.08,6.57,131.97,43.33,52.7,Loamy,Irrigated,Rabi,9.11,0.212,Wheat
+10.11,553.94,70.75,5.97,124.14,71.06,71.02,Alluvial,Irrigated,Rabi,5.66,0.215,Wheat
+16.52,250.61,63.34,7.38,133.49,48.98,48.73,Loamy,Low,Rabi,5.31,0.354,Wheat
+15.29,643.9,51.64,6.17,78.3,73.63,65.38,Loamy,Irrigated,Rabi,4.09,0.278,Wheat
+24.82,419.3,43.46,5.51,98.07,50.82,71.98,Loamy,Moderate,Rabi,9.19,0.224,Wheat
+12.08,446.44,41.8,6.81,132.44,60.43,33.49,Alluvial,High,Rabi,6.36,0.3,Wheat
+12.93,427.61,54.37,6.65,152.78,32.5,72.3,Alluvial,Irrigated,Rabi,8.75,0.151,Wheat
+14.52,503.92,42.46,6.12,94.96,63.43,40.53,Alluvial,Moderate,Rabi,4.35,0.259,Wheat
+22.72,658.37,54.98,6.53,76.63,79.08,33.55,Red loam,Irrigated,Rabi,7.94,0.333,Wheat
+20.05,479.58,70.81,7.31,148.65,42.1,37.06,Clay,Moderate,Rabi,1.72,0.289,Wheat
+11.16,442.43,42.9,6.37,139.7,51.12,53.54,Loamy,Moderate,Rabi,6.61,0.216,Wheat
+12.55,586.55,58.17,6.45,98.3,77.07,68.11,Clay,Moderate,Rabi,4.3,0.225,Wheat
+11.41,580.46,43.07,5.54,141.68,61.8,69.04,Alluvial,Moderate,Rabi,3.36,0.213,Wheat
+18.58,341.3,39.69,7.04,150.92,47.09,51.94,Clay,Irrigated,Rabi,8.92,0.258,Wheat
+15.13,557.0,59.03,6.57,90.32,50.3,52.57,Alluvial,Low,Rabi,2.54,0.261,Wheat
+20.59,361.63,57.94,6.1,107.95,36.75,22.05,Clay,Moderate,Rabi,4.67,0.169,Wheat
+21.56,296.65,71.61,7.38,123.65,47.4,28.85,Alluvial,High,Rabi,6.33,0.423,Wheat
+19.28,530.13,55.6,7.98,74.64,57.01,25.03,Loamy,Moderate,Rabi,9.49,0.228,Wheat
+23.38,889.07,66.22,7.29,133.33,30.01,89.61,Red loam,Moderate,Rabi,9.24,0.376,Chilli
+33.95,938.32,81.31,5.86,98.82,38.51,59.65,Red loam,High,Rabi,5.66,0.481,Chilli
+28.67,983.47,60.48,7.37,93.85,44.9,42.82,Red loam,Irrigated,Kharif,5.46,0.317,Chilli
+33.8,923.66,57.48,5.63,83.8,41.27,55.14,Loamy,Moderate,Rabi,2.41,0.438,Chilli
+26.37,733.48,65.93,6.01,84.05,61.49,61.83,Black,Moderate,Kharif,7.91,0.354,Chilli
+23.6,866.8,52.11,6.93,153.36,46.12,69.26,Loamy,Moderate,Rabi,5.39,0.362,Chilli
+31.23,590.33,59.55,7.31,135.12,45.95,94.95,Black,Irrigated,Rabi,2.17,0.399,Chilli
+33.06,851.9,65.05,6.83,132.39,39.37,84.62,Red loam,High,Rabi,6.38,0.488,Chilli
+29.98,827.03,69.26,6.37,147.31,55.75,84.21,Loamy,Moderate,Rabi,4.52,0.318,Chilli
+18.46,759.4,80.5,6.88,87.14,78.67,57.48,Red loam,Moderate,Rabi,6.71,0.426,Chilli
+27.23,616.81,55.45,6.25,96.62,38.26,43.78,Black,Moderate,Kharif,5.39,0.399,Chilli
+29.57,748.14,68.08,6.61,96.62,70.15,92.09,Loamy,Irrigated,Rabi,2.71,0.328,Chilli
+22.76,783.89,58.31,6.32,132.75,71.94,87.81,Loamy,Irrigated,Rabi,4.08,0.404,Chilli
+23.12,794.2,55.26,5.9,146.12,41.04,91.57,Red loam,Moderate,Rabi,2.57,0.392,Chilli
+26.39,996.51,51.0,7.25,95.55,74.45,79.78,Loamy,Moderate,Kharif,9.74,0.399,Chilli
+25.65,946.76,70.8,6.47,110.08,71.49,61.0,Loamy,Irrigated,Kharif,9.0,0.351,Chilli
+28.38,934.46,66.77,6.35,135.09,79.96,67.08,Red loam,Moderate,Zaid,3.95,0.411,Chilli
+20.6,840.81,77.87,6.63,138.1,34.14,69.19,Alluvial,Moderate,Kharif,0.93,0.417,Chilli
+32.43,836.61,72.2,7.32,147.28,78.54,102.87,Black,Irrigated,Zaid,5.42,0.4,Chilli
+26.29,893.2,61.64,6.67,123.12,69.0,66.65,Black,Irrigated,Rabi,1.25,0.406,Chilli
+27.4,566.61,50.84,6.71,130.27,31.59,77.27,Black,High,Zaid,0.85,0.512,Chilli
+29.92,885.72,71.43,7.27,136.31,48.02,64.44,Black,Irrigated,Rabi,4.5,0.393,Chilli
+32.28,612.53,72.51,6.27,88.61,51.27,97.21,Loamy,Moderate,Rabi,3.32,0.406,Chilli
+28.73,1027.6,47.57,7.38,124.29,64.17,45.94,Black,Irrigated,Kharif,7.57,0.336,Chilli
+27.46,835.89,62.38,7.64,127.62,43.97,54.96,Loamy,Moderate,Kharif,6.05,0.444,Chilli
+31.55,640.14,60.22,6.79,104.08,83.8,57.1,Red loam,Low,Kharif,9.55,0.557,Chilli
+28.63,1049.1,54.19,5.59,121.5,54.78,61.55,Loamy,Moderate,Kharif,4.95,0.381,Chilli
+29.01,1068.89,55.49,5.87,109.07,39.04,58.47,Red loam,Irrigated,Rabi,2.96,0.418,Chilli
+32.01,823.02,73.25,5.58,111.04,56.35,52.12,Alluvial,Low,Rabi,1.29,0.609,Chilli
+33.65,799.75,52.86,5.94,155.62,80.14,79.51,Red loam,Irrigated,Rabi,7.16,0.383,Chilli
+21.59,879.52,68.23,7.63,85.17,35.95,72.9,Red loam,Moderate,Kharif,3.53,0.368,Chilli
+20.57,662.98,69.5,7.28,108.13,39.54,53.6,Black,High,Zaid,1.38,0.515,Chilli
+24.04,718.05,66.3,6.95,139.8,37.52,92.84,Black,Moderate,Whole Year,4.66,0.405,Chilli
+29.44,1041.97,75.69,6.84,89.85,46.03,102.97,Red loam,Irrigated,Kharif,4.95,0.373,Chilli
+18.35,968.34,58.42,7.38,148.22,66.38,61.12,Loamy,Moderate,Kharif,8.41,0.382,Chilli
+26.16,827.27,54.75,7.08,87.21,61.53,77.1,Black,Irrigated,Rabi,9.34,0.394,Chilli
+26.87,810.19,62.65,6.75,81.91,84.45,76.24,Black,Moderate,Rabi,8.22,0.445,Chilli
+33.33,946.25,77.6,6.28,127.12,63.85,60.9,Black,Moderate,Rabi,4.65,0.468,Chilli
+19.05,1050.8,69.29,7.11,137.51,66.73,41.12,Black,Moderate,Kharif,9.64,0.411,Chilli
+32.94,945.96,55.33,6.23,83.04,75.73,95.22,Red loam,Moderate,Kharif,0.87,0.363,Chilli
+18.56,598.01,59.71,5.51,121.99,49.84,76.1,Black,High,Kharif,3.12,0.506,Chilli
+20.72,974.22,64.44,6.76,92.53,47.85,66.66,Red loam,Irrigated,Kharif,2.47,0.319,Chilli
+33.03,919.56,48.83,6.14,84.27,75.65,98.91,Black,Irrigated,Zaid,7.46,0.355,Chilli
+20.36,818.06,63.41,7.69,131.95,73.25,61.71,Red loam,Irrigated,Rabi,4.56,0.328,Chilli
+18.63,1061.45,69.58,5.84,94.66,61.34,63.18,Red loam,Moderate,Kharif,2.29,0.309,Chilli
+30.19,991.22,82.11,6.91,119.23,46.79,54.45,Black,Moderate,Rabi,2.29,0.352,Chilli
+29.47,736.82,63.46,5.83,114.42,35.68,74.65,Clay,Irrigated,Kharif,4.12,0.482,Chilli
+26.23,798.09,73.66,7.33,143.82,37.91,80.43,Sandy,Irrigated,Whole Year,4.72,0.443,Chilli
+21.82,689.28,55.66,5.93,151.5,39.37,76.52,Alluvial,Moderate,Kharif,6.04,0.539,Chilli
+30.18,958.51,70.88,5.97,114.36,72.69,101.97,Red loam,Irrigated,Rabi,7.53,0.409,Chilli
+22.07,920.26,64.69,7.45,99.8,54.8,46.28,Loamy,Moderate,Kharif,9.71,0.404,Chilli
+30.17,756.2,74.06,6.35,156.39,39.75,59.0,Red loam,Irrigated,Rabi,5.47,0.41,Chilli
+23.8,681.3,61.71,6.63,143.42,36.66,54.4,Black,Moderate,Rabi,5.27,0.327,Chilli
+29.5,839.97,63.08,7.28,100.7,78.57,76.47,Red loam,Moderate,Kharif,4.62,0.404,Chilli
+26.76,582.9,50.23,7.32,85.07,39.32,91.73,Loamy,Moderate,Rabi,6.69,0.441,Chilli
+26.7,859.95,52.29,7.04,92.33,30.8,80.61,Clay,Irrigated,Kharif,3.06,0.402,Chilli
+30.58,692.95,73.39,6.84,94.45,79.78,53.04,Red loam,Moderate,Kharif,7.34,0.441,Chilli
+21.43,914.31,68.47,6.31,117.22,61.24,72.06,Red loam,Moderate,Kharif,3.05,0.417,Chilli
+24.29,698.36,55.2,7.27,134.25,61.1,54.69,Loamy,High,Rabi,2.04,0.472,Chilli
+31.16,610.77,77.08,6.91,109.07,36.48,45.95,Red loam,Irrigated,Rabi,3.83,0.327,Chilli
+30.35,879.92,64.14,7.21,99.99,71.45,96.25,Red loam,Irrigated,Kharif,6.57,0.421,Chilli
+19.05,954.61,74.89,6.98,104.81,56.93,47.18,Black,Moderate,Kharif,1.84,0.413,Chilli
+24.2,786.9,82.46,6.27,134.79,37.56,44.26,Black,Irrigated,Kharif,7.22,0.31,Chilli
+31.8,1072.62,56.16,7.27,143.76,71.1,102.22,Black,Irrigated,Kharif,2.68,0.395,Chilli
+19.72,624.01,65.45,6.21,115.97,84.04,50.19,Loamy,Irrigated,Kharif,4.22,0.373,Chilli
+20.33,671.89,69.25,5.65,119.5,63.52,67.42,Sandy,Irrigated,Rabi,3.47,0.455,Chilli
+32.17,826.58,51.88,5.95,106.46,62.46,61.6,Red loam,Irrigated,Rabi,8.74,0.363,Chilli
+26.42,1000.77,80.54,7.55,80.68,80.7,43.54,Loamy,Moderate,Kharif,5.43,0.306,Chilli
+31.12,1016.6,77.59,7.29,95.53,62.66,77.84,Black,Irrigated,Rabi,2.99,0.41,Chilli
+24.51,783.9,49.18,5.81,113.43,68.48,43.12,Red loam,Irrigated,Kharif,9.09,0.32,Chilli
+32.14,819.63,70.15,6.37,119.8,79.84,100.5,Red loam,Moderate,Kharif,2.84,0.34,Chilli
+27.32,597.09,64.66,6.86,85.96,41.38,61.8,Loamy,Irrigated,Rabi,0.62,0.391,Chilli
+30.33,571.73,76.86,6.69,124.86,68.75,95.87,Red loam,Irrigated,Rabi,9.04,0.407,Chilli
+32.83,1074.67,67.93,5.74,119.03,73.32,41.8,Loamy,Irrigated,Rabi,1.5,0.407,Chilli
+29.72,720.14,56.55,6.94,127.52,49.93,81.7,Black,Irrigated,Kharif,8.49,0.377,Chilli
+31.05,981.4,77.55,5.87,140.0,38.06,91.03,Black,High,Kharif,4.72,0.489,Chilli
+18.73,741.66,74.23,6.31,140.79,50.32,67.51,Loamy,Irrigated,Rabi,9.36,0.416,Chilli
+33.23,926.24,63.02,5.87,119.19,63.37,61.51,Loamy,Irrigated,Rabi,8.64,0.338,Chilli
+21.28,854.83,52.36,6.08,110.71,37.9,42.99,Red loam,Moderate,Kharif,2.77,0.428,Chilli
+21.08,925.98,49.21,7.52,86.89,80.28,71.9,Red loam,Irrigated,Rabi,5.61,0.39,Chilli
+32.05,630.4,74.43,7.0,126.15,74.58,82.14,Black,Moderate,Kharif,3.17,0.442,Chilli
+29.29,613.02,68.28,7.63,93.33,76.91,85.67,Loamy,Moderate,Kharif,8.19,0.382,Chilli
+27.09,1079.32,81.31,6.94,119.49,38.37,73.51,Loamy,Moderate,Kharif,7.49,0.405,Chilli
+26.58,703.2,59.65,6.25,107.77,43.36,79.58,Black,Irrigated,Kharif,3.73,0.396,Chilli
+26.23,1001.59,70.1,5.89,93.49,52.68,44.89,Black,Moderate,Rabi,4.79,0.33,Chilli
+24.57,562.24,71.07,7.36,110.14,32.53,104.14,Black,Irrigated,Kharif,3.64,0.338,Chilli
+29.6,874.36,51.31,5.86,134.46,74.74,62.72,Red loam,Irrigated,Kharif,9.2,0.362,Chilli
+25.03,875.91,55.32,6.72,148.67,44.14,77.72,Black,Low,Kharif,0.67,0.489,Chilli
+21.78,700.94,51.03,6.89,100.6,45.27,98.39,Black,Irrigated,Kharif,2.09,0.411,Chilli
+22.08,843.11,53.33,6.89,90.48,57.02,82.59,Loamy,Moderate,Rabi,8.85,0.386,Chilli
+20.6,584.13,56.69,6.84,90.46,55.94,80.78,Loamy,Moderate,Rabi,5.74,0.414,Chilli
+20.77,1029.64,81.29,6.3,111.98,70.88,69.66,Alluvial,Irrigated,Kharif,4.58,0.454,Chilli
+30.61,929.1,77.99,5.52,162.15,48.78,104.38,Black,Irrigated,Kharif,9.93,0.351,Chilli
+19.44,1078.18,66.86,7.04,114.57,60.12,101.27,Red loam,Irrigated,Rabi,8.93,0.471,Chilli
+27.22,889.04,61.68,6.98,113.62,56.21,46.69,Sandy,Irrigated,Rabi,5.17,0.413,Chilli
+30.92,805.18,70.57,5.92,125.35,47.49,74.22,Loamy,Irrigated,Rabi,5.55,0.354,Chilli
+33.07,853.49,80.26,6.36,133.83,79.16,78.22,Black,Moderate,Kharif,9.35,0.327,Chilli
+27.26,795.36,53.07,5.54,131.83,80.64,46.91,Black,Moderate,Kharif,1.59,0.303,Chilli
+19.14,1001.52,74.89,6.08,107.56,47.07,82.11,Loamy,Irrigated,Kharif,5.94,0.405,Chilli
+25.46,1061.16,78.65,6.92,111.6,63.99,77.4,Red loam,Moderate,Kharif,1.78,0.426,Chilli
+33.44,868.63,76.28,6.93,128.45,68.7,60.82,Black,High,Zaid,0.59,0.422,Chilli
+26.63,972.29,77.33,6.38,116.54,38.15,43.09,Loamy,Moderate,Kharif,1.99,0.343,Chilli
+28.91,948.31,53.52,5.6,86.88,66.14,48.81,Red loam,Moderate,Kharif,7.23,0.449,Chilli
+27.95,953.08,73.12,7.02,149.83,65.51,66.16,Black,Moderate,Kharif,3.89,0.394,Chilli
+20.24,761.15,64.81,6.88,122.91,59.52,41.56,Black,Moderate,Kharif,1.09,0.31,Chilli
+29.44,1057.27,71.88,7.45,118.51,72.44,94.8,Black,Moderate,Rabi,5.09,0.373,Chilli
+31.76,810.95,66.88,5.94,147.52,49.74,102.18,Loamy,Irrigated,Rabi,0.79,0.399,Chilli
+29.34,619.57,71.03,7.46,116.17,52.74,68.79,Loamy,Irrigated,Rabi,7.3,0.398,Chilli
+29.79,970.82,59.84,7.19,163.17,68.41,67.09,Black,Moderate,Kharif,4.11,0.386,Chilli
+23.25,797.92,71.54,7.51,150.16,54.78,65.21,Black,Moderate,Rabi,4.18,0.364,Chilli
+31.52,1073.86,82.42,6.45,121.29,46.69,60.41,Red loam,Irrigated,Whole Year,8.2,0.383,Chilli
+30.01,652.4,48.14,7.38,91.69,78.92,99.38,Red loam,Irrigated,Kharif,8.25,0.299,Chilli
+31.95,1065.49,74.48,6.84,111.06,39.99,84.63,Black,Irrigated,Kharif,4.4,0.288,Chilli
+29.98,1013.36,78.78,6.0,156.15,48.79,60.1,Black,Moderate,Rabi,7.25,0.383,Chilli
+23.11,622.87,47.63,6.48,157.17,46.79,52.74,Black,Moderate,Kharif,7.91,0.428,Chilli
+30.99,965.11,71.56,6.47,163.61,61.3,53.18,Black,Irrigated,Rabi,8.87,0.415,Chilli
+32.64,696.48,60.58,6.95,108.04,78.24,46.99,Loamy,Moderate,Kharif,2.19,0.308,Chilli
+20.04,796.1,52.92,7.11,162.76,55.83,81.1,Red loam,Moderate,Whole Year,6.41,0.457,Chilli
+33.84,984.27,48.6,6.21,128.61,69.68,75.77,Black,Irrigated,Rabi,2.66,0.343,Chilli
+27.28,753.38,50.37,6.38,97.79,67.41,63.69,Black,Irrigated,Rabi,7.54,0.364,Chilli
+23.11,605.49,72.8,6.16,94.14,38.12,60.47,Black,Moderate,Kharif,8.25,0.348,Chilli
+19.03,656.69,63.09,7.6,141.44,75.56,58.02,Loamy,Irrigated,Kharif,3.4,0.428,Chilli
+24.53,709.85,49.89,7.57,126.63,73.33,82.79,Red loam,Irrigated,Kharif,5.37,0.352,Chilli
+18.98,839.13,71.9,6.04,142.88,82.29,48.91,Loamy,Irrigated,Whole Year,0.94,0.408,Chilli
+33.59,989.18,51.74,7.53,118.31,50.45,69.97,Loamy,Low,Kharif,6.48,0.553,Chilli
+26.51,736.89,55.74,5.69,125.44,78.86,73.46,Loamy,Moderate,Rabi,2.53,0.389,Chilli
+32.95,972.2,49.0,7.7,139.07,38.81,55.42,Black,Moderate,Kharif,6.18,0.423,Chilli
+26.01,742.83,62.55,6.35,161.6,72.24,53.53,Loamy,Irrigated,Kharif,3.76,0.408,Chilli
+32.89,613.33,48.09,6.16,147.77,67.01,68.35,Red loam,Moderate,Kharif,6.46,0.381,Chilli
+20.49,617.88,47.44,6.89,110.52,35.79,60.98,Loamy,Moderate,Kharif,1.06,0.333,Chilli
+27.26,886.94,51.87,6.54,106.0,81.22,54.25,Red loam,Irrigated,Rabi,9.63,0.29,Chilli
+30.19,828.0,47.47,7.12,142.24,39.08,102.18,Loamy,Moderate,Rabi,8.36,0.406,Chilli
+18.15,972.91,67.57,7.67,130.1,33.05,43.29,Red loam,Irrigated,Rabi,9.69,0.403,Chilli
+29.34,1060.28,67.57,5.69,130.78,67.76,54.32,Black,Irrigated,Kharif,3.7,0.361,Chilli
+30.72,636.76,66.42,6.62,88.53,49.98,45.51,Loamy,Irrigated,Kharif,9.78,0.412,Chilli
+20.29,724.38,62.91,5.92,118.25,38.64,76.34,Loamy,Moderate,Kharif,7.18,0.342,Chilli
+33.19,724.42,71.98,7.39,112.34,83.07,57.22,Black,Irrigated,Rabi,2.81,0.429,Chilli
+24.98,779.67,79.59,6.77,128.13,44.41,79.5,Red loam,Moderate,Kharif,8.04,0.382,Chilli
+18.44,979.53,57.8,5.78,89.63,67.39,104.85,Red loam,Irrigated,Rabi,4.29,0.386,Chilli
+24.81,656.12,76.43,7.14,153.07,41.81,66.31,Loamy,Low,Kharif,4.89,0.502,Chilli
+32.41,1030.46,76.59,6.33,140.97,51.74,55.12,Black,Irrigated,Rabi,8.53,0.401,Chilli
+31.04,855.23,47.17,5.59,163.28,37.97,66.29,Red loam,Moderate,Rabi,3.18,0.423,Chilli
+23.05,1028.53,55.43,6.71,140.12,44.95,101.0,Loamy,Moderate,Kharif,8.59,0.25,Chilli
+23.79,1076.91,51.0,6.8,137.94,81.39,90.71,Red loam,Irrigated,Zaid,8.44,0.464,Chilli
+23.77,762.18,79.0,6.65,153.69,64.47,78.58,Black,Moderate,Kharif,1.78,0.335,Chilli
+29.21,610.28,76.85,7.17,95.84,69.55,83.45,Black,Irrigated,Kharif,8.04,0.333,Chilli
+29.81,1040.49,49.11,5.53,139.43,45.36,61.72,Loamy,Moderate,Kharif,4.82,0.441,Chilli
+30.0,905.3,56.97,6.06,119.45,70.31,46.1,Loamy,Moderate,Rabi,4.67,0.456,Chilli
+25.79,1058.56,73.38,5.74,98.03,83.66,87.22,Black,Irrigated,Rabi,3.45,0.414,Chilli
+26.28,898.54,65.42,5.56,85.61,51.11,88.73,Loamy,Moderate,Kharif,7.07,0.414,Chilli
+18.71,475.12,76.43,7.44,119.03,59.3,84.55,Alluvial,Moderate,Rabi,9.46,0.378,Onion
+15.09,609.25,64.0,7.99,133.14,78.15,52.65,Alluvial,Moderate,Kharif,1.64,0.253,Onion
+25.97,561.07,72.8,7.35,88.24,74.69,48.42,Alluvial,Irrigated,Zaid,4.94,0.499,Onion
+25.01,678.67,60.56,6.66,89.84,72.41,51.51,Red loam,Moderate,Kharif,3.61,0.268,Onion
+24.93,371.65,55.88,6.36,121.25,78.19,59.96,Red loam,Low,Kharif,9.84,0.453,Onion
+19.0,511.8,69.35,6.61,118.49,66.18,67.59,Red loam,High,Kharif,5.28,0.455,Onion
+27.41,763.74,64.18,7.82,97.5,73.9,59.51,Alluvial,Moderate,Kharif,3.62,0.371,Onion
+13.86,615.67,52.62,5.83,117.89,36.96,44.54,Alluvial,Moderate,Rabi,2.8,0.324,Onion
+20.33,509.35,73.83,7.47,106.94,43.59,75.54,Alluvial,Moderate,Kharif,5.93,0.394,Onion
+16.52,724.15,70.96,7.56,95.47,35.59,36.48,Red loam,Moderate,Kharif,9.38,0.316,Onion
+29.81,558.02,63.41,7.44,115.23,78.23,37.47,Loamy,Low,Kharif,3.12,0.45,Onion
+14.37,440.58,73.39,7.07,114.78,45.37,43.86,Black,Moderate,Kharif,8.88,0.456,Onion
+20.22,553.32,47.8,6.14,129.42,32.76,92.97,Alluvial,Moderate,Kharif,7.2,0.382,Onion
+22.1,483.1,73.68,6.85,127.96,27.21,55.84,Alluvial,Moderate,Kharif,8.88,0.362,Onion
+22.58,660.53,73.31,7.44,107.26,79.02,74.57,Alluvial,Moderate,Kharif,4.16,0.328,Onion
+29.59,501.23,57.44,6.19,103.45,28.22,39.73,Red loam,Moderate,Rabi,2.2,0.368,Onion
+22.38,543.32,48.84,7.43,96.67,42.05,40.51,Red loam,Moderate,Whole Year,6.16,0.34,Onion
+16.58,720.63,48.37,6.13,67.55,39.73,56.67,Alluvial,Moderate,Rabi,4.03,0.379,Onion
+24.39,557.26,69.41,7.55,110.39,52.02,80.85,Loamy,High,Rabi,7.91,0.404,Onion
+20.91,620.58,78.0,7.11,112.07,52.03,53.04,Red loam,Moderate,Kharif,5.96,0.354,Onion
+25.63,625.47,48.99,6.99,116.65,32.61,83.1,Alluvial,Moderate,Kharif,3.32,0.362,Onion
+25.97,756.45,74.72,7.78,68.6,50.1,30.02,Alluvial,Moderate,Rabi,6.02,0.358,Onion
+21.51,816.01,46.67,7.74,111.84,39.24,88.61,Red loam,Moderate,Rabi,8.64,0.391,Onion
+18.35,459.32,56.64,5.56,128.91,46.29,94.26,Alluvial,Moderate,Kharif,8.87,0.381,Onion
+23.95,692.26,51.98,5.5,124.9,70.23,38.01,Loamy,Moderate,Rabi,4.58,0.341,Onion
+13.26,781.17,60.97,7.62,64.49,37.51,46.86,Alluvial,Moderate,Kharif,1.12,0.317,Onion
+14.35,714.82,58.01,7.32,111.17,32.44,39.29,Loamy,Moderate,Kharif,9.86,0.356,Onion
+21.15,467.83,47.89,7.34,128.72,30.92,42.61,Alluvial,Moderate,Rabi,3.0,0.325,Onion
+24.27,803.57,58.21,7.37,108.46,51.01,33.24,Loamy,Moderate,Rabi,7.85,0.364,Onion
+29.69,804.23,77.03,7.88,60.57,65.76,47.68,Red loam,Moderate,Rabi,7.48,0.395,Onion
+17.31,458.06,44.17,5.73,109.26,52.79,31.95,Red loam,Moderate,Kharif,1.62,0.342,Onion
+18.78,574.48,57.45,7.11,130.29,30.93,36.45,Alluvial,Moderate,Kharif,8.37,0.301,Onion
+28.71,655.03,45.81,7.74,119.44,66.3,32.39,Red loam,Moderate,Rabi,3.02,0.393,Onion
+14.84,664.89,75.26,5.9,104.78,43.8,59.87,Red loam,Moderate,Rabi,6.44,0.415,Onion
+21.51,534.18,61.42,6.45,86.99,50.52,47.94,Red loam,Irrigated,Kharif,8.32,0.507,Onion
+25.23,780.53,47.41,6.47,94.81,41.37,77.15,Red loam,Moderate,Rabi,5.46,0.369,Onion
+23.2,478.8,55.8,6.88,130.65,60.35,51.65,Loamy,Moderate,Rabi,2.14,0.352,Onion
+25.16,402.92,51.69,7.9,79.96,41.31,42.84,Clay,Moderate,Zaid,5.76,0.483,Onion
+15.08,735.02,70.23,5.55,88.76,28.78,81.49,Red loam,Moderate,Kharif,2.25,0.366,Onion
+13.91,693.14,61.56,7.57,80.38,74.68,94.92,Red loam,Moderate,Kharif,2.31,0.259,Onion
+24.51,692.12,77.47,6.85,80.35,62.6,93.66,Alluvial,Moderate,Rabi,0.71,0.384,Onion
+13.74,555.89,69.44,7.88,133.91,48.21,91.77,Red loam,Moderate,Rabi,1.73,0.335,Onion
+27.82,521.79,64.54,5.9,75.46,79.56,78.95,Loamy,Moderate,Kharif,2.16,0.318,Onion
+16.17,509.35,62.29,7.32,96.14,53.91,39.03,Alluvial,Moderate,Kharif,5.6,0.404,Onion
+23.7,827.43,77.86,7.64,64.79,77.43,69.82,Alluvial,Irrigated,Kharif,4.6,0.457,Onion
+13.72,661.94,66.63,6.88,111.25,53.81,75.02,Loamy,Moderate,Kharif,7.79,0.377,Onion
+21.41,825.86,43.58,6.09,89.74,49.74,89.89,Red loam,Moderate,Kharif,2.04,0.361,Onion
+18.84,552.33,71.04,7.76,119.29,37.92,93.7,Alluvial,Moderate,Rabi,1.29,0.299,Onion
+23.78,761.88,51.42,7.23,89.99,47.78,48.25,Red loam,Moderate,Kharif,9.38,0.417,Onion
+29.62,726.04,62.9,5.57,121.92,34.74,33.61,Red loam,Moderate,Rabi,1.31,0.332,Onion
+23.85,485.57,73.18,6.39,97.1,28.49,47.91,Red loam,Moderate,Kharif,5.34,0.391,Onion
+21.23,756.06,65.2,7.5,118.98,35.51,72.26,Alluvial,Moderate,Rabi,9.2,0.425,Onion
+27.2,437.5,69.57,6.07,81.8,75.6,89.22,Red loam,High,Rabi,7.14,0.424,Onion
+29.29,380.63,69.85,6.27,62.93,65.84,51.51,Alluvial,Moderate,Rabi,6.02,0.289,Onion
+17.87,702.38,63.21,5.53,127.62,55.01,86.46,Loamy,Moderate,Rabi,4.77,0.357,Onion
+15.15,642.95,77.85,6.99,118.94,67.3,52.77,Alluvial,Moderate,Rabi,7.27,0.36,Onion
+26.22,480.33,47.28,6.23,98.07,43.82,66.94,Sandy,High,Kharif,9.02,0.57,Onion
+22.01,412.8,46.93,7.43,124.18,68.16,84.25,Red loam,Moderate,Rabi,3.61,0.373,Onion
+20.55,568.49,69.89,6.61,62.04,64.06,87.51,Loamy,Moderate,Kharif,2.73,0.38,Onion
+21.87,442.21,51.58,6.46,106.74,49.2,55.51,Alluvial,Low,Rabi,1.37,0.465,Onion
+18.72,721.01,67.79,7.03,123.94,40.51,87.53,Red loam,Moderate,Rabi,9.77,0.334,Onion
+18.43,385.85,47.48,5.61,81.93,72.67,52.06,Clay,Moderate,Whole Year,3.16,0.414,Onion
+29.52,435.81,60.4,6.1,129.93,78.98,82.96,Loamy,Moderate,Rabi,9.19,0.423,Onion
+15.81,558.77,64.73,6.46,86.82,25.05,82.28,Alluvial,Moderate,Rabi,3.06,0.312,Onion
+29.99,633.08,66.52,7.21,123.39,25.53,44.32,Alluvial,High,Kharif,2.42,0.476,Onion
+21.81,715.41,69.81,7.9,64.28,27.14,94.17,Alluvial,Low,Rabi,4.56,0.448,Onion
+14.87,564.24,62.22,5.5,68.57,45.64,33.47,Clay,Moderate,Kharif,1.76,0.476,Onion
+24.08,370.99,57.86,7.15,133.39,77.35,55.72,Alluvial,Low,Rabi,8.97,0.488,Onion
+19.26,697.69,44.98,6.98,96.14,78.79,85.0,Red loam,Moderate,Kharif,3.81,0.38,Onion
+21.33,710.51,60.55,5.72,115.15,70.83,88.73,Red loam,Moderate,Rabi,2.06,0.313,Onion
+14.21,503.56,59.05,7.99,92.32,64.94,75.07,Alluvial,Moderate,Kharif,9.98,0.381,Onion
+19.49,680.92,63.54,5.63,65.88,26.14,54.1,Loamy,Moderate,Rabi,8.07,0.339,Onion
+26.57,722.2,60.89,6.21,120.71,35.24,48.83,Red loam,Moderate,Rabi,6.54,0.35,Onion
+20.22,522.87,55.02,6.19,133.55,72.89,50.58,Loamy,Moderate,Kharif,9.54,0.351,Onion
+14.91,750.1,63.02,5.87,82.29,51.53,74.93,Red loam,Moderate,Rabi,7.21,0.395,Onion
+19.19,529.2,70.05,6.72,126.37,57.46,45.64,Red loam,Moderate,Kharif,6.71,0.332,Onion
+15.31,489.25,53.93,5.51,63.51,42.11,44.45,Loamy,Moderate,Kharif,1.41,0.225,Onion
+19.97,751.08,55.7,5.66,64.94,27.35,56.59,Alluvial,Moderate,Whole Year,2.92,0.359,Onion
+23.21,678.74,58.8,6.34,106.44,78.78,57.74,Alluvial,Moderate,Rabi,3.62,0.346,Onion
+13.06,542.86,45.81,5.56,121.84,75.39,43.5,Loamy,Moderate,Kharif,3.06,0.308,Onion
+24.91,410.72,43.91,7.42,109.94,52.42,60.41,Red loam,Moderate,Rabi,5.52,0.394,Onion
+19.42,548.5,55.45,6.84,94.0,73.93,75.26,Loamy,Moderate,Kharif,9.65,0.39,Onion
+15.69,375.19,62.85,7.96,91.32,36.66,63.9,Loamy,Moderate,Rabi,9.02,0.31,Onion
+19.32,539.39,45.61,7.4,87.4,73.39,90.25,Red loam,Moderate,Kharif,4.2,0.302,Onion
+21.81,505.82,64.42,5.73,106.58,40.14,31.15,Red loam,Moderate,Whole Year,4.78,0.326,Onion
+15.66,601.9,63.47,7.08,115.93,41.22,70.47,Loamy,Moderate,Rabi,5.32,0.37,Onion
+17.05,616.99,54.75,7.59,99.61,26.64,94.03,Red loam,Moderate,Kharif,6.93,0.321,Onion
+23.75,350.49,59.02,7.74,111.03,46.33,72.93,Red loam,Moderate,Kharif,8.62,0.298,Onion
+25.26,734.52,75.95,6.08,63.65,41.0,55.94,Alluvial,Moderate,Rabi,7.96,0.322,Onion
+23.02,559.31,76.16,6.39,116.97,57.07,33.55,Sandy,Moderate,Rabi,6.0,0.423,Onion
+23.24,632.13,46.23,7.0,90.73,74.67,89.28,Red loam,High,Kharif,4.56,0.517,Onion
+23.56,436.12,49.6,5.52,113.3,51.71,91.75,Alluvial,Moderate,Rabi,9.29,0.343,Onion
+17.2,746.28,53.24,6.17,127.6,27.6,72.95,Clay,Low,Rabi,3.07,0.598,Onion
+18.38,454.23,45.84,5.83,64.67,29.82,58.08,Loamy,Moderate,Kharif,5.54,0.359,Onion
+14.74,690.69,55.06,5.71,123.18,43.6,44.19,Loamy,Moderate,Rabi,1.1,0.372,Onion
+17.46,786.24,76.21,6.17,116.57,38.13,77.94,Alluvial,Moderate,Kharif,3.91,0.355,Onion
+15.85,394.14,62.71,7.95,121.72,48.97,64.88,Alluvial,Moderate,Zaid,9.55,0.413,Onion
+15.18,828.31,69.82,7.69,91.07,52.62,63.94,Alluvial,Irrigated,Rabi,5.75,0.532,Onion
+17.56,413.64,75.13,6.41,83.0,72.19,69.29,Loamy,Moderate,Kharif,1.17,0.321,Onion
+22.07,709.99,52.64,7.39,110.15,65.05,91.64,Loamy,Moderate,Kharif,2.32,0.331,Onion
+27.4,377.77,42.23,5.9,133.4,53.8,33.03,Red loam,Moderate,Kharif,1.5,0.412,Onion
+23.84,652.91,69.26,6.07,109.61,46.57,34.53,Alluvial,Moderate,Rabi,2.31,0.353,Onion
+13.45,804.89,66.62,7.89,124.79,43.73,37.32,Loamy,Low,Kharif,7.96,0.483,Onion
+19.56,385.22,71.26,6.95,77.68,74.21,32.94,Loamy,Moderate,Whole Year,1.09,0.327,Onion
+27.59,500.57,49.05,6.79,128.27,27.4,79.78,Alluvial,Moderate,Kharif,2.68,0.322,Onion
+22.75,707.89,69.83,7.8,92.01,41.14,71.58,Loamy,Moderate,Kharif,4.96,0.426,Onion
+24.75,733.66,59.76,5.91,91.1,68.25,56.84,Loamy,Moderate,Kharif,1.3,0.292,Onion
+14.14,591.41,59.98,7.27,115.86,65.03,56.62,Alluvial,Moderate,Zaid,9.5,0.355,Onion
+16.28,784.77,43.92,6.27,81.61,59.45,38.53,Alluvial,Moderate,Rabi,9.36,0.35,Onion
+24.93,622.13,63.17,6.33,94.66,29.3,53.23,Alluvial,Moderate,Kharif,6.26,0.401,Onion
+16.16,683.75,44.54,6.21,110.13,42.07,33.24,Red loam,Moderate,Kharif,2.89,0.371,Onion
+18.47,736.25,48.26,6.73,111.6,60.86,69.07,Alluvial,High,Rabi,2.81,0.445,Onion
+19.58,817.17,73.04,5.54,133.49,45.27,75.2,Red loam,Moderate,Rabi,4.24,0.455,Onion
+19.74,572.67,49.5,7.02,116.92,48.64,93.55,Sandy,High,Whole Year,3.5,0.619,Onion
+16.14,797.14,66.1,7.78,132.92,52.34,45.23,Loamy,Moderate,Zaid,5.54,0.349,Onion
+16.83,548.42,72.83,7.42,78.15,79.17,88.71,Alluvial,Moderate,Whole Year,5.6,0.332,Onion
+25.74,462.85,73.62,6.83,105.26,29.95,50.12,Red loam,Moderate,Kharif,2.23,0.423,Onion
+15.07,351.18,75.04,5.7,127.34,46.96,72.45,Red loam,Moderate,Kharif,2.76,0.402,Onion
+27.24,762.0,55.39,6.27,118.02,73.32,70.56,Loamy,Moderate,Rabi,7.9,0.293,Onion
+21.94,462.09,71.09,6.47,122.53,45.99,83.57,Loamy,Moderate,Kharif,5.95,0.373,Onion
+21.63,752.91,73.17,6.81,129.54,28.56,37.36,Loamy,Moderate,Zaid,4.34,0.364,Onion
+29.95,727.7,51.85,6.16,85.19,71.38,31.77,Loamy,Moderate,Rabi,2.58,0.398,Onion
+27.66,779.0,51.22,6.55,122.59,67.41,82.9,Alluvial,Moderate,Rabi,5.62,0.331,Onion
+24.13,369.26,63.94,7.29,87.66,36.85,64.95,Red loam,Moderate,Kharif,9.52,0.382,Onion
+19.11,351.73,70.14,7.25,69.64,79.17,69.52,Red loam,Moderate,Rabi,3.21,0.363,Onion
+23.12,642.35,49.86,7.13,117.41,44.68,82.09,Loamy,Moderate,Rabi,9.71,0.33,Onion
+29.68,485.24,57.89,5.66,125.5,56.27,55.03,Clay,Moderate,Kharif,1.24,0.394,Onion
+17.49,769.6,46.12,7.0,90.09,35.49,59.37,Loamy,Moderate,Zaid,9.41,0.371,Onion
+17.71,510.04,46.55,6.36,110.49,39.97,30.44,Alluvial,Moderate,Kharif,1.09,0.281,Onion
+29.12,522.75,45.6,5.6,79.91,34.84,72.24,Alluvial,Irrigated,Kharif,3.09,0.461,Onion
+27.65,367.57,57.7,5.79,91.26,71.14,70.5,Red loam,Moderate,Kharif,4.51,0.382,Onion
+22.8,689.06,57.01,6.06,114.27,58.43,62.59,Alluvial,Irrigated,Rabi,4.53,0.464,Onion
+20.36,563.51,77.6,5.98,117.65,55.35,56.89,Red loam,Irrigated,Rabi,4.38,0.518,Onion
+23.36,642.56,52.68,7.58,72.44,27.92,42.45,Red loam,Moderate,Rabi,2.99,0.346,Onion
+17.07,774.59,69.87,5.69,122.45,27.03,46.46,Loamy,Moderate,Whole Year,3.55,0.363,Onion
+18.02,572.33,73.73,7.76,109.45,65.29,32.55,Loamy,Low,Rabi,2.4,0.502,Onion
+13.88,560.35,71.04,6.96,105.48,36.03,52.35,Red loam,Moderate,Whole Year,8.45,0.305,Onion
+25.78,726.8,50.27,7.93,66.34,28.77,68.71,Red loam,Irrigated,Kharif,9.05,0.419,Onion
+24.82,806.47,45.78,5.6,133.02,29.41,55.1,Loamy,Moderate,Rabi,5.45,0.273,Onion
+27.86,709.67,72.89,5.9,111.93,78.63,69.77,Red loam,High,Kharif,1.69,0.459,Onion
+29.61,823.05,75.72,6.74,78.46,57.01,57.3,Red loam,High,Whole Year,6.47,0.495,Onion
+17.91,603.73,55.18,5.5,103.46,69.87,32.37,Alluvial,Moderate,Kharif,9.56,0.363,Onion
+17.21,468.04,48.7,7.31,86.49,79.38,76.45,Alluvial,Moderate,Rabi,9.1,0.279,Onion
+23.01,415.75,62.22,5.64,105.52,54.16,63.85,Loamy,Moderate,Rabi,4.87,0.33,Onion
+29.66,416.85,66.86,6.5,98.38,66.93,40.23,Loamy,Moderate,Rabi,2.33,0.326,Onion
+26.59,575.09,66.65,7.79,90.63,37.81,86.37,Loamy,Moderate,Rabi,2.36,0.37,Onion
+15.59,471.11,56.09,5.9,119.84,44.64,90.85,Loamy,Moderate,Kharif,9.79,0.304,Onion
+21.48,774.37,63.74,7.23,89.21,26.6,90.51,Alluvial,Moderate,Rabi,7.0,0.247,Onion
+27.36,638.26,46.84,6.48,132.85,44.31,86.41,Sandy,Low,Kharif,4.45,0.564,Onion
+13.69,508.4,68.28,6.8,91.28,69.72,79.84,Alluvial,Moderate,Zaid,7.54,0.354,Onion
+30.05,1016.7,57.9,5.75,17.63,50.16,49.07,Black,Moderate,Kharif,4.08,0.283,Soybean
+27.5,687.83,78.29,5.8,30.19,46.87,42.27,Loamy,Moderate,Kharif,6.84,0.261,Soybean
+33.3,867.07,70.04,7.2,44.76,49.11,37.31,Loamy,Moderate,Kharif,7.08,0.232,Soybean
+28.61,1020.79,71.43,7.26,28.1,62.38,69.85,Black,Moderate,Kharif,2.35,0.258,Soybean
+18.54,755.06,69.91,6.1,39.8,92.44,37.15,Black,Moderate,Kharif,4.94,0.272,Soybean
+33.32,650.54,53.19,7.24,51.37,52.76,74.16,Black,Moderate,Kharif,9.41,0.329,Soybean
+18.2,898.45,63.82,6.55,26.03,57.67,20.83,Black,Moderate,Kharif,6.62,0.275,Soybean
+25.53,979.77,69.36,6.08,50.84,67.82,28.92,Black,Irrigated,Kharif,4.08,0.36,Soybean
+19.39,775.43,75.31,6.22,22.95,91.23,65.19,Loamy,Moderate,Kharif,0.98,0.299,Soybean
+20.92,803.3,52.26,5.74,42.3,56.36,69.81,Loamy,Moderate,Kharif,1.77,0.288,Soybean
+26.03,924.79,58.78,7.24,12.91,83.02,53.87,Loamy,Moderate,Kharif,1.54,0.3,Soybean
+26.74,729.68,56.18,6.92,54.75,46.92,47.2,Loamy,Moderate,Kharif,4.78,0.315,Soybean
+26.94,551.32,63.34,5.78,47.93,66.35,36.6,Loamy,Moderate,Whole Year,8.72,0.385,Soybean
+22.84,1014.01,60.74,6.68,64.64,88.46,49.5,Black,Moderate,Kharif,8.58,0.299,Soybean
+23.15,706.01,68.55,6.81,21.16,90.2,55.99,Black,Moderate,Kharif,2.6,0.229,Soybean
+22.15,843.26,53.27,7.44,60.53,60.94,48.35,Black,Moderate,Kharif,7.73,0.297,Soybean
+33.22,860.07,73.0,5.71,36.08,88.77,33.25,Black,Moderate,Kharif,1.16,0.283,Soybean
+23.2,997.5,61.43,7.38,23.76,57.3,54.56,Loamy,High,Kharif,0.64,0.411,Soybean
+32.25,729.92,57.88,5.53,13.88,49.45,21.4,Black,Moderate,Zaid,8.93,0.316,Soybean
+18.09,614.33,61.09,7.08,58.7,74.0,41.08,Black,Moderate,Kharif,7.5,0.293,Soybean
+18.27,788.2,71.05,6.88,49.58,70.7,32.28,Loamy,Moderate,Kharif,0.62,0.249,Soybean
+25.42,694.81,72.67,7.39,60.27,76.54,47.88,Loamy,High,Kharif,0.74,0.345,Soybean
+33.73,1010.63,69.5,7.49,52.38,68.46,41.41,Loamy,Moderate,Kharif,3.24,0.311,Soybean
+26.32,1015.9,73.56,7.39,27.41,58.36,67.01,Clay,Moderate,Kharif,9.73,0.439,Soybean
+32.55,768.38,76.15,5.81,15.22,88.23,21.71,Loamy,Moderate,Kharif,1.47,0.278,Soybean
+22.14,991.73,76.97,5.78,52.31,90.22,24.32,Loamy,Moderate,Kharif,6.23,0.312,Soybean
+28.36,800.83,68.16,6.24,16.79,61.2,38.99,Black,Moderate,Kharif,5.07,0.299,Soybean
+33.15,585.88,53.34,5.81,45.26,61.94,65.41,Loamy,Moderate,Kharif,3.39,0.236,Soybean
+30.48,994.45,74.21,7.45,12.78,42.05,69.16,Black,Moderate,Kharif,2.95,0.245,Soybean
+31.51,654.34,52.46,6.04,20.51,67.96,31.2,Black,Moderate,Kharif,0.51,0.334,Soybean
+33.62,722.4,62.53,5.79,57.2,87.9,21.1,Loamy,Moderate,Kharif,4.93,0.348,Soybean
+33.36,815.05,78.23,6.14,34.1,65.87,35.33,Loamy,Moderate,Kharif,9.69,0.377,Soybean
+22.44,890.94,71.45,5.52,58.69,47.68,56.5,Black,Moderate,Kharif,1.08,0.323,Soybean
+30.66,696.61,80.67,6.16,13.99,94.67,67.85,Black,Moderate,Kharif,2.4,0.285,Soybean
+25.51,987.56,52.31,7.07,13.16,66.3,55.08,Black,Moderate,Kharif,6.45,0.288,Soybean
+26.97,830.52,59.46,6.97,49.97,51.75,20.73,Loamy,Moderate,Kharif,8.12,0.312,Soybean
+22.51,850.32,64.75,5.97,38.28,83.86,65.79,Black,Moderate,Kharif,2.17,0.306,Soybean
+22.26,711.26,62.21,6.46,56.39,62.12,64.34,Clay,Moderate,Zaid,2.0,0.386,Soybean
+21.05,794.08,65.95,6.93,12.8,67.37,38.29,Loamy,Moderate,Kharif,2.63,0.387,Soybean
+29.2,1028.47,53.04,5.63,14.29,80.86,27.5,Black,Irrigated,Kharif,8.73,0.465,Soybean
+27.38,1003.39,69.81,5.75,19.4,94.4,59.91,Red loam,Moderate,Kharif,7.23,0.439,Soybean
+22.07,985.53,71.74,6.38,64.02,87.41,62.46,Black,Moderate,Kharif,8.18,0.293,Soybean
+21.05,968.44,75.48,6.95,14.77,41.19,52.67,Loamy,Moderate,Kharif,0.89,0.349,Soybean
+31.99,596.82,68.26,6.03,30.6,91.34,39.36,Black,Moderate,Kharif,8.78,0.27,Soybean
+22.83,910.38,78.38,6.86,23.78,92.46,44.8,Red loam,Moderate,Kharif,3.02,0.393,Soybean
+25.46,806.3,59.51,5.85,55.27,83.91,62.75,Black,Moderate,Kharif,9.44,0.293,Soybean
+20.89,638.87,57.06,7.08,10.33,46.99,49.59,Black,Moderate,Kharif,7.64,0.272,Soybean
+32.93,784.12,71.5,6.78,37.77,47.81,61.35,Loamy,Moderate,Kharif,2.28,0.305,Soybean
+28.14,833.41,72.21,5.55,40.18,72.72,31.41,Loamy,Moderate,Kharif,8.53,0.311,Soybean
+29.9,739.61,54.95,6.01,62.62,57.07,38.14,Loamy,Moderate,Kharif,7.62,0.28,Soybean
+29.44,684.73,62.02,6.08,17.09,81.4,22.55,Loamy,Low,Kharif,8.28,0.452,Soybean
+33.83,843.11,71.0,7.01,22.77,49.19,61.78,Loamy,Moderate,Kharif,6.04,0.296,Soybean
+25.39,865.72,77.29,6.29,11.81,78.98,72.59,Loamy,Moderate,Kharif,5.26,0.341,Soybean
+18.36,575.94,68.51,5.88,44.79,70.37,52.22,Loamy,Moderate,Whole Year,8.47,0.334,Soybean
+26.92,642.85,73.12,7.38,21.65,54.08,28.2,Black,Moderate,Kharif,9.73,0.291,Soybean
+26.28,705.16,79.52,6.84,64.91,49.28,24.83,Loamy,Moderate,Kharif,3.19,0.285,Soybean
+32.64,772.2,72.06,6.03,18.58,87.82,26.02,Loamy,Moderate,Kharif,4.19,0.23,Soybean
+29.9,570.67,77.78,7.18,55.81,48.39,54.67,Alluvial,Moderate,Kharif,9.81,0.394,Soybean
+21.94,1005.16,73.35,7.4,40.93,92.84,69.09,Red loam,Moderate,Kharif,7.46,0.448,Soybean
+21.22,782.83,70.83,5.82,52.82,56.46,31.61,Black,Moderate,Kharif,8.57,0.299,Soybean
+31.88,836.26,80.45,6.67,49.19,62.88,70.27,Black,Low,Kharif,8.03,0.415,Soybean
+21.72,739.14,68.66,5.88,24.12,46.87,59.24,Black,Moderate,Kharif,7.59,0.198,Soybean
+29.52,866.57,75.75,6.65,24.34,90.18,21.0,Loamy,Moderate,Kharif,7.61,0.236,Soybean
+33.7,963.53,53.4,6.65,19.97,94.67,27.64,Black,Moderate,Kharif,6.37,0.233,Soybean
+18.84,905.61,55.41,6.84,52.87,79.92,72.35,Loamy,Moderate,Kharif,0.68,0.227,Soybean
+21.18,952.52,73.59,5.73,37.2,65.68,27.84,Black,Moderate,Rabi,3.49,0.267,Soybean
+19.52,618.87,79.38,5.72,15.27,91.72,55.52,Loamy,Irrigated,Zaid,6.43,0.353,Soybean
+28.29,846.19,76.75,7.25,38.06,66.97,54.19,Black,Moderate,Whole Year,9.89,0.299,Soybean
+27.4,657.61,70.23,7.14,57.16,84.01,68.85,Loamy,Moderate,Kharif,5.83,0.327,Soybean
+22.12,761.33,60.7,5.75,27.7,86.86,40.96,Loamy,Moderate,Kharif,6.9,0.213,Soybean
+20.85,594.83,62.52,6.75,23.64,56.51,58.98,Clay,High,Kharif,4.62,0.544,Soybean
+30.31,1028.98,54.21,7.46,62.26,86.87,44.98,Loamy,Moderate,Kharif,2.24,0.319,Soybean
+27.65,577.13,70.89,6.61,46.04,89.25,66.77,Black,Moderate,Kharif,7.18,0.25,Soybean
+24.16,819.87,80.66,6.99,31.47,58.54,48.8,Black,Low,Kharif,2.48,0.465,Soybean
+18.19,980.36,80.28,5.62,38.7,48.39,61.73,Loamy,Moderate,Kharif,8.37,0.293,Soybean
+32.6,955.52,74.67,6.97,15.8,54.9,23.68,Sandy,Moderate,Kharif,2.49,0.434,Soybean
+28.71,989.66,56.93,7.42,27.57,61.52,28.45,Black,Moderate,Rabi,6.42,0.217,Soybean
+32.15,870.48,58.37,6.14,53.33,45.75,61.26,Black,Moderate,Kharif,9.11,0.338,Soybean
+32.86,638.69,78.09,6.57,48.93,51.96,59.16,Black,Moderate,Kharif,3.03,0.34,Soybean
+22.46,848.15,66.87,6.08,38.07,49.24,55.18,Red loam,Moderate,Kharif,7.54,0.395,Soybean
+22.55,731.86,58.18,7.44,38.45,89.28,39.06,Loamy,Moderate,Rabi,3.95,0.319,Soybean
+32.42,697.48,66.43,7.23,52.82,61.64,66.51,Alluvial,Moderate,Kharif,2.22,0.422,Soybean
+29.57,999.68,52.27,6.94,35.26,77.41,53.31,Black,Moderate,Kharif,7.22,0.289,Soybean
+33.51,812.72,66.25,6.16,46.17,52.64,25.77,Red loam,Moderate,Kharif,3.28,0.401,Soybean
+33.74,690.04,65.67,5.71,24.33,42.66,50.77,Black,Moderate,Kharif,2.39,0.288,Soybean
+22.97,811.01,79.89,7.06,12.41,78.12,47.72,Black,Moderate,Kharif,5.2,0.294,Soybean
+23.71,1023.08,73.94,6.4,10.67,68.63,74.12,Loamy,Moderate,Kharif,5.52,0.232,Soybean
+29.25,671.13,80.24,6.56,57.88,55.99,64.39,Black,Moderate,Kharif,9.09,0.273,Soybean
+26.62,565.19,80.74,6.9,32.77,72.91,43.64,Loamy,Moderate,Kharif,8.37,0.269,Soybean
+29.49,728.27,70.79,6.79,32.27,68.2,59.95,Loamy,Moderate,Rabi,8.55,0.334,Soybean
+30.56,698.99,66.6,5.97,64.4,54.33,42.89,Loamy,Moderate,Kharif,10.0,0.258,Soybean
+24.24,784.52,64.92,7.16,35.58,56.26,62.62,Black,Moderate,Kharif,9.38,0.356,Soybean
+25.8,603.31,60.98,7.24,56.59,89.52,41.37,Loamy,Moderate,Zaid,2.62,0.323,Soybean
+20.13,990.65,62.71,6.35,30.07,62.47,34.26,Loamy,Moderate,Kharif,7.76,0.298,Soybean
+28.2,1009.8,65.17,7.48,50.72,82.7,21.41,Black,Irrigated,Kharif,9.58,0.358,Soybean
+26.21,566.21,68.0,6.69,29.67,81.94,27.46,Loamy,Low,Kharif,5.31,0.398,Soybean
+25.38,664.57,65.87,7.4,21.59,49.85,33.3,Black,Moderate,Kharif,8.27,0.295,Soybean
+25.03,901.02,80.75,7.0,34.31,48.3,64.35,Black,Moderate,Kharif,7.89,0.279,Soybean
+19.44,636.17,82.23,5.93,19.3,59.93,70.23,Loamy,Moderate,Kharif,1.35,0.316,Soybean
+19.73,941.9,75.92,6.19,47.97,40.0,71.25,Loamy,Moderate,Kharif,1.08,0.309,Soybean
+24.69,871.03,70.4,6.06,47.84,74.68,29.47,Loamy,Irrigated,Kharif,4.51,0.393,Soybean
+32.23,853.89,71.5,5.78,12.18,78.58,26.44,Clay,Moderate,Kharif,2.4,0.402,Soybean
+21.94,1007.39,56.19,5.88,33.13,72.43,53.21,Loamy,Moderate,Kharif,3.37,0.314,Soybean
+32.21,919.24,60.56,5.98,56.12,49.97,53.31,Black,Moderate,Kharif,0.56,0.294,Soybean
+25.63,931.07,71.53,6.45,45.46,89.88,51.15,Black,Moderate,Whole Year,0.86,0.332,Soybean
+30.76,760.29,81.76,6.04,50.95,63.05,46.73,Black,Moderate,Kharif,5.69,0.21,Soybean
+24.0,657.0,78.02,6.45,56.6,66.07,50.62,Loamy,Moderate,Kharif,4.15,0.354,Soybean
+28.17,892.78,65.3,6.96,17.91,48.94,28.96,Black,Moderate,Kharif,3.0,0.314,Soybean
+23.45,641.21,74.3,6.42,34.39,73.25,28.65,Loamy,Moderate,Kharif,7.02,0.251,Soybean
+30.62,960.18,80.54,5.82,26.72,87.32,30.92,Clay,Irrigated,Kharif,4.74,0.548,Soybean
+31.57,712.19,79.66,6.73,39.0,57.91,33.4,Black,Moderate,Kharif,5.0,0.268,Soybean
+32.05,927.36,78.58,7.1,22.93,70.73,41.19,Black,Low,Kharif,9.03,0.348,Soybean
+27.76,789.17,74.1,6.72,64.1,50.45,44.7,Loamy,Moderate,Kharif,9.64,0.307,Soybean
+18.24,1008.03,76.12,7.04,14.48,52.79,72.92,Loamy,Moderate,Rabi,4.46,0.306,Soybean
+24.01,717.93,61.54,5.92,19.51,75.22,70.57,Black,Moderate,Zaid,9.73,0.237,Soybean
+27.62,922.16,66.12,6.76,49.41,92.83,29.08,Black,Moderate,Kharif,5.12,0.252,Soybean
+29.17,739.96,55.91,6.48,38.71,51.1,71.46,Black,Moderate,Kharif,5.45,0.289,Soybean
+29.28,782.81,57.08,7.36,28.08,83.35,69.03,Black,Moderate,Kharif,4.02,0.233,Soybean
+24.52,757.92,80.59,6.89,23.62,50.17,32.67,Loamy,Moderate,Kharif,4.3,0.236,Soybean
+31.9,843.4,52.63,6.54,51.93,43.1,43.24,Black,Moderate,Kharif,5.07,0.206,Soybean
+23.03,616.14,75.01,7.26,61.93,43.22,60.69,Loamy,Moderate,Kharif,3.25,0.259,Soybean
+31.09,556.63,79.84,6.33,22.68,67.96,56.28,Alluvial,Moderate,Kharif,2.09,0.306,Soybean
+21.26,932.38,60.43,7.09,39.73,82.19,50.45,Black,Irrigated,Kharif,6.56,0.348,Soybean
+24.78,702.76,82.99,6.66,15.06,68.55,22.75,Black,Moderate,Kharif,6.08,0.341,Soybean
+20.58,557.31,73.72,6.6,45.79,84.73,43.88,Red loam,Moderate,Kharif,7.3,0.438,Soybean
+23.06,671.42,67.97,7.49,54.24,80.14,44.86,Loamy,Moderate,Kharif,8.33,0.268,Soybean
+29.56,960.34,64.0,5.73,56.33,67.4,27.01,Sandy,Moderate,Kharif,6.64,0.336,Soybean
+23.91,594.03,71.37,5.98,54.18,61.68,45.22,Black,Moderate,Kharif,6.41,0.243,Soybean
+18.09,749.5,65.54,7.12,26.78,58.22,23.88,Black,Moderate,Kharif,5.87,0.292,Soybean
+18.27,982.05,77.64,5.85,32.73,82.38,73.9,Loamy,Moderate,Kharif,0.89,0.387,Soybean
+24.23,860.35,60.78,6.68,29.65,81.73,23.33,Black,Moderate,Kharif,1.51,0.299,Soybean
+19.71,760.31,56.07,7.48,28.32,72.19,62.87,Loamy,Moderate,Kharif,1.21,0.306,Soybean
+25.73,782.35,61.61,7.36,25.54,55.86,32.89,Sandy,Moderate,Rabi,8.23,0.382,Soybean
+21.16,841.1,74.98,5.76,53.87,51.47,47.04,Black,Moderate,Kharif,0.59,0.321,Soybean
+33.62,849.71,56.71,5.59,39.6,52.92,36.56,Black,Moderate,Kharif,9.69,0.327,Soybean
+27.22,764.4,72.64,7.17,25.54,45.91,43.82,Loamy,Moderate,Rabi,7.09,0.291,Soybean
+28.85,943.94,81.27,6.82,36.19,57.48,39.82,Loamy,Irrigated,Kharif,2.42,0.407,Soybean
+27.06,887.25,71.02,6.12,53.87,46.06,51.29,Black,Moderate,Kharif,3.2,0.308,Soybean
+24.72,734.47,78.41,7.04,42.39,55.12,71.59,Black,Moderate,Zaid,8.22,0.3,Soybean
+18.35,918.98,81.93,6.18,45.65,70.92,61.88,Black,Moderate,Kharif,5.09,0.287,Soybean
+28.71,939.81,69.92,5.62,35.87,47.18,59.32,Black,Moderate,Kharif,7.28,0.242,Soybean
+31.92,908.84,65.16,6.92,57.72,93.66,72.38,Loamy,Moderate,Kharif,7.94,0.33,Soybean
+29.87,672.01,81.17,5.93,64.65,80.58,41.59,Clay,Moderate,Kharif,5.06,0.377,Soybean
+30.57,657.36,75.94,6.41,15.91,55.03,42.13,Loamy,Moderate,Kharif,1.48,0.323,Soybean
+26.99,834.85,78.15,6.34,39.28,94.52,49.25,Loamy,Moderate,Kharif,0.6,0.277,Soybean
+25.29,959.13,77.54,7.28,61.72,64.59,56.1,Black,Moderate,Kharif,5.64,0.307,Soybean
+30.93,1011.22,79.06,6.55,40.01,55.45,45.45,Loamy,Moderate,Kharif,5.75,0.229,Soybean
+33.75,810.3,72.53,6.06,27.7,58.45,58.43,Loamy,Moderate,Kharif,7.72,0.276,Soybean
+23.2,761.43,60.5,6.35,47.36,46.08,25.79,Loamy,Moderate,Kharif,2.59,0.267,Soybean
+32.48,942.9,74.5,6.72,41.89,94.82,35.29,Black,Moderate,Kharif,5.19,0.29,Soybean
+16.26,335.42,42.57,6.97,39.55,57.76,35.52,Loamy,Moderate,Rabi,3.03,0.221,Pulses
+19.85,340.85,34.84,6.86,33.88,38.0,41.06,Sandy,Moderate,Kharif,8.07,0.193,Pulses
+16.98,682.23,72.85,5.74,48.54,32.97,41.16,Loamy,High,Kharif,9.75,0.347,Pulses
+22.96,325.66,51.36,6.89,43.46,60.28,13.57,Red loam,Moderate,Kharif,2.85,0.154,Pulses
+26.23,332.7,55.47,7.58,39.49,28.31,51.16,Red loam,Low,Kharif,5.86,0.189,Pulses
+21.68,420.11,59.67,7.49,44.33,28.54,47.03,Loamy,Moderate,Kharif,8.21,0.098,Pulses
+26.95,532.6,71.13,7.48,10.2,50.7,28.43,Sandy,Low,Rabi,1.22,0.24,Pulses
+31.95,630.61,47.69,6.98,21.49,30.78,21.18,Red loam,Low,Kharif,8.06,0.236,Pulses
+17.03,705.56,40.83,6.88,7.86,69.22,54.1,Clay,Moderate,Rabi,6.09,0.371,Pulses
+28.63,338.37,55.7,7.19,28.25,30.03,45.8,Black,Moderate,Rabi,5.0,0.209,Pulses
+22.71,681.44,42.05,6.62,19.81,62.42,51.24,Red loam,High,Rabi,4.89,0.315,Pulses
+24.44,332.44,66.94,6.65,36.52,57.52,40.43,Red loam,Low,Rabi,4.3,0.215,Pulses
+30.68,454.44,67.11,7.78,27.48,44.58,44.25,Loamy,Moderate,Rabi,3.86,0.272,Pulses
+22.94,439.42,62.49,6.17,14.09,58.3,49.0,Red loam,Low,Rabi,8.03,0.168,Pulses
+20.56,304.25,65.0,6.89,35.83,70.31,34.35,Loamy,Moderate,Kharif,1.91,0.235,Pulses
+23.1,556.99,33.32,6.78,30.38,20.92,45.53,Loamy,Low,Kharif,8.55,0.21,Pulses
+19.95,617.95,64.02,6.61,22.28,56.18,14.2,Red loam,Moderate,Kharif,2.45,0.136,Pulses
+17.55,644.6,54.13,6.06,26.21,23.76,36.12,Black,Irrigated,Rabi,3.9,0.318,Pulses
+28.4,580.21,41.61,6.04,33.31,44.78,17.6,Loamy,High,Kharif,6.52,0.376,Pulses
+25.14,664.11,57.5,7.16,14.97,42.86,25.5,Red loam,Moderate,Rabi,7.02,0.154,Pulses
+24.24,673.21,72.87,7.49,32.56,24.34,42.7,Black,Low,Kharif,6.56,0.223,Pulses
+31.91,543.99,39.13,6.08,39.37,52.56,34.69,Black,Moderate,Rabi,7.96,0.202,Pulses
+22.56,594.37,56.7,7.94,47.2,43.52,42.56,Red loam,Moderate,Kharif,5.59,0.129,Pulses
+29.23,380.43,46.79,6.98,44.02,43.02,27.94,Red loam,Irrigated,Rabi,4.38,0.324,Pulses
+21.18,551.8,44.36,7.17,21.53,67.34,38.52,Loamy,Moderate,Kharif,2.83,0.19,Pulses
+29.84,407.42,35.46,7.59,39.72,36.21,14.06,Black,Moderate,Kharif,2.31,0.216,Pulses
+22.48,531.63,66.59,5.84,31.85,59.44,54.01,Loamy,Moderate,Rabi,8.48,0.157,Pulses
+22.13,710.42,34.95,6.64,34.16,24.32,25.52,Red loam,Moderate,Rabi,1.29,0.192,Pulses
+29.53,671.55,62.98,6.26,28.55,30.13,22.66,Black,Moderate,Rabi,1.66,0.206,Pulses
+19.6,424.51,54.85,7.08,48.57,67.01,19.26,Red loam,Moderate,Kharif,3.13,0.267,Pulses
+19.54,463.34,63.3,7.34,34.81,20.35,16.4,Loamy,Low,Kharif,3.45,0.151,Pulses
+21.51,638.45,62.65,5.71,18.34,54.3,15.41,Red loam,Low,Rabi,9.33,0.142,Pulses
+27.9,403.76,56.01,7.28,11.31,39.71,50.75,Black,Moderate,Kharif,4.33,0.243,Pulses
+17.95,722.49,32.51,7.74,20.92,27.3,17.08,Sandy,Low,Rabi,7.73,0.204,Pulses
+25.72,564.71,64.36,7.88,21.95,51.74,13.88,Sandy,Moderate,Kharif,6.59,0.17,Pulses
+17.5,529.78,52.43,6.5,12.59,66.09,49.44,Red loam,Low,Rabi,8.02,0.165,Pulses
+27.55,454.41,37.01,6.2,43.92,67.15,52.82,Black,Moderate,Kharif,5.69,0.161,Pulses
+16.08,470.54,51.89,7.41,8.0,70.82,21.88,Red loam,Moderate,Rabi,9.72,0.166,Pulses
+24.79,378.48,66.47,6.61,45.46,34.34,27.69,Black,Moderate,Kharif,0.96,0.162,Pulses
+19.97,316.63,45.07,7.52,21.2,37.79,52.38,Red loam,Low,Kharif,3.5,0.135,Pulses
+28.81,607.6,64.43,7.85,33.05,69.39,17.55,Red loam,Moderate,Kharif,3.39,0.195,Pulses
+27.36,497.67,45.46,6.89,24.23,73.93,32.33,Loamy,Low,Rabi,7.51,0.231,Pulses
+18.52,416.81,41.51,6.62,15.12,39.39,42.78,Sandy,Low,Kharif,1.49,0.21,Pulses
+29.11,383.17,35.32,7.38,5.37,60.38,15.9,Red loam,Low,Kharif,6.67,0.154,Pulses
+22.75,446.93,35.86,6.21,15.07,71.45,29.46,Black,Low,Rabi,6.14,0.168,Pulses
+30.93,713.36,67.59,7.02,23.91,23.19,52.63,Loamy,Moderate,Kharif,2.2,0.241,Pulses
+23.73,690.72,45.23,7.93,9.37,69.65,30.03,Clay,Low,Kharif,1.98,0.298,Pulses
+18.13,503.54,50.94,7.73,18.33,50.84,43.46,Red loam,Moderate,Rabi,8.08,0.153,Pulses
+18.11,331.27,39.7,7.42,31.63,49.73,21.23,Black,Moderate,Rabi,5.83,0.271,Pulses
+27.86,558.41,36.58,7.52,8.58,21.1,44.63,Sandy,Irrigated,Whole Year,1.39,0.358,Pulses
+20.48,438.08,71.72,7.24,24.17,74.34,16.9,Loamy,Low,Kharif,2.5,0.213,Pulses
+17.54,539.63,34.74,5.73,45.03,46.95,34.45,Black,Moderate,Kharif,6.77,0.266,Pulses
+26.1,479.83,48.25,7.29,38.3,48.06,53.62,Red loam,Low,Kharif,5.43,0.278,Pulses
+27.63,633.19,58.61,6.16,22.87,23.92,30.33,Sandy,Moderate,Kharif,1.41,0.131,Pulses
+30.27,304.89,32.07,7.6,49.86,59.99,10.69,Black,Low,Kharif,3.1,0.167,Pulses
+17.32,662.06,36.98,6.81,22.23,48.18,49.94,Sandy,Low,Rabi,5.7,0.109,Pulses
+30.75,694.15,69.74,5.88,10.44,74.32,31.94,Red loam,Low,Rabi,8.0,0.158,Pulses
+24.57,621.51,68.73,7.68,11.96,46.84,31.52,Sandy,Moderate,Rabi,3.53,0.22,Pulses
+26.32,363.18,46.02,7.79,46.01,51.64,41.61,Loamy,Low,Rabi,7.51,0.198,Pulses
+18.99,661.45,66.44,6.24,19.32,58.64,43.22,Sandy,Moderate,Kharif,6.91,0.175,Pulses
+18.13,440.1,34.65,7.2,48.69,65.49,53.86,Red loam,Low,Kharif,6.49,0.189,Pulses
+23.34,414.37,49.79,6.22,20.73,55.88,50.16,Loamy,Moderate,Rabi,0.9,0.181,Pulses
+19.27,386.28,34.67,7.37,22.1,68.64,21.35,Black,Moderate,Kharif,9.02,0.319,Pulses
+29.86,430.68,64.72,7.93,42.82,70.0,41.88,Black,Moderate,Kharif,8.29,0.249,Pulses
+30.77,485.3,72.37,6.2,37.15,49.37,46.76,Sandy,Moderate,Rabi,8.2,0.231,Pulses
+22.92,612.81,52.14,5.85,45.06,68.96,24.53,Red loam,Moderate,Kharif,6.08,0.231,Pulses
+30.41,503.46,67.15,7.83,9.16,25.27,31.42,Black,Moderate,Kharif,8.65,0.215,Pulses
+17.13,441.87,58.24,6.91,29.41,63.72,18.76,Sandy,Moderate,Kharif,4.62,0.193,Pulses
+25.17,716.03,72.28,6.73,43.13,36.61,26.73,Red loam,Moderate,Kharif,2.42,0.174,Pulses
+21.93,458.64,65.1,7.54,40.85,51.19,24.66,Red loam,Low,Kharif,9.8,0.187,Pulses
+23.25,703.18,69.49,6.28,23.08,55.38,33.31,Clay,Moderate,Rabi,2.94,0.378,Pulses
+32.0,520.49,54.61,6.65,11.65,36.68,21.11,Black,Low,Rabi,3.81,0.24,Pulses
+24.66,426.35,43.32,7.7,11.53,47.25,52.88,Loamy,Irrigated,Zaid,0.82,0.309,Pulses
+27.77,440.03,39.98,6.23,45.1,31.26,49.57,Sandy,High,Kharif,7.18,0.24,Pulses
+31.44,495.07,57.93,6.94,11.78,45.37,34.52,Red loam,Irrigated,Kharif,9.49,0.363,Pulses
+29.2,553.45,64.13,5.99,33.76,72.44,17.29,Sandy,Moderate,Kharif,6.09,0.208,Pulses
+24.22,657.0,41.49,6.57,40.64,49.04,28.1,Black,Moderate,Kharif,6.0,0.222,Pulses
+20.3,461.3,62.74,6.24,28.19,60.08,38.98,Black,Irrigated,Kharif,6.18,0.316,Pulses
+21.3,395.91,43.34,5.82,26.38,23.15,42.33,Black,Moderate,Rabi,1.08,0.314,Pulses
+18.21,693.71,51.33,6.03,37.02,56.49,53.33,Loamy,High,Kharif,9.94,0.342,Pulses
+23.82,536.68,60.47,7.93,40.25,32.33,23.63,Alluvial,High,Kharif,0.54,0.387,Pulses
+22.88,384.51,65.71,5.89,43.95,51.93,30.64,Red loam,Low,Kharif,4.37,0.187,Pulses
+29.14,518.73,43.39,6.4,15.07,27.97,18.3,Red loam,Low,Rabi,7.11,0.156,Pulses
+17.28,604.72,52.64,7.02,26.26,46.56,35.71,Red loam,Moderate,Rabi,7.02,0.173,Pulses
+29.75,466.43,67.9,6.48,13.87,38.13,37.42,Loamy,Moderate,Rabi,7.48,0.205,Pulses
+29.19,455.84,63.28,7.64,41.94,55.77,42.28,Black,Low,Kharif,4.38,0.163,Pulses
+27.52,382.72,65.7,6.45,24.98,62.48,38.14,Loamy,Irrigated,Rabi,1.68,0.304,Pulses
+22.13,329.63,53.51,7.07,38.08,38.67,36.57,Black,Low,Whole Year,8.15,0.214,Pulses
+22.06,621.14,68.23,7.46,6.54,65.51,44.85,Black,Low,Kharif,8.71,0.264,Pulses
+19.79,413.55,41.24,7.28,20.71,42.28,41.91,Red loam,Moderate,Rabi,3.4,0.223,Pulses
+28.98,657.61,45.52,7.06,11.25,45.78,54.95,Red loam,Low,Rabi,2.84,0.241,Pulses
+28.91,459.04,55.26,7.53,7.74,53.31,47.64,Sandy,Moderate,Kharif,4.71,0.223,Pulses
+27.59,544.52,45.97,7.37,35.76,54.05,37.81,Black,Irrigated,Kharif,7.04,0.282,Pulses
+27.61,506.79,54.81,7.64,14.31,74.41,50.5,Black,Low,Kharif,7.07,0.141,Pulses
+30.9,350.71,34.52,6.42,11.15,48.92,33.35,Black,High,Kharif,9.67,0.297,Pulses
+16.51,441.82,32.99,6.85,27.75,22.93,20.8,Red loam,Low,Rabi,2.81,0.178,Pulses
+17.6,651.41,35.55,6.37,7.06,62.98,11.77,Black,Low,Rabi,1.18,0.221,Pulses
+26.14,582.38,51.36,6.06,5.35,38.92,43.82,Black,Low,Kharif,6.3,0.212,Pulses
+18.98,581.92,50.72,7.13,15.78,43.89,19.46,Loamy,Moderate,Whole Year,3.27,0.203,Pulses
+24.84,678.69,69.74,7.6,7.94,44.39,25.45,Loamy,High,Rabi,6.72,0.37,Pulses
+19.11,453.17,42.8,7.11,20.51,37.0,19.33,Black,Moderate,Kharif,8.23,0.222,Pulses
+17.9,626.98,58.86,6.23,48.83,51.37,50.81,Red loam,Low,Rabi,4.83,0.214,Pulses
+29.09,307.32,55.87,7.73,14.79,30.08,44.75,Black,Low,Rabi,7.34,0.158,Pulses
+22.99,389.4,59.5,6.61,10.98,27.0,24.5,Sandy,High,Kharif,1.05,0.368,Pulses
+23.76,711.85,49.5,6.52,49.91,49.26,26.89,Red loam,Moderate,Kharif,4.57,0.239,Pulses
+24.22,417.33,40.61,6.38,43.16,40.92,22.9,Loamy,Low,Kharif,1.34,0.222,Pulses
+27.63,358.78,45.92,7.87,27.63,73.21,14.0,Black,Low,Zaid,0.7,0.215,Pulses
+17.05,577.34,72.35,7.72,31.59,69.17,15.23,Black,Moderate,Rabi,4.87,0.158,Pulses
+20.24,494.16,63.53,7.45,28.21,71.06,21.87,Sandy,Low,Rabi,7.01,0.225,Pulses
+20.47,371.43,50.63,6.2,45.43,36.7,36.88,Red loam,Moderate,Kharif,9.52,0.125,Pulses
+25.74,430.43,58.18,7.14,31.86,28.77,38.56,Loamy,Low,Rabi,3.11,0.17,Pulses
+22.8,354.14,33.97,7.92,37.85,59.55,14.07,Sandy,Low,Zaid,4.3,0.202,Pulses
+27.4,318.29,37.29,5.94,31.34,33.36,17.48,Black,Low,Rabi,8.11,0.235,Pulses
+28.88,402.67,68.2,7.89,6.75,23.25,14.09,Red loam,Low,Kharif,4.17,0.122,Pulses
+23.5,573.23,70.25,7.07,43.57,67.45,33.35,Loamy,Moderate,Zaid,1.24,0.239,Pulses
+28.92,452.21,38.56,7.19,36.59,47.7,16.52,Red loam,Moderate,Kharif,6.31,0.163,Pulses
+17.71,540.98,35.02,6.95,29.87,68.09,42.63,Loamy,Low,Kharif,4.79,0.214,Pulses
+19.14,645.91,44.54,6.42,44.15,50.76,49.93,Black,High,Zaid,2.09,0.269,Pulses
+19.1,468.3,71.43,7.46,19.39,72.34,39.05,Loamy,Moderate,Rabi,4.4,0.162,Pulses
+21.58,385.54,70.05,6.1,44.73,42.27,22.12,Sandy,Moderate,Kharif,1.52,0.15,Pulses
+25.01,441.93,49.62,7.1,45.9,45.17,54.45,Red loam,Low,Rabi,4.68,0.205,Pulses
+28.89,509.2,66.23,6.94,5.2,69.48,16.69,Sandy,Moderate,Kharif,3.79,0.226,Pulses
+22.66,642.94,38.65,7.12,27.75,36.78,42.74,Black,Low,Kharif,1.4,0.161,Pulses
+18.5,722.34,44.98,7.04,17.25,67.6,22.75,Red loam,Moderate,Kharif,3.82,0.206,Pulses
+26.34,349.89,35.8,7.22,29.58,43.66,16.86,Sandy,High,Rabi,1.7,0.317,Pulses
+25.41,707.84,60.7,6.34,47.26,21.98,54.06,Red loam,Moderate,Kharif,7.82,0.192,Pulses
+23.04,588.17,50.68,7.88,13.07,57.13,35.94,Black,Low,Rabi,2.59,0.243,Pulses
+28.38,642.07,50.38,6.44,39.08,63.63,41.29,Alluvial,High,Kharif,6.01,0.425,Pulses
+29.45,463.37,33.84,7.34,46.84,59.44,36.03,Black,Moderate,Kharif,7.97,0.133,Pulses
+16.44,434.6,61.25,6.04,20.34,21.11,42.48,Sandy,High,Rabi,1.81,0.306,Pulses
+23.03,363.01,68.97,7.55,8.22,33.69,46.86,Sandy,Low,Rabi,6.3,0.165,Pulses
+28.3,334.08,58.92,5.83,10.19,25.93,12.36,Loamy,Moderate,Rabi,2.82,0.225,Pulses
+19.03,672.53,61.73,6.19,32.68,44.62,17.14,Loamy,Moderate,Kharif,1.79,0.179,Pulses
+23.56,578.03,69.05,7.8,9.14,40.05,45.69,Black,Moderate,Rabi,2.02,0.231,Pulses
+22.47,538.78,33.21,7.14,22.78,20.53,40.33,Sandy,Moderate,Kharif,7.1,0.224,Pulses
+19.37,418.5,55.24,6.73,38.08,40.83,48.68,Sandy,Low,Rabi,4.29,0.237,Pulses
+30.65,399.27,42.54,6.53,43.68,71.63,19.9,Loamy,Moderate,Kharif,5.82,0.219,Pulses
+17.22,573.11,65.15,6.51,8.2,58.07,25.27,Red loam,Moderate,Rabi,1.42,0.156,Pulses
+28.85,672.43,55.93,6.54,34.37,36.81,20.73,Loamy,Low,Kharif,3.08,0.191,Pulses
+26.06,709.19,41.64,7.49,18.2,58.93,41.5,Black,Low,Rabi,6.78,0.203,Pulses
+16.39,407.44,49.89,7.15,12.72,62.05,26.4,Black,Low,Rabi,5.44,0.269,Pulses
+20.28,365.66,63.5,6.7,12.97,61.74,51.18,Sandy,Moderate,Zaid,3.43,0.168,Pulses
+27.21,670.52,40.31,6.52,49.09,74.08,20.05,Sandy,High,Rabi,6.6,0.339,Pulses
+19.04,464.55,71.23,6.36,7.83,41.17,26.48,Loamy,Low,Rabi,8.43,0.251,Pulses
+22.55,565.44,68.9,7.52,13.72,60.34,32.59,Black,Low,Kharif,3.65,0.174,Pulses
+21.43,314.53,38.45,5.96,24.4,31.67,23.21,Black,Moderate,Rabi,2.19,0.112,Pulses
+16.54,445.27,49.53,5.84,41.67,38.92,51.11,Red loam,Moderate,Kharif,9.97,0.164,Pulses
+20.78,432.91,36.01,5.82,31.14,64.58,11.63,Loamy,Low,Whole Year,6.15,0.245,Pulses
+21.78,662.94,61.38,5.93,33.11,26.22,21.48,Loamy,Moderate,Rabi,7.45,0.233,Pulses
+26.94,524.85,58.64,7.72,22.39,62.31,17.15,Black,Moderate,Rabi,0.78,0.175,Pulses

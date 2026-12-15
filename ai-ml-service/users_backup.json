@@ -1,0 +1,26 @@
+{
+  "9876543210": {
+    "mobile": "9876543210",
+    "id": "u-1797352830",
+    "name": "Test Farmer",
+    "password": "test1234",
+    "acres": 2.5,
+    "location": "641607",
+    "soilType": "Loamy",
+    "waterAvailability": "Moderate",
+    "language": "English",
+    "createdAt": 1797352830924
+  },
+  "9894727710": {
+    "id": "u-1797353023",
+    "name": "Suresh",
+    "mobile": "9894727710",
+    "password": "1234",
+    "acres": 2.0,
+    "location": "641602",
+    "soilType": "Loamy",
+    "waterAvailability": "Moderate",
+    "language": "English",
+    "createdAt": 1797353023191
+  }
+}
